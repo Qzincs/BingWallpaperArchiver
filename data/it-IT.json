@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261129",
+      "fullstartdate": "20261129",
+      "enddate": "20261130",
+      "urlbase": "https://www.bing.com/th?id=OHR.SommaroyBridge_IT-IT5156841920_UHD.jpg",
+      "copyrighttext": "© Roberto Moiola/Sysaworld/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Sommar%c3%b8y+Norvegia&form=BGALM&filters=HpDate:\"20261128_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Ponte di Sommarøy visto dall’alto, Tromsø, Norvegia",
+      "description": "Al calar della sera, i lampioni disegnano una scia luminosa sul ponte di Sommarøy, che collega l’omonima isola di pescatori alla più grande Kvaløya, sfiorando le acque gelide del Mare di Norvegia. Le spiagge bianche e il mare turchese ricordano sorprendentemente i colori dei tropici, nonostante si trovino al Circolo Polare Artico. Qui, tra maggio e luglio il sole non tramonta per 69 interminabili giorni, mentre da novembre a gennaio regna incontrastata la notte polare. Ogni stagione offre ai visitatori esperienze indimenticabili tra fiordi, aurore boreali e suggestivi paesaggi artici.",
+      "headline": "A un soffio dal mare",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261129_SommaroyBridge\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/69.623346,18.045599/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=69.623346,18.045599;S9;Ponte di Sommarøy, Norvegia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "29 novembre 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Sommar%c3%b8y+Norvegia&form=BGABWCTA7&filters=HpDate:\"20261128_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Cerca nel Web per altre informazioni su questa immagine"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Sommar%c3%b8y+Norvegia&form=BGABWCTA11&filters=HpDate:\"20261128_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Cerca nel Web per altre informazioni su questa immagine"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261128",
       "fullstartdate": "20261128",
       "enddate": "20261129",

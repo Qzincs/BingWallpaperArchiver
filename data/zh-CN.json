@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261129",
+      "fullstartdate": "20261129",
+      "enddate": "20261130",
+      "urlbase": "http://ts3.tc.mm.bing.net/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg",
+      "copyrighttext": "© Roberto Moiola/Sysaworld/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=%e7%b4%a2%e9%a9%ac%e8%8b%a5%e4%bc%8a%e5%b2%9b+%e6%8c%aa%e5%a8%81&form=BGALM&filters=HpDate:\"20261128_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "俯瞰挪威特罗姆瑟的索马若伊大桥",
+      "description": "索马若伊大桥在路灯照耀下横跨狭窄的挪威海海峡，是通往同名渔岛的唯一公路。远远望去，白沙滩和碧绿海水或许会让你以为身处热带。但索马若伊岛位于北极圈以北，桥下流淌的是冰冷的海水。",
+      "headline": "掠过海面",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261129_SommaroyBridge\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 11月 29",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e7%b4%a2%e9%a9%ac%e8%8b%a5%e4%bc%8a%e5%b2%9b+%e6%8c%aa%e5%a8%81&form=BGABWCTA7&filters=HpDate:\"20261128_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "搜索 Web 以了解有关此图片的详细信息",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e7%b4%a2%e9%a9%ac%e8%8b%a5%e4%bc%8a%e5%b2%9b+%e6%8c%aa%e5%a8%81&form=BGABWCTA11&filters=HpDate:\"20261128_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "搜索 Web 以了解有关此图片的详细信息"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261128",
       "fullstartdate": "20261128",
       "enddate": "20261129",

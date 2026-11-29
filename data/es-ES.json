@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261129",
+      "fullstartdate": "20261129",
+      "enddate": "20261130",
+      "urlbase": "https://www.bing.com/th?id=OHR.SommaroyBridge_ES-ES6268442520_UHD.jpg",
+      "copyrighttext": "© Roberto Moiola/Sysaworld/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Sommar%c3%b8y+Noruega&form=BGALM&filters=HpDate:\"20261128_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Puente de Sommarøy visto desde arriba, Tromsø, Noruega",
+      "description": "Iluminado por farolas al cruzar este estrecho tramo del mar de Noruega, el puente de Sommarøy es la única carretera que conduce a la pequeña isla pesquera que comparte su nombre. Desde lejos, con sus playas de arena blanca y sus aguas turquesa, podrías pensar que estás en algún lugar tropical. Pero Sommarøy se encuentra al norte del círculo polar ártico, y las aguas que cruzas son gélidas.",
+      "headline": "Rozando el mar",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261129_SommaroyBridge\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/69.623346,18.045599/12?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=69.623346,18.045599;S9;Puente de Sommarøy, Noruega&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "29 de nov de 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Sommar%c3%b8y+Noruega&form=BGABWCTA7&filters=HpDate:\"20261128_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Buscar en la web para obtener más información sobre esta imagen"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Sommar%c3%b8y+Noruega&form=BGABWCTA11&filters=HpDate:\"20261128_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Buscar en la web para obtener más información sobre esta imagen"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261128",
       "fullstartdate": "20261128",
       "enddate": "20261129",

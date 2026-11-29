@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261129",
+      "fullstartdate": "20261129",
+      "enddate": "20261130",
+      "urlbase": "https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_UHD.jpg",
+      "copyrighttext": "© Roberto Moiola/Sysaworld/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=%e3%82%bd%e3%83%9e%e3%83%ad%e3%82%a4+%e3%83%8e%e3%83%ab%e3%82%a6%e3%82%a7%e3%83%bc&form=BGALM&filters=HpDate:\"20261128_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "上空から見たソマロイ橋、トロムソ、ノルウェー",
+      "description": "ノルウェー北部にあるソマロイ島には、小さな漁村があります。島へはソマロイ橋を渡って行くことができます。白い砂浜とターコイズブルーの海が広がり、まるで南国のリゾートのようですが、実は北極圏にあります。夏には太陽が沈まない白夜が約69日間続き、冬には太陽が昇らない極夜が訪れます。冬はオーロラ、夏はフィヨルドの美しい景色など、季節ごとに違った自然の魅力を楽しめます。",
+      "headline": "海を渡る一本の橋",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261129_SommaroyBridge\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/69.623346,18.045599/3?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=69.623346,18.045599;S9;ソマロイ橋、ノルウェー&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 年 11月 月 29 日",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e3%82%bd%e3%83%9e%e3%83%ad%e3%82%a4+%e3%83%8e%e3%83%ab%e3%82%a6%e3%82%a7%e3%83%bc&form=BGABWCTA7&filters=HpDate:\"20261128_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "この画像について詳しく知るには、Web を検索してください"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e3%82%bd%e3%83%9e%e3%83%ad%e3%82%a4+%e3%83%8e%e3%83%ab%e3%82%a6%e3%82%a7%e3%83%bc&form=BGABWCTA11&filters=HpDate:\"20261128_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "この画像について詳しく知るには、Web を検索してください"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261128",
       "fullstartdate": "20261128",
       "enddate": "20261129",
