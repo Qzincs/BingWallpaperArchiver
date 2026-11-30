@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261130",
+      "fullstartdate": "20261130",
+      "enddate": "20261201",
+      "urlbase": "http://ts3.tc.mm.bing.net/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg",
+      "copyrighttext": "© Matt Anderson Photography/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=%e8%8b%8f%e6%a0%bc%e5%85%b0%e6%96%af%e5%87%af%e5%b2%9b%e7%89%b9%e7%bd%97%e7%89%b9%e5%b0%bc%e4%bb%80%e5%8d%8a%e5%b2%9b&form=BGALM&filters=HpDate:\"20261129_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰",
+      "description": "圣安德鲁日快乐！值此苏格兰节日，我们来欣赏斯凯岛上一片宛如异世的景观，它由古老的山体滑坡塑造。数百万年前，厚重的熔岩层覆盖在较软的黏土和岩石之上，随后逐渐向海边滑移，在斯凯岛最北端的特罗特尼什半岛留下陡坡、隐秘的高地和嶙峋的岩石。",
+      "headline": "滑移中的斯凯岛",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261130_QuiraingSkye\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 11月 30",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e8%8b%8f%e6%a0%bc%e5%85%b0%e6%96%af%e5%87%af%e5%b2%9b%e7%89%b9%e7%bd%97%e7%89%b9%e5%b0%bc%e4%bb%80%e5%8d%8a%e5%b2%9b&form=BGABWCTA7&filters=HpDate:\"20261129_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "搜索 Web 以了解有关此图片的详细信息",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e8%8b%8f%e6%a0%bc%e5%85%b0%e6%96%af%e5%87%af%e5%b2%9b%e7%89%b9%e7%bd%97%e7%89%b9%e5%b0%bc%e4%bb%80%e5%8d%8a%e5%b2%9b&form=BGABWCTA11&filters=HpDate:\"20261129_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "搜索 Web 以了解有关此图片的详细信息"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261129",
       "fullstartdate": "20261129",
       "enddate": "20261130",

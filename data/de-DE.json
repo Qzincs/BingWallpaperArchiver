@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261130",
+      "fullstartdate": "20261130",
+      "enddate": "20261201",
+      "urlbase": "https://www.bing.com/th?id=OHR.QuiraingSkye_DE-DE2362722760_UHD.jpg",
+      "copyrighttext": "© Matt Anderson Photography/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Sankt-Andreas-Tag&form=BGALM&filters=HpDate:\"20261129_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Der Quiraing, Trotternish, Isle of Skye, Schottland",
+      "description": "Frohen Sankt-Andreas-Tag! Um diesen schottischen Feiertag zu feiern, werfen wir einen Blick auf eine der außergewöhnlichsten Landschaften Schottlands, die durch gewaltige Erdrutsche auf der Insel Skye entstanden ist. Vor Millionen von Jahren lagerten sich hier Schichten aus schwerer Lava auf weichem Lehm und Felsgestein ab, bevor sie allmählich in Richtung Meer abrutschten. So entstanden steile Hänge, versteckte Hochebenen und zerklüftete Felsformationen auf der Halbinsel Trotternish, die die nördlichste Spitze von Skye bildet.",
+      "headline": "Landschaft in Bewegung",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261130_QuiraingSkye\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/57.655679,-6.277862/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=57.655679,-6.277862;S9;The Quiraing, Skye, Schottland&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "30. Nov.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Sankt-Andreas-Tag&form=BGABWCTA7&filters=HpDate:\"20261129_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Sankt-Andreas-Tag&form=BGABWCTA11&filters=HpDate:\"20261129_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261129",
       "fullstartdate": "20261129",
       "enddate": "20261130",

@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261130",
+      "fullstartdate": "20261130",
+      "enddate": "20261201",
+      "urlbase": "https://www.bing.com/th?id=OHR.QuiraingSkye_ES-ES0028590333_UHD.jpg",
+      "copyrighttext": "© Matt Anderson Photography/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=BGALM&filters=HpDate:\"20261129_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "El Quiraing, Trotternish, Isla de Skye, Escocia",
+      "description": "¡Feliz Día de San Andrés! Para celebrar la fiesta escocesa, contemplamos uno de los paisajes más extraordinarios de Escocia, formado por antiguos deslizamientos de tierra en la isla de Skye. Hace millones de años, capas de lava pesada se asentaron aquí sobre arcilla y roca blandas y fueron deslizándose poco a poco hacia el mar. De ese proceso resultaron empinadas laderas, mesetas ocultas y formaciones rocosas escarpadas a lo largo de la península de Trotternish, que constituye el extremo norte de Skye.",
+      "headline": "El paisaje deslizante de Skye",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261130_QuiraingSkye\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/57.655679,-6.277862/10?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=57.655679,-6.277862;S9;El Quiraing, Skye, Escocia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "30 de nov de 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=St+Andrew%27s+Day&form=BGABWCTA7&filters=HpDate:\"20261129_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Buscar en la web para obtener más información sobre esta imagen"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=St+Andrew%27s+Day&form=BGABWCTA11&filters=HpDate:\"20261129_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Buscar en la web para obtener más información sobre esta imagen"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261129",
       "fullstartdate": "20261129",
       "enddate": "20261130",

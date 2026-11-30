@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261130",
+      "fullstartdate": "20261130",
+      "enddate": "20261201",
+      "urlbase": "https://www.bing.com/th?id=OHR.QuiraingSkye_EN-IN7608776732_UHD.jpg",
+      "copyrighttext": "© Matt Anderson Photography/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=The+Quiraing+Isle+of+Skye+Scotland&form=BGALM&filters=HpDate:\"20261129_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "The Quiraing, Trotternish, Isle of Skye, Scotland",
+      "description": "We're looking out over one of Scotland's most otherworldly landscapes, formed by ancient landslides on the Isle of Skye. Millions of years ago, layers of heavy lava settled here on top of soft clay and rock, before gradually sliding down towards the sea. It left steep slopes, hidden plateaus and jagged rock formations along the Trotternish Peninsula, which forms Skye's northernmost tip.",
+      "headline": "Skye's sliding landscape",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261130_QuiraingSkye\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/57.655679,-6.277862/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-IN&od=2&shading=flat&pp=57.655679,-6.277862;S9;The Quiraing, Skye, Scotland&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Nov 30, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=The+Quiraing+Isle+of+Skye+Scotland&form=BGABWCTA7&filters=HpDate:\"20261129_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=The+Quiraing+Isle+of+Skye+Scotland&form=BGABWCTA11&filters=HpDate:\"20261129_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261129",
       "fullstartdate": "20261129",
       "enddate": "20261130",

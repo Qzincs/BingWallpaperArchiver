@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261130",
+      "fullstartdate": "20261130",
+      "enddate": "20261201",
+      "urlbase": "https://www.bing.com/th?id=OHR.QuiraingSkye_JA-JP6082295235_UHD.jpg",
+      "copyrighttext": "© Matt Anderson Photography/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=%e3%82%af%e3%82%a4%e3%83%a9%e3%83%b3%e3%82%b0+%e3%82%b9%e3%82%ab%e3%82%a4%e5%b3%b6&form=BGALM&filters=HpDate:\"20261129_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "クイラング、トロッターニッシュ半島、スカイ島、スコットランド",
+      "description": "スコットランドのスカイ島にあるクイラングは、長い年月をかけた地滑りによって生まれた不思議な景観で知られています。かつて重い溶岩の層が柔らかい岩の上に重なり、少しずつ海に向かって滑り落ちたことで、切り立った崖や独特の形をした岩が生まれました。驚くことに、今も地面は毎年数cmずつ動いているといわれています。緑豊かな丘と荒々しい岩山が織りなす景色は、スカイ島ならではの見どころです。",
+      "headline": "今も動き続ける大地",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261130_QuiraingSkye\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/57.655679,-6.277862/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=57.655679,-6.277862;S9;クイラング、スカイ島、スコットランド&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 年 11月 月 30 日",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e3%82%af%e3%82%a4%e3%83%a9%e3%83%b3%e3%82%b0+%e3%82%b9%e3%82%ab%e3%82%a4%e5%b3%b6&form=BGABWCTA7&filters=HpDate:\"20261129_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "この画像について詳しく知るには、Web を検索してください"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e3%82%af%e3%82%a4%e3%83%a9%e3%83%b3%e3%82%b0+%e3%82%b9%e3%82%ab%e3%82%a4%e5%b3%b6&form=BGABWCTA11&filters=HpDate:\"20261129_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "この画像について詳しく知るには、Web を検索してください"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261129",
       "fullstartdate": "20261129",
       "enddate": "20261130",
