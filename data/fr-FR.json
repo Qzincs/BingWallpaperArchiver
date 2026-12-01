@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261201",
+      "fullstartdate": "20261201",
+      "enddate": "20261202",
+      "urlbase": "https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-FR3759602204_UHD.jpg",
+      "copyrighttext": "© Stefan Christmann/Nature Picture Library",
+      "copyrightlink": "https://www.bing.com/search?q=Jour+de+l%27Antarctique&form=BGALM&filters=HpDate:\"20261130_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Manchots empereurs, Terre de la Reine Maud, Antarctique",
+      "description": "Célébrons le jour de l’Antarctique avec ces manchots empereurs, espèce emblématique du continent glacé. Le 1er décembre marque l’anniversaire du Traité sur l’Antarctique de 1959, conçu pour préserver ce continent austral en le dédiant à la recherche scientifique et à des fins pacifiques. Chaque année, des scientifiques y mènent des recherches, notamment sur le changement climatique qui reste la plus grande menace pesant sur la banquise. Les manchots empereurs en dépendent pour se reproduire et élever leurs petits.",
+      "headline": "Le royaume des empereurs",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261201_EmperorAntarctica\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/-78.984829,75.491598/1?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=-78.984829,75.491598;S9;Antarctique&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "1 déc. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Jour+de+l%27Antarctique&form=BGABWCTA7&filters=HpDate:\"20261130_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Rechercher sur le web pour en savoir plus sur cette image"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Jour+de+l%27Antarctique&form=BGABWCTA11&filters=HpDate:\"20261130_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Rechercher sur le web pour en savoir plus sur cette image"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261130",
       "fullstartdate": "20261130",
       "enddate": "20261201",

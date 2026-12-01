@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261201",
+      "fullstartdate": "20261201",
+      "enddate": "20261202",
+      "urlbase": "https://www.bing.com/th?id=OHR.EmperorAntarctica_DE-DE3841709810_UHD.jpg",
+      "copyrighttext": "© Stefan Christmann/Nature Picture Library",
+      "copyrightlink": "https://www.bing.com/search?q=Antarktis-Tag&form=BGALM&filters=HpDate:\"20261130_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Kaiserpinguine, Königin-Maud-Land, Antarktis",
+      "description": "Was könnte besser zum Antarktis-Tag passen als diese watschelnde Gruppe von Kaiserpinguinen, eine der bekanntesten Tierarten des eisigen Kontinents. Während sich Menschen hier auf wissenschaftliche Forschungsstationen und Expeditionen beschränken, haben Kaiserpinguine gelernt, sich an das unwirtliche Klima der Antarktis anzupassen. Das dichte Gefieder und die Fettreserven der Kaiserpinguine helfen ihnen, sich warm zu halten. Diese geselligen Tiere wissen außerdem, wie man miteinander teilt – sie drängen sich in Gruppen zusammen und wechseln sich ab, sodass jeder einmal in der Mitte stehen kann, wo es am wärmsten ist.",
+      "headline": "Kaiserliches Reich",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261201_EmperorAntarctica\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/-78.984829,75.491598/1?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=-78.984829,75.491598;S9;Antarktis&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "1. Dez.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Antarktis-Tag&form=BGABWCTA7&filters=HpDate:\"20261130_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Antarktis-Tag&form=BGABWCTA11&filters=HpDate:\"20261130_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261130",
       "fullstartdate": "20261130",
       "enddate": "20261201",

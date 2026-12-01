@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261201",
+      "fullstartdate": "20261201",
+      "enddate": "20261202",
+      "urlbase": "http://ts3.tc.mm.bing.net/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg",
+      "copyrighttext": "© Stefan Christmann/Nature Picture Library",
+      "copyrightlink": "https://www.bing.com/search?q=%e5%8d%97%e6%9e%81%e6%b4%b2%e6%97%a5&form=BGALM&filters=HpDate:\"20261130_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "帝企鹅，毛德皇后地，南极洲",
+      "description": "还有谁比这群帝企鹅更适合向我们送上南极洲日的祝福？它们是这片冰封大陆最具代表性的物种之一。人类在这里的活动仅限于科考站和考察任务，而帝企鹅早已学会适应南极洲严酷的气候。浓密的羽毛和厚厚的脂肪层帮它们御寒。这群善于合作的伙伴还懂得分享温暖：它们挤成一团，不断轮换位置，让每只企鹅都有机会待在最暖和的中央。",
+      "headline": "帝企鹅的家园",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261201_EmperorAntarctica\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 12月 1",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e5%8d%97%e6%9e%81%e6%b4%b2%e6%97%a5&form=BGABWCTA7&filters=HpDate:\"20261130_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "搜索 Web 以了解有关此图片的详细信息",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e5%8d%97%e6%9e%81%e6%b4%b2%e6%97%a5&form=BGABWCTA11&filters=HpDate:\"20261130_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "搜索 Web 以了解有关此图片的详细信息"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261130",
       "fullstartdate": "20261130",
       "enddate": "20261201",

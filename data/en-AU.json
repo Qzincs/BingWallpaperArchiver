@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261201",
+      "fullstartdate": "20261201",
+      "enddate": "20261202",
+      "urlbase": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ROW7975409903_UHD.jpg",
+      "copyrighttext": "© Stefan Christmann/Nature Picture Library",
+      "copyrightlink": "https://www.bing.com/search?q=Emperor+penguins&form=BGALM&filters=HpDate:\"20261201_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Emperor penguins, Queen Maud Land, Antarctica",
+      "description": "Waddling across the vast and wind-swept ice fields, emperor penguins are one of Antarctica's most iconic species. While humans here are restricted to scientific research stations and expeditions, emperor penguins have learned to adapt to the frozen continent's inhospitable climate. The emperors' dense feathers and fat reserves help to keep them warm. And this sociable bunch know how to share – they huddle together in groups, shuffling around so each gets a turn in the centre, where it's warmest. Thousands of scientists travel here each year to conduct research in various fields, including climate change – the biggest threat to the sea ice on which emperor penguins rely to breed and raise their young.",
+      "headline": "Info",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261201_EmperorAntarctica\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 1, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Emperor+penguins&form=BGABWCTA7&filters=HpDate:\"20261201_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Emperor+penguins&form=BGABWCTA11&filters=HpDate:\"20261201_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261130",
       "fullstartdate": "20261130",
       "enddate": "20261201",

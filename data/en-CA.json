@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261201",
+      "fullstartdate": "20261201",
+      "enddate": "20261202",
+      "urlbase": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-CA9624004180_UHD.jpg",
+      "copyrighttext": "© Stefan Christmann/Nature Picture Library",
+      "copyrightlink": "https://www.bing.com/search?q=Antarctica+Day&form=BGALM&filters=HpDate:\"20261201_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Emperor penguins, Queen Maud Land, Antarctica",
+      "description": "In the vast, frozen expanse of Antarctica, emperor penguins are among the continent's most remarkable and recognizable residents. Perfectly adapted to one of the harshest environments on Earth, they rely on dense feathers, insulating fat reserves and close-knit social behaviour to survive extreme cold. During the Antarctic winter, these birds gather in large groups, taking turns standing at the warmer centre of the huddle while others face the elements. Their survival is closely tied to the sea ice they use for breeding and raising their chicks, making them an important symbol of Antarctica's fragile ecosystem and the environmental changes affecting the polar regions.",
+      "headline": "Home of the emperors",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261201_EmperorAntarctica\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/-78.984829,75.491598/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-CA&od=2&shading=flat&pp=-78.984829,75.491598;S9;Antarctica&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 1, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Antarctica+Day&form=BGABWCTA7&filters=HpDate:\"20261201_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Antarctica+Day&form=BGABWCTA11&filters=HpDate:\"20261201_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261130",
       "fullstartdate": "20261130",
       "enddate": "20261201",
