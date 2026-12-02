@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261202",
+      "fullstartdate": "20261202",
+      "enddate": "20261203",
+      "urlbase": "https://www.bing.com/th?id=OHR.LimestonePhilippines_ROW9042129941_UHD.jpg",
+      "copyrighttext": "© R.M. Nunes/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Coron%2c+Palawan&form=BGALM&filters=HpDate:\"20261202_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Lagoons and limestone cliffs, Coron, Palawan, Philippines",
+      "description": "Dramatic limestone cliffs rise above the turquoise lagoons around Coron Island, creating one of the Philippines’ most distinctive landscapes. Hidden among the rock formations are calm stretches of water, surrounded by lush tropical vegetation. The area is part of the Calamian Islands, where towering limestone karst formations meet the warm waters of the Philippine archipelago. Visitors can explore secluded lagoons by boat or kayak, swim in sheltered waters and discover quiet coves tucked between the cliffs.",
+      "headline": "Info",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261202_LimestonePhilippines\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 2, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Coron%2c+Palawan&form=BGABWCTA7&filters=HpDate:\"20261202_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Coron%2c+Palawan&form=BGABWCTA11&filters=HpDate:\"20261202_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261201",
       "fullstartdate": "20261201",
       "enddate": "20261202",

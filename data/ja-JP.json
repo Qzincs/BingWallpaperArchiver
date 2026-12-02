@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261202",
+      "fullstartdate": "20261202",
+      "enddate": "20261203",
+      "urlbase": "https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_UHD.jpg",
+      "copyrighttext": "© RudyBalasko/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=%e3%83%90%e3%83%ac%e3%83%83%e3%82%bf+%e3%83%9e%e3%83%ab%e3%82%bf&form=BGALM&filters=HpDate:\"20261201_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "歴史ある街バレッタ、マルタ",
+      "description": "地中海に浮かぶマルタの首都バレッタは、高い城壁に囲まれた歴史ある街です。1566年、オスマン帝国の侵攻に備え、聖ヨハネ騎士団によって築かれました。地元で採れる石灰岩で造られた建物は、太陽の光を浴びると蜂蜜色に輝きます。街全体が世界遺産に登録されており、写真でひときわ目を引く大きなドームは、カルメル山の聖母教会のものです。",
+      "headline": "朝日に染まるバレッタ",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261202_ValettaSunrise\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/35.898866,14.512414/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=35.898866,14.512414;S9;バレッタ、マルタ&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 年 12月 月 2 日",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e3%83%90%e3%83%ac%e3%83%83%e3%82%bf+%e3%83%9e%e3%83%ab%e3%82%bf&form=BGABWCTA7&filters=HpDate:\"20261201_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "この画像について詳しく知るには、Web を検索してください"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e3%83%90%e3%83%ac%e3%83%83%e3%82%bf+%e3%83%9e%e3%83%ab%e3%82%bf&form=BGABWCTA11&filters=HpDate:\"20261201_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "この画像について詳しく知るには、Web を検索してください"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261201",
       "fullstartdate": "20261201",
       "enddate": "20261202",

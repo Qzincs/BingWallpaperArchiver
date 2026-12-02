@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261202",
+      "fullstartdate": "20261202",
+      "enddate": "20261203",
+      "urlbase": "https://www.bing.com/th?id=OHR.ValettaSunrise_IT-IT6961262669_UHD.jpg",
+      "copyrighttext": "© RudyBalasko/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=La+Valletta+Malta&form=BGALM&filters=HpDate:\"20261201_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "La Valletta, città storica, Malta",
+      "description": "Protetta da mura che sembrano emergere dal Mediterraneo, La Valletta venne fondata nel 1566 dall’Ordine dei Cavalieri di San Giovanni al termine dell’assedio ottomano, con lo scopo di difendere l’isola da nuove invasioni. Costruita con locale pietra calcarea, la città deve a questa roccia il suo colore dorato. Oggi La Valletta è patrimonio UNESCO e custodisce un’eccezionale concentrazione di monumenti. Nell’immagine, spiccano il campanile della Cattedrale di San Paolo e la cupola della chiesa di Nostra Signora del Carmelo, bombardata durante la Seconda guerra mondiale. Ricostruita nel 1958, la basilica testimonia la resilienza di Malta, crocevia strategico storicamente ambito dagli invasori.",
+      "headline": "La Valletta al risveglio",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261202_ValettaSunrise\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/35.898866,14.512414/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=35.898866,14.512414;S9;La Valletta, Malta&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2 dicembre 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=La+Valletta+Malta&form=BGABWCTA7&filters=HpDate:\"20261201_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Cerca nel Web per altre informazioni su questa immagine"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=La+Valletta+Malta&form=BGABWCTA11&filters=HpDate:\"20261201_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Cerca nel Web per altre informazioni su questa immagine"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261201",
       "fullstartdate": "20261201",
       "enddate": "20261202",

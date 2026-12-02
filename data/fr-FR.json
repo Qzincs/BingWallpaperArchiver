@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261202",
+      "fullstartdate": "20261202",
+      "enddate": "20261203",
+      "urlbase": "https://www.bing.com/th?id=OHR.ValettaSunrise_FR-FR3681826465_UHD.jpg",
+      "copyrighttext": "© RudyBalasko/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=la+valette+malte&form=BGALM&filters=HpDate:\"20261201_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Cité historique de la Valette, Malte",
+      "description": "La cité fortifiée de La Valette domine la côte maltaise, entourée d'imposants remparts qui surgissent au-dessus de la mer Méditerranée. Fondée en 1566, un an après le siège de l'archipel par l'Empire ottoman, elle fut édifiée par les chevaliers de l'Ordre de Saint-Jean afin de prévenir toute invasion future. Elle porte le nom de son Grand maitre, le Français Jean de la Valette.",
+      "headline": "L'aube sur La Valette",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261202_ValettaSunrise\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/35.898866,14.512414/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=35.898866,14.512414;S9;La Valette&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2 déc. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=la+valette+malte&form=BGABWCTA7&filters=HpDate:\"20261201_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Rechercher sur le web pour en savoir plus sur cette image"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=la+valette+malte&form=BGABWCTA11&filters=HpDate:\"20261201_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Rechercher sur le web pour en savoir plus sur cette image"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261201",
       "fullstartdate": "20261201",
       "enddate": "20261202",

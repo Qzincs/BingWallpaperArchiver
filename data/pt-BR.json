@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261202",
+      "fullstartdate": "20261202",
+      "enddate": "20261203",
+      "urlbase": "https://www.bing.com/th?id=OHR.ValettaSunrise_PT-BR7022481952_UHD.jpg",
+      "copyrighttext": "© RudyBalasko/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=valletta+malta&form=BGALM&filters=HpDate:\"20261202_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "A cidade histórica de Valletta, Malta",
+      "description": "A cidade-fortaleza de Valletta ergue-se imponente sobre a costa de Malta, cercada por muralhas grandiosas que parecem emergir do Mar Mediterrâneo. Fundada em 1566, um ano depois de Malta ter sido sitiada pelo Império Otomano, a cidade foi construída pelos cavaleiros da Ordem de São João, que governavam a ilha, com o objetivo de repelir futuras invasões. Valletta foi erguida com calcário extraído localmente, o que lhe confere um tom cor de mel. Reconhecida como Patrimônio Mundial da UNESCO, abriga uma das maiores concentrações de monumentos históricos do mundo.",
+      "headline": "Valletta acordou bonita",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261202_ValettaSunrise\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/35.898866,14.512414/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=35.898866,14.512414;S9;Valletta, Malta&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=valletta+malta&form=BGABWCTA7&filters=HpDate:\"20261202_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=valletta+malta&form=BGABWCTA11&filters=HpDate:\"20261202_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261201",
       "fullstartdate": "20261201",
       "enddate": "20261202",
