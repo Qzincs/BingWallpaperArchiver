@@ -1,6 +1,162 @@
 {
   "images": [
     {
+      "startdate": "20261204",
+      "fullstartdate": "20261204",
+      "enddate": "20261205",
+      "urlbase": "https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_UHD.jpg",
+      "copyrighttext": "© Andy Rouse/Nature Picture Library",
+      "copyrightlink": "https://www.bing.com/search?q=%e5%9b%bd%e9%9a%9b%e3%83%81%e3%83%bc%e3%82%bf%e3%83%bc%e3%81%ae%e6%97%a5&form=BGALM&filters=HpDate:\"20261203_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "チーターの母子、サンブル、ケニア",
+      "description": "12月4日は「国際チーターの日」です。地上最速の動物として知られるチーターは、細身の体や長い脚と尾を生かして、驚くほどの速さで走ります。意外にもライオンのようにほえることはなく、鳥のさえずりに似た高い声や、のどを鳴らすような声など、さまざまな鳴き声で仲間とコミュニケーションを取ります。写真は、ケニアのサンブルで寄り添うチーターの母子です。この日をきっかけに、チーターが暮らす自然にも少し目を向けてみませんか。",
+      "headline": "野生で生き続けるために",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261204_CheetahLove\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/1.321212,37.201945/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=1.321212,37.201945;S9;サンブル、ケニア&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 年 12月 月 4 日",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e5%9b%bd%e9%9a%9b%e3%83%81%e3%83%bc%e3%82%bf%e3%83%bc%e3%81%ae%e6%97%a5&form=BGABWCTA7&filters=HpDate:\"20261203_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "この画像について詳しく知るには、Web を検索してください"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e5%9b%bd%e9%9a%9b%e3%83%81%e3%83%bc%e3%82%bf%e3%83%bc%e3%81%ae%e6%97%a5&form=BGABWCTA11&filters=HpDate:\"20261203_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "この画像について詳しく知るには、Web を検索してください"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
+      "startdate": "20261203",
+      "fullstartdate": "20261203",
+      "enddate": "20261204",
+      "urlbase": "https://www.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_UHD.jpg",
+      "copyrighttext": "© Vincent Grafhorst/Minden Pictures",
+      "copyrightlink": "https://www.bing.com/search?q=%e3%83%a9%e3%83%b3%e3%82%bf%e3%83%b3%e3%83%9c%e3%83%bc%e3%83%ab%e5%9b%bd%e7%ab%8b%e5%85%ac%e5%9c%92&form=BGALM&filters=HpDate:\"20261202_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "アーチ状の遺跡に根を張るベンガルボダイジュ、ランタンボール国立公園、インド",
+      "description": "インドのランタンボール国立公園では、古い遺跡に根を張るベンガルボダイジュの姿が見られます。この木は、鳥が運んだ種から芽を出し、枝から気根を地面へ伸ばして、やがて太い幹のように成長していきます。大きく枝を広げた木は、野生動物に実やすみかを与え、人々には心地よい木陰をつくります。公園には10世紀にさかのぼる遺跡も残されており、古い石造りの建物を包み込むように伸びる根が、自然と歴史が重なり合う独特の景観を生み出しています。",
+      "headline": "歴史に根を張る木",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261203_FicasBenghalensis\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/27.304257,76.582332/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=27.304257,76.582332;S9;ランタンボール国立公園&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 年 12月 月 3 日",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e3%83%a9%e3%83%b3%e3%82%bf%e3%83%b3%e3%83%9c%e3%83%bc%e3%83%ab%e5%9b%bd%e7%ab%8b%e5%85%ac%e5%9c%92&form=BGABWCTA7&filters=HpDate:\"20261202_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "この画像について詳しく知るには、Web を検索してください"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e3%83%a9%e3%83%b3%e3%82%bf%e3%83%b3%e3%83%9c%e3%83%bc%e3%83%ab%e5%9b%bd%e7%ab%8b%e5%85%ac%e5%9c%92&form=BGABWCTA11&filters=HpDate:\"20261202_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "この画像について詳しく知るには、Web を検索してください"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261202",
       "fullstartdate": "20261202",
       "enddate": "20261203",

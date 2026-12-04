@@ -1,6 +1,162 @@
 {
   "images": [
     {
+      "startdate": "20261204",
+      "fullstartdate": "20261204",
+      "enddate": "20261205",
+      "urlbase": "https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_UHD.jpg",
+      "copyrighttext": "© Andy Rouse/Nature Picture Library",
+      "copyrightlink": "https://www.bing.com/search?q=d%c3%ada+internacional+del+guepardo&form=BGALM&filters=HpDate:\"20261203_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Hembra de guepardo y su cría, Samburu, Kenia",
+      "description": "Como los animales terrestres más rápidos del mundo, los guepardos están hechos para la velocidad. Su cuerpo esbelto, sus garras semirretráctiles y sus largas patas y cola les ayudan con el equilibrio, la tracción y los giros bruscos. Pueden acelerar de 0 a 97 km/h en solo unos segundos, más rápido que muchos coches deportivos. Los guepardos no rugen: se comunican mediante chirridos, ronroneos, gruñidos y gañidos, y se les puede oír a kilómetros de distancia. Por muy extraordinarios que sean, también son uno de los grandes felinos más amenazados del mundo.",
+      "headline": "Un lugar duradero para la vida salvaje",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261204_CheetahLove\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/1.321212,37.201945/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=1.321212,37.201945;S9;Samburu, Kenia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "4 de dic de 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=d%c3%ada+internacional+del+guepardo&form=BGABWCTA7&filters=HpDate:\"20261203_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Buscar en la web para obtener más información sobre esta imagen"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=d%c3%ada+internacional+del+guepardo&form=BGABWCTA11&filters=HpDate:\"20261203_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Buscar en la web para obtener más información sobre esta imagen"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
+      "startdate": "20261203",
+      "fullstartdate": "20261203",
+      "enddate": "20261204",
+      "urlbase": "https://www.bing.com/th?id=OHR.FicasBenghalensis_ES-ES7672672064_UHD.jpg",
+      "copyrighttext": "© Vincent Grafhorst/Minden Pictures",
+      "copyrightlink": "https://www.bing.com/search?q=Parque+Nacional+Ranthambore&form=BGALM&filters=HpDate:\"20261202_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Baniano indio sobre un arco en ruinas, Parque Nacional de Ranthambore, India",
+      "description": "En lo más profundo del Parque Nacional de Ranthambore echan raíces los banianos indios. Mientras los demás árboles crecen de abajo arriba, las semillas del baniano brotan en ramas, edificios o ruinas, depositadas por las aves que pasan. Una vez allí, sus raíces aéreas descienden hasta el suelo y se van engrosando hasta convertirse en troncos que sostienen las ramas. Esto permite que estas higueras se extiendan por enormes superficies, y den fruto y cobijo a la fauna y una sombra bienvenida a las personas.",
+      "headline": "Raíces en la historia",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261203_FicasBenghalensis\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/27.304257,76.582332/7?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=27.304257,76.582332;S9;Parque Nacional de Ranthambore&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "3 de dic de 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Parque+Nacional+Ranthambore&form=BGABWCTA7&filters=HpDate:\"20261202_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Buscar en la web para obtener más información sobre esta imagen"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Parque+Nacional+Ranthambore&form=BGABWCTA11&filters=HpDate:\"20261202_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Buscar en la web para obtener más información sobre esta imagen"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261202",
       "fullstartdate": "20261202",
       "enddate": "20261203",

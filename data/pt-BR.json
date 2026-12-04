@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261203",
+      "fullstartdate": "20261203",
+      "enddate": "20261204",
+      "urlbase": "https://www.bing.com/th?id=OHR.FicasBenghalensis_PT-BR4607538254_UHD.jpg",
+      "copyrighttext": "© Vincent Grafhorst/Minden Pictures",
+      "copyrightlink": "https://www.bing.com/search?q=Parque+Nacional+de+Ranthambore&form=BGALM&filters=HpDate:\"20261203_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Figueira-de-bengala sobre ruína em arco, Parque Nacional de Ranthambore, Índia",
+      "description": "Nas profundezas do Parque Nacional de Ranthambore, as figueiras-de-bengala criam raízes. Ao contrário de outras árvores que crescem a partir do solo, suas sementes brotam em galhos, construções ou ruínas, levadas até ali por aves que passam pelo local. Uma vez estabelecidas, suas raízes aéreas descem até o chão e engrossam aos poucos até se tornarem troncos que sustentam os galhos. Isso permite que essas figueiras se espalhem por áreas extensas, oferecendo frutos e abrigo à vida selvagem, além de uma sombra bem-vinda para as pessoas.",
+      "headline": "História pela raiz",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261203_FicasBenghalensis\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/27.304257,76.582332/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=27.304257,76.582332;S9;Parque Nacional de Ranthambore&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "3 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Parque+Nacional+de+Ranthambore&form=BGABWCTA7&filters=HpDate:\"20261203_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Parque+Nacional+de+Ranthambore&form=BGABWCTA11&filters=HpDate:\"20261203_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261202",
       "fullstartdate": "20261202",
       "enddate": "20261203",

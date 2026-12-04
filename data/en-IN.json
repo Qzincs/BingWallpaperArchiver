@@ -1,6 +1,162 @@
 {
   "images": [
     {
+      "startdate": "20261204",
+      "fullstartdate": "20261204",
+      "enddate": "20261205",
+      "urlbase": "https://www.bing.com/th?id=OHR.CheetahLove_EN-IN8834942764_UHD.jpg",
+      "copyrighttext": "© Andy Rouse/Nature Picture Library",
+      "copyrightlink": "https://www.bing.com/search?q=international+cheetah+day&form=BGALM&filters=HpDate:\"20261203_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Cheetah female and cub, Samburu, Kenya",
+      "description": "As the world's fastest land animals, cheetahs are built for speed. Their slender bodies, semi-retractable claws and long legs and tails help with balance, traction and sharp turns. They can accelerate from 0 to 100 kilometres per hour in just a few seconds – faster than many sports cars. Cheetahs don't roar, instead communicating through chirps, purrs, growls and yelps and can be heard from kilometres away. As remarkable as cheetahs are, they're also one of the most endangered big cats in the world.",
+      "headline": "A lasting spot in the wild",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261204_CheetahLove\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/1.321212,37.201945/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-IN&od=2&shading=flat&pp=1.321212,37.201945;S9;Samburu, Kenya&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 4, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=international+cheetah+day&form=BGABWCTA7&filters=HpDate:\"20261203_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=international+cheetah+day&form=BGABWCTA11&filters=HpDate:\"20261203_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
+      "startdate": "20261203",
+      "fullstartdate": "20261203",
+      "enddate": "20261204",
+      "urlbase": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-IN3320512938_UHD.jpg",
+      "copyrighttext": "© Vincent Grafhorst/Minden Pictures",
+      "copyrightlink": "https://www.bing.com/search?q=Ranthambore+National+Park&form=BGALM&filters=HpDate:\"20261202_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Indian banyan tree on arch ruin, Ranthambore National Park",
+      "description": "Deep within Ranthambore National Park, Indian banyan trees take root. Unlike the trees that grow from the ground up, banyan seeds sprout on branches, buildings or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over huge areas, providing fruit and shelter for wildlife and welcome shade for people.",
+      "headline": "Rooted in history",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261203_FicasBenghalensis\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/27.304257,76.582332/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-IN&od=2&shading=flat&pp=27.304257,76.582332;S9;Ranthambore National Park&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 3, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Ranthambore+National+Park&form=BGABWCTA7&filters=HpDate:\"20261202_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Ranthambore+National+Park&form=BGABWCTA11&filters=HpDate:\"20261202_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261202",
       "fullstartdate": "20261202",
       "enddate": "20261203",

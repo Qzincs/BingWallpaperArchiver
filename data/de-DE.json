@@ -1,6 +1,162 @@
 {
   "images": [
     {
+      "startdate": "20261204",
+      "fullstartdate": "20261204",
+      "enddate": "20261205",
+      "urlbase": "https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_UHD.jpg",
+      "copyrighttext": "© Andy Rouse/Nature Picture Library",
+      "copyrightlink": "https://www.bing.com/search?q=Internationaler+Tag+des+Geparden&form=BGALM&filters=HpDate:\"20261203_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Gepardenweibchen mit Jungtier, Samburu, Kenia",
+      "description": "Als die schnellsten Landtiere der Welt sind Geparden auf Geschwindigkeit ausgelegt. Ihre schlanken Körper, halb einziehbaren Krallen sowie ihre langen Beine und Schwänze verleihen ihnen Gleichgewicht, Bodenhaftung und ermöglichen scharfe Kurven. Sie können in nur wenigen Sekunden von 0 auf 100 km/h beschleunigen – schneller als viele Sportwagen. Geparden brüllen nicht, sondern kommunizieren durch Zwitschern, Schnurren, Knurren und Jaulen, das man schon aus kilometerweiter Entfernung hören kann. Trotz ihrer erstaunlichen Fähigkeiten gehören Geparden zu den am stärksten gefährdeten Großkatzen der Welt.",
+      "headline": "Schnell wie der Blitz",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261204_CheetahLove\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/1.321212,37.201945/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=1.321212,37.201945;S9;Samburu, Kenia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "4. Dez.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Internationaler+Tag+des+Geparden&form=BGABWCTA7&filters=HpDate:\"20261203_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Internationaler+Tag+des+Geparden&form=BGABWCTA11&filters=HpDate:\"20261203_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
+      "startdate": "20261203",
+      "fullstartdate": "20261203",
+      "enddate": "20261204",
+      "urlbase": "https://www.bing.com/th?id=OHR.FicasBenghalensis_DE-DE0055546952_UHD.jpg",
+      "copyrighttext": "© Vincent Grafhorst/Minden Pictures",
+      "copyrightlink": "https://www.bing.com/search?q=Ranthambore-Nationalpark&form=BGALM&filters=HpDate:\"20261202_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien",
+      "description": "Tief im Inneren des Ranthambore-Nationalparks schlagen indische Banyanbäume Wurzeln. Während andere Bäume aus der Erde wachsen, keimen die Samen der Banyanbäume auf Ästen, Gebäuden oder Ruinen, wo sie von vorbeifliegenden Vögeln fallen gelassen wurden. Von dort aus senken sich ihre Luftwurzeln zum Boden hinab und verdicken sich langsam zu Stämmen, die die Äste stützen. So können sich die Feigenbäume über riesige Flächen ausbreiten, Wildtieren Früchte und Schutz bieten und den Menschen willkommenen Schatten spenden.",
+      "headline": "In der Geschichte verwurzelt",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261203_FicasBenghalensis\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/27.304257,76.582332/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=27.304257,76.582332;S9;Ranthambore-Nationalpark&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "3. Dez.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Ranthambore-Nationalpark&form=BGABWCTA7&filters=HpDate:\"20261202_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Ranthambore-Nationalpark&form=BGABWCTA11&filters=HpDate:\"20261202_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261202",
       "fullstartdate": "20261202",
       "enddate": "20261203",
