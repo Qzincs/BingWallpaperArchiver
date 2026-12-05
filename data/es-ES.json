@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261205",
+      "fullstartdate": "20261205",
+      "enddate": "20261206",
+      "urlbase": "https://www.bing.com/th?id=OHR.SanibelMangroves_ES-ES6056121075_UHD.jpg",
+      "copyrighttext": "© Diana Robinson Photography/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Canal+de+Manglares+de+Bowmans+Beach+Isla+Sanibel+Florida&form=BGALM&filters=HpDate:\"20261204_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Canal de manglares de Bowman's Beach, Isla de Sanibel, Florida, EE. UU.",
+      "description": "En Bowman's Beach, un tranquilo canal serpentea por un exuberante paisaje costero. Los manglares prosperan a la orilla del agua, estabilizan la costa y filtran el agua. Sus intrincados sistemas de raíces crean un valioso hábitat para peces, caimanes y algún que otro manatí, a la vez que protegen el litoral de la erosión, las olas y las marejadas ciclónicas. Sus ramas superiores acogen aves como águilas pescadoras, garzas y garcetas. En la imagen de hoy, el canal en calma refleja en el cielo un baño de rosa, púrpura y azul, y crea una vista serena y colorida de la costa de Florida.",
+      "headline": "La vida a la orilla del agua",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261205_SanibelMangroves\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/26.459567,-82.156509/9?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=26.459567,-82.156509;S9;Bowman's Beach, Isla de Sanibel, Florida&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "5 de dic de 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Canal+de+Manglares+de+Bowmans+Beach+Isla+Sanibel+Florida&form=BGABWCTA7&filters=HpDate:\"20261204_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Buscar en la web para obtener más información sobre esta imagen"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Canal+de+Manglares+de+Bowmans+Beach+Isla+Sanibel+Florida&form=BGABWCTA11&filters=HpDate:\"20261204_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Buscar en la web para obtener más información sobre esta imagen"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261204",
       "fullstartdate": "20261204",
       "enddate": "20261205",

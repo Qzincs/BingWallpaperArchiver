@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261205",
+      "fullstartdate": "20261205",
+      "enddate": "20261206",
+      "urlbase": "https://www.bing.com/th?id=OHR.SanibelMangroves_IT-IT1241747655_UHD.jpg",
+      "copyrighttext": "© Diana Robinson Photography/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Canale+tra+Mangrovie+Bowmans+Beach+Sanibel+Island+Florida&form=BGALM&filters=HpDate:\"20261204_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Canale tra le mangrovie, Bowman's Beach, Sanibel Island, Florida, USA",
+      "description": "A Bowman’s Beach, un tranquillo canale si snoda tra le rigogliose mangrovie di Sanibel Island, sulla costa della Florida. Le intricate radici degli alberi proteggono la riva da erosione e mareggiate, offrendo rifugio a pesci, alligatori e lamantini. Tra i rami delle mangrovie trovano invece riparo falchi pescatori, aironi e garzette. Nell’immagine di oggi, questo placido specchio d’acqua riflette le suggestive sfumature rosa, viola e azzurre del cielo. Per un momento, il canale raccoglie tutti i colori della sera, mentre la vita continua a scorrere, discreta, lungo le sue rive.",
+      "headline": "Dove l'acqua incontra la vita",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261205_SanibelMangroves\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/26.459567,-82.156509/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=26.459567,-82.156509;S9;Bowman's Beach, Sanibel Island, Florida&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "5 dicembre 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Canale+tra+Mangrovie+Bowmans+Beach+Sanibel+Island+Florida&form=BGABWCTA7&filters=HpDate:\"20261204_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Cerca nel Web per altre informazioni su questa immagine"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Canale+tra+Mangrovie+Bowmans+Beach+Sanibel+Island+Florida&form=BGABWCTA11&filters=HpDate:\"20261204_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Cerca nel Web per altre informazioni su questa immagine"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261204",
       "fullstartdate": "20261204",
       "enddate": "20261205",
