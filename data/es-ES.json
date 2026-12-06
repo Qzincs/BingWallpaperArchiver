@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261206",
+      "fullstartdate": "20261206",
+      "enddate": "20261207",
+      "urlbase": "https://www.bing.com/th?id=OHR.BlueDanube_ES-ES8407881629_UHD.jpg",
+      "copyrighttext": "© ZoltanGabor/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Basti%c3%b3n+de+los+Pescadores&form=BGALM&filters=HpDate:\"20261205_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Bastión de los Pescadores con vistas al río Danubio, Budapest, Hungría",
+      "description": "Ubicado sobre el Danubio, el Bastión de los Pescadores ofrece amplias vistas de Budapest desde el histórico barrio del Castillo de Buda, parte de un sitio Patrimonio de la Humanidad de la UNESCO. Construido entre 1895 y 1902 para conmemorar el milenario del Estado húngaro, este bastión de inspiración medieval cuenta con siete torres que simbolizan a los jefes magiares asociados con la fundación de Hungría en el año 895. En la imagen de hoy, las torres de piedra del Bastión, dignas de un cuento, se asoman al serpenteante Danubio hacia el destacado edificio del Parlamento húngaro, mientras el resto de Budapest resplandece bajo un colorido cielo vespertino, creando un panorama onírico y cinematográfico.",
+      "headline": "Panorama de cuento",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261206_BlueDanube\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/47.502151,19.034719/13?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=47.502151,19.034719;S9;Bastión de los Pescadores, Budapest, Hungría&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "6 de dic de 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Basti%c3%b3n+de+los+Pescadores&form=BGABWCTA7&filters=HpDate:\"20261205_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Buscar en la web para obtener más información sobre esta imagen"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Basti%c3%b3n+de+los+Pescadores&form=BGABWCTA11&filters=HpDate:\"20261205_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Buscar en la web para obtener más información sobre esta imagen"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261205",
       "fullstartdate": "20261205",
       "enddate": "20261206",

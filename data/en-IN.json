@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261206",
+      "fullstartdate": "20261206",
+      "enddate": "20261207",
+      "urlbase": "https://www.bing.com/th?id=OHR.BlueDanube_EN-IN9151016317_UHD.jpg",
+      "copyrighttext": "© ZoltanGabor/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=fishermans+bastion&form=BGALM&filters=HpDate:\"20261205_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary",
+      "description": "Perched high above the Danube River, Fisherman's Bastion offers sweeping views across Budapest from the historic Buda Castle District, part of a UNESCO World Heritage Site. Built between 1895 and 1902 to mark the Hungarian state's millennial anniversary, the medieval-inspired structure features seven towers symbolising the Magyar chieftains associated with the founding of Hungary in 895. In today's image, the Bastion's stone towers look across the winding Danube towards the prominent Hungarian Parliament Building, while the rest of Budapest glows beneath a colourful evening sky, creating a dreamy, cinematic panorama.",
+      "headline": "Storybook panorama",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261206_BlueDanube\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/47.502151,19.034719/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-IN&od=2&shading=flat&pp=47.502151,19.034719;S9;Fisherman's Bastion, Budapest, Hungary&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 6, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=fishermans+bastion&form=BGABWCTA7&filters=HpDate:\"20261205_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=fishermans+bastion&form=BGABWCTA11&filters=HpDate:\"20261205_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261205",
       "fullstartdate": "20261205",
       "enddate": "20261206",

@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261206",
+      "fullstartdate": "20261206",
+      "enddate": "20261207",
+      "urlbase": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_UHD.jpg",
+      "copyrighttext": "© ZoltanGabor/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=bastion+des+p%c3%aacheurs&form=BGALM&filters=HpDate:\"20261205_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie",
+      "description": "Perché au-dessus du Danube, le Bastion des Pêcheurs offre une vue imprenable sur Budapest depuis le quartier historique du château de Buda, inscrit au patrimoine mondial de l’UNESCO. Construit entre 1895 et 1902 pour marquer le millénaire de l’État hongrois, cet édifice de style médiévale comporte sept tours symbolisant les chefs magyars associés à la fondation de la Hongrie en 895.",
+      "headline": "Millénaire d'une nation",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261206_BlueDanube\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/47.502151,19.034719/9?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=47.502151,19.034719;S9;Le Bastion des pêcheurs&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "6 déc. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=bastion+des+p%c3%aacheurs&form=BGABWCTA7&filters=HpDate:\"20261205_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Rechercher sur le web pour en savoir plus sur cette image"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=bastion+des+p%c3%aacheurs&form=BGABWCTA11&filters=HpDate:\"20261205_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Rechercher sur le web pour en savoir plus sur cette image"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261205",
       "fullstartdate": "20261205",
       "enddate": "20261206",

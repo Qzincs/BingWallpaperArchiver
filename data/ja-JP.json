@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261206",
+      "fullstartdate": "20261206",
+      "enddate": "20261207",
+      "urlbase": "https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_UHD.jpg",
+      "copyrighttext": "© ZoltanGabor/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=%e6%bc%81%e5%a4%ab%e3%81%ae%e7%a0%a6&form=BGALM&filters=HpDate:\"20261205_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "ドナウ川を見下ろす漁夫の砦、ブダペスト、ハンガリー",
+      "description": "ハンガリーの首都ブダペストにある漁夫の砦は、ドナウ川と美しい街並みを一望できる人気のスポットです。1895年から1902年にかけて建てられたこの建物には、ハンガリー建国に関わった7つの部族を象徴する塔が並んでいます。おとぎ話に出てきそうな石造りの塔の向こうには、ゆったりと流れるドナウ川と壮麗な国会議事堂が見えます。夕暮れには街が色鮮やかな空に包まれ、まるで映画のワンシーンのような景色が広がります。",
+      "headline": "おとぎ話のような絶景",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261206_BlueDanube\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/47.502151,19.034719/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=47.502151,19.034719;S9;漁夫の砦、ブダペスト、ハンガリー&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 年 12月 月 6 日",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e6%bc%81%e5%a4%ab%e3%81%ae%e7%a0%a6&form=BGABWCTA7&filters=HpDate:\"20261205_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "この画像について詳しく知るには、Web を検索してください"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e6%bc%81%e5%a4%ab%e3%81%ae%e7%a0%a6&form=BGABWCTA11&filters=HpDate:\"20261205_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "この画像について詳しく知るには、Web を検索してください"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261205",
       "fullstartdate": "20261205",
       "enddate": "20261206",
