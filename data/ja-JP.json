@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261207",
+      "fullstartdate": "20261207",
+      "enddate": "20261208",
+      "urlbase": "https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg",
+      "copyrighttext": "© sara_winter/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=%e3%83%a2%e3%83%ac%e3%83%bc%e3%83%b3%e6%b9%96+%e3%83%90%e3%83%b3%e3%83%95%e5%9b%bd%e7%ab%8b%e5%85%ac%e5%9c%92&form=BGALM&filters=HpDate:\"20261206_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "モレーン湖、バンフ国立公園、カナダ",
+      "description": "カナダのバンフ国立公園にあるモレーン湖は、ターコイズブルーの湖水と雄大な山々が美しい場所です。周囲には「テン・ピークス」と呼ばれる山々がそびえ、湖畔には針葉樹の森が広がっています。この湖の鮮やかな色の秘密は、氷河の雪解け水に含まれる細かな岩の粒です。水中に漂う粒が太陽の光を散乱させることで、湖が青緑色に輝いて見えるのです。湖畔の散策路からは、カナディアンロッキーの雄大な景色を楽しめます。",
+      "headline": "バンフが誇る絶景",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261207_BNPsunrise\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/51.322564,-116.18616/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=51.322564,-116.18616;S9;モレーン湖、バンフ国立公園&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 年 12月 月 7 日",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e3%83%a2%e3%83%ac%e3%83%bc%e3%83%b3%e6%b9%96+%e3%83%90%e3%83%b3%e3%83%95%e5%9b%bd%e7%ab%8b%e5%85%ac%e5%9c%92&form=BGABWCTA7&filters=HpDate:\"20261206_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "この画像について詳しく知るには、Web を検索してください"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e3%83%a2%e3%83%ac%e3%83%bc%e3%83%b3%e6%b9%96+%e3%83%90%e3%83%b3%e3%83%95%e5%9b%bd%e7%ab%8b%e5%85%ac%e5%9c%92&form=BGABWCTA11&filters=HpDate:\"20261206_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "この画像について詳しく知るには、Web を検索してください"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261206",
       "fullstartdate": "20261206",
       "enddate": "20261207",

@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261207",
+      "fullstartdate": "20261207",
+      "enddate": "20261208",
+      "urlbase": "https://www.bing.com/th?id=OHR.BNPsunrise_IT-IT2933010710_UHD.jpg",
+      "copyrighttext": "© sara_winter/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Lago+Moraine+Parco+Nazionale+Banff&form=BGALM&filters=HpDate:\"20261206_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Lago Moraine, Parco Nazionale Banff, Canada",
+      "description": "Incastonato tra le cime imponenti del Parco Nazionale Banff, il lago Moraine è considerato come uno dei più spettacolari del Canada. Le sue acque turchesi, alimentate dai ghiacciai, riflettono perfettamente le iconiche vette della Valle dei Dieci Picchi. A donare al lago il suo suggestivo colore, sono minuscole particelle di roccia trasportate dall’acqua di fusione, che diffondono la luce del sole. Rigogliosi boschi di abeti fanno da cornice al paesaggio, ricco di sentieri con scorci mozzafiato sulle Montagne Rocciose canadesi. È un luogo modellato dal ghiaccio e dal tempo, dove a ogni passo la natura offre una nuova prospettiva.",
+      "headline": "La bellezza di Banff",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261207_BNPsunrise\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/51.322564,-116.18616/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=51.322564,-116.18616;S9;Lago Moraine, Parco Nazionale Banff&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "7 dicembre 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Lago+Moraine+Parco+Nazionale+Banff&form=BGABWCTA7&filters=HpDate:\"20261206_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Cerca nel Web per altre informazioni su questa immagine"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Lago+Moraine+Parco+Nazionale+Banff&form=BGABWCTA11&filters=HpDate:\"20261206_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Cerca nel Web per altre informazioni su questa immagine"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261206",
       "fullstartdate": "20261206",
       "enddate": "20261207",

@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261207",
+      "fullstartdate": "20261207",
+      "enddate": "20261208",
+      "urlbase": "http://ts4.tc.mm.bing.net/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg",
+      "copyrighttext": "© HuanPhoto/Shutterstock",
+      "copyrightlink": "https://www.bing.com/search?q=%e5%a4%a7%e9%9b%aa%e8%8a%82%e6%b0%94&form=BGALM&filters=HpDate:\"20261206_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "喀纳斯冬日雪景，新疆，中国",
+      "description": "在中国传统文化中，大雪意味着仲冬时节正式拉开序幕。随着气温逐渐下降，雪花纷纷飘落，大地也进入静谧的休养时节。中国各地延续着丰富的冬日习俗：北方人家忙着腌制肉食、储藏冬菜，为寒冬做好准备；人们也会围坐一桌，品尝温热滋补的时令美食，在团聚中感受冬日的温情。从迎接初雪到围炉共享家常滋味，这些传统习俗承载着中国人顺应时节、珍惜生活的朴素智慧。",
+      "headline": "冬日的静谧雪境",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261207_DaxueY26\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 12月 7",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e5%a4%a7%e9%9b%aa%e8%8a%82%e6%b0%94&form=BGABWCTA7&filters=HpDate:\"20261206_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "搜索 Web 以了解有关此图片的详细信息",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e5%a4%a7%e9%9b%aa%e8%8a%82%e6%b0%94&form=BGABWCTA11&filters=HpDate:\"20261206_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "搜索 Web 以了解有关此图片的详细信息"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261206",
       "fullstartdate": "20261206",
       "enddate": "20261207",

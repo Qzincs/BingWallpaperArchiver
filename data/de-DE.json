@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261207",
+      "fullstartdate": "20261207",
+      "enddate": "20261208",
+      "urlbase": "https://www.bing.com/th?id=OHR.BNPsunrise_DE-DE5003533892_UHD.jpg",
+      "copyrighttext": "© sara_winter/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Moraine+Lake+im+Banff-Nationalpark&form=BGALM&filters=HpDate:\"20261206_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Moraine Lake, Banff-Nationalpark, Kanada",
+      "description": "Eingebettet zwischen den schroffen Gipfeln des Banff-Nationalparks bietet der Moraine Lake eine der beeindruckendsten Berglandschaften Kanadas. Sein strahlend türkisfarbenes Wasser wird von Gletschern gespeist und ist umgeben von den hoch aufragenden Gipfeln des „Valley of the Ten Peaks“. Die auffällige Farbe des Sees entsteht durch feine Gesteinspartikel, die vom Gletscherschmelzwasser mitgeführt werden und das Sonnenlicht reflektieren. Das Ufer wird von Fichten- und Tannenwäldern eingerahmt, während Wanderwege unterschiedliche Blickwinkel auf die umliegenden kanadischen Rocky Mountains bieten. Eine Landschaft, geformt von Eis, Fels und dem Lauf der Zeit.",
+      "headline": "Strahlende Schönheit",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261207_BNPsunrise\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/51.322564,-116.18616/3?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=51.322564,-116.18616;S9;Moraine Lake, Banff-Nationalpark&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "7. Dez.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Moraine+Lake+im+Banff-Nationalpark&form=BGABWCTA7&filters=HpDate:\"20261206_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Moraine+Lake+im+Banff-Nationalpark&form=BGABWCTA11&filters=HpDate:\"20261206_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261206",
       "fullstartdate": "20261206",
       "enddate": "20261207",
