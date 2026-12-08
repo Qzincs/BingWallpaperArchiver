@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261208",
+      "fullstartdate": "20261208",
+      "enddate": "20261209",
+      "urlbase": "http://ts4.tc.mm.bing.net/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg",
+      "copyrighttext": "© Roberto Moiola/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=%e5%9c%a3%e8%af%9e%e6%a0%91&form=BGALM&filters=HpDate:\"20261207_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰",
+      "description": "在北极圈以北，芬兰拉普兰漫长的冬夜为绚丽的北极光提供了一片漆黑的天幕。带电的太阳粒子撞击地球高层大气中的气体，便形成了这场夜空奇观。在这一地区，一年中大约有200个夜晚可以观赏到北极光。这里白雪覆盖的常青树林中，还生长着这个季节最为人熟悉的象征之一：圣诞树。在今天的图片中，莱维一棵覆满白雪的常青树上方，明亮的绿色光带掠过夜空，宛如雪景球中的冬日世界。",
+      "headline": "北极光之舞",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261208_LaplandTree\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 12月 8",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e5%9c%a3%e8%af%9e%e6%a0%91&form=BGABWCTA7&filters=HpDate:\"20261207_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "搜索 Web 以了解有关此图片的详细信息",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e5%9c%a3%e8%af%9e%e6%a0%91&form=BGABWCTA11&filters=HpDate:\"20261207_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "搜索 Web 以了解有关此图片的详细信息"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261207",
       "fullstartdate": "20261207",
       "enddate": "20261208",

@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261208",
+      "fullstartdate": "20261208",
+      "enddate": "20261209",
+      "urlbase": "https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_UHD.jpg",
+      "copyrighttext": "© Roberto Moiola/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Nordlichter&form=BGALM&filters=HpDate:\"20261207_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland",
+      "description": "Nördlich des Polarkreises sorgen lange Winternächte im finnischen Lappland für eine dunkle Bühne, auf der sich die faszinierenden Nordlichter perfekt in Szene setzen können. Dieses spektakuläre Naturschauspiel zeigt sich an etwa 200 Nächten im Jahr, wenn geladene Sonnenpartikel auf Gase in der oberen Erdatmosphäre treffen. Die schneebedeckten Nadelwälder beherbergen zudem eines der bekanntesten Symbole dieser Jahreszeit: den Weihnachtsbaum. Auf dem heutigen Bild ziehen leuchtend grüne Lichtstreifen am Nachthimmel über einen schneebedeckten Tannenbaum in Levi und schaffen eine winterliche Szene, die direkt aus einer Schneekugel stammen könnte – ein passender Anblick für die Adventzeit.",
+      "headline": "Tanz der Nordlichter",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261208_LaplandTree\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/67.783147,24.867787/3?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=67.783147,24.867787;S9;Levi, Lappland, Finnland&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "8. Dez.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Nordlichter&form=BGABWCTA7&filters=HpDate:\"20261207_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Nordlichter&form=BGABWCTA11&filters=HpDate:\"20261207_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261207",
       "fullstartdate": "20261207",
       "enddate": "20261208",

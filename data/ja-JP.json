@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261208",
+      "fullstartdate": "20261208",
+      "enddate": "20261209",
+      "urlbase": "https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_UHD.jpg",
+      "copyrighttext": "© Roberto Moiola/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=%e3%83%ac%e3%83%b4%e3%82%a3+%e3%83%a9%e3%83%83%e3%83%97%e3%83%a9%e3%83%b3%e3%83%89+%e3%82%aa%e3%83%bc%e3%83%ad%e3%83%a9&form=BGALM&filters=HpDate:\"20261207_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "オーロラの下に広がる雪の森、レヴィ、ラップランド地方、フィンランド",
+      "description": "フィンランド北部のラップランド地方では、冬になると長い夜が続き、美しいオーロラを楽しめます。オーロラは、太陽から飛んできた粒子が地球の大気とぶつかることで生まれる光の現象です。この地域では年間約200日、オーロラが見られるといわれています。写真では、レヴィの雪に覆われた森の上に緑色のオーロラがゆらゆらと広がり、雪をまとった一本の常緑樹が浮かび上がっています。まるでスノードームの中に迷い込んだような、幻想的な冬の風景です。",
+      "headline": "夜空に舞うオーロラ",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261208_LaplandTree\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/67.783147,24.867787/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=67.783147,24.867787;S9;レヴィ、フィンランドのラップランド地方&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 年 12月 月 8 日",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e3%83%ac%e3%83%b4%e3%82%a3+%e3%83%a9%e3%83%83%e3%83%97%e3%83%a9%e3%83%b3%e3%83%89+%e3%82%aa%e3%83%bc%e3%83%ad%e3%83%a9&form=BGABWCTA7&filters=HpDate:\"20261207_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "この画像について詳しく知るには、Web を検索してください"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e3%83%ac%e3%83%b4%e3%82%a3+%e3%83%a9%e3%83%83%e3%83%97%e3%83%a9%e3%83%b3%e3%83%89+%e3%82%aa%e3%83%bc%e3%83%ad%e3%83%a9&form=BGABWCTA11&filters=HpDate:\"20261207_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "この画像について詳しく知るには、Web を検索してください"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261207",
       "fullstartdate": "20261207",
       "enddate": "20261208",
