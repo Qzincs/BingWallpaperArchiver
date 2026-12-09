@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261209",
+      "fullstartdate": "20261209",
+      "enddate": "20261210",
+      "urlbase": "https://www.bing.com/th?id=OHR.TempleApollo_JA-JP1825412571_UHD.jpg",
+      "copyrighttext": "© ozgurdonmaz/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=%e3%82%b7%e3%83%87+%e3%82%a2%e3%83%9d%e3%83%ad%e3%83%b3%e7%a5%9e%e6%ae%bf&form=BGALM&filters=HpDate:\"20261208_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "アポロン神殿、シデ、アンタルヤ、トルコ",
+      "description": "トルコ南部の地中海沿岸にあるシデには、古代ローマ時代のアポロン神殿が残っています。紀元150年ごろに建てられたこの神殿は、音楽や光をつかさどる神アポロンに捧げられたものです。夕暮れには、歴史を感じさせる石柱が黄金色に照らされ、青く染まる空との美しいコントラストを見せてくれます。",
+      "headline": "黄金色に輝く古代遺跡",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261209_TempleApollo\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/36.763991,31.386588/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=36.763991,31.386588;S9;アポロン神殿、シデ、トルコ&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 年 12月 月 9 日",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e3%82%b7%e3%83%87+%e3%82%a2%e3%83%9d%e3%83%ad%e3%83%b3%e7%a5%9e%e6%ae%bf&form=BGABWCTA7&filters=HpDate:\"20261208_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "この画像について詳しく知るには、Web を検索してください"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e3%82%b7%e3%83%87+%e3%82%a2%e3%83%9d%e3%83%ad%e3%83%b3%e7%a5%9e%e6%ae%bf&form=BGABWCTA11&filters=HpDate:\"20261208_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "この画像について詳しく知るには、Web を検索してください"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261208",
       "fullstartdate": "20261208",
       "enddate": "20261209",

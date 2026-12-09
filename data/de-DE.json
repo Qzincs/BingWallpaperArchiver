@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261209",
+      "fullstartdate": "20261209",
+      "enddate": "20261210",
+      "urlbase": "https://www.bing.com/th?id=OHR.TempleApollo_DE-DE5931597426_UHD.jpg",
+      "copyrighttext": "© ozgurdonmaz/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Apollon-Tempel+Antalya&form=BGALM&filters=HpDate:\"20261208_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Apollon-Tempel in Side, Antalya, Türkei",
+      "description": "Der antike Apollon-Tempel an der Mittelmeerküste in Antalya, Türkei, empfängt seit fast 2.000 Jahren Besucher. Einst Teil der griechisch-römischen Siedlung Side, sind die erhaltenen Säulen und Ruinen des Tempels heute ein eindrucksvolles Zeugnis der Zivilisationen, die diese Hafenstadt geprägt haben. Der um 150 n. Chr. erbaute und dem Gott der Musik, der Harmonie und des Lichts gewidmete römische Tempel ist nach wie vor eine der bemerkenswertesten historischen Sehenswürdigkeiten der Region. Auf dem heutigen Bild werden die jahrhundertealten Steine ins rechte Licht gerückt und schaffen so in der Abenddämmerung eine stimmungsvolle Begegnung zwischen Vergangenheit und Gegenwart.",
+      "headline": "Im Glanz der Geschichte",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261209_TempleApollo\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/36.763991,31.386588/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=36.763991,31.386588;S9;Apollon-Tempel, Side, Türkei&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "9. Dez.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Apollon-Tempel+Antalya&form=BGABWCTA7&filters=HpDate:\"20261208_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Apollon-Tempel+Antalya&form=BGABWCTA11&filters=HpDate:\"20261208_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261208",
       "fullstartdate": "20261208",
       "enddate": "20261209",

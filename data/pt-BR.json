@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261209",
+      "fullstartdate": "20261209",
+      "enddate": "20261210",
+      "urlbase": "https://www.bing.com/th?id=OHR.TempleApollo_PT-BR1729064860_UHD.jpg",
+      "copyrighttext": "© ozgurdonmaz/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Templo+de+Apolo+Ant%c3%a1lia&form=BGALM&filters=HpDate:\"20261209_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Templo de Apolo em Side, Antália, Turquia",
+      "description": "Na costa do Mediterrâneo, em Antália, na Turquia, o antigo Templo de Apolo recebe visitantes há quase 2 mil anos. O templo fazia parte da antiga cidade greco-romana de Side, e suas colunas e ruínas que sobreviveram até hoje são um testemunho marcante das civilizações que moldaram essa cidade portuária. Construído por volta de 150 d.C. e dedicado ao deus da música, da harmonia e da luz, o templo romano continua sendo uma das atrações históricas mais notáveis da região. Na imagem de hoje, as pedras centenárias brilham sob luzes douradas e um céu azul ao entardecer, criando uma atmosfera em que passado e presente parecem se encontrar.",
+      "headline": "Apolo caprichou no dourado",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261209_TempleApollo\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/36.763991,31.386588/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=36.763991,31.386588;S9;Templo de Apolo em Side, Antália&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "9 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Templo+de+Apolo+Ant%c3%a1lia&form=BGABWCTA7&filters=HpDate:\"20261209_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Templo+de+Apolo+Ant%c3%a1lia&form=BGABWCTA11&filters=HpDate:\"20261209_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261208",
       "fullstartdate": "20261208",
       "enddate": "20261209",

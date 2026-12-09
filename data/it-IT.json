@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261209",
+      "fullstartdate": "20261209",
+      "enddate": "20261210",
+      "urlbase": "https://www.bing.com/th?id=OHR.TempleApollo_IT-IT5531349211_UHD.jpg",
+      "copyrighttext": "© ozgurdonmaz/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Tempio+di+Apollo+Antalya&form=BGALM&filters=HpDate:\"20261208_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Tempio di Apollo a Side, Antalya, Turchia",
+      "description": "Sulla costa mediterranea della Turchia, le colonne del Tempio di Apollo vegliano su Side da quasi duemila anni. Costruito intorno al 150 d.C. e dedicato al dio della musica, dell’armonia e della luce, il tempio è oggi una testimonianza indelebile delle civiltà che in passato abitavano questa antica città portuale greco-romana. Nell’immagine, le rovine secolari risplendono sotto luci dorate, mentre il cielo si tinge del blu sempre più scuro del crepuscolo. Tra le colonne millenarie, passato e presente sembrano incontrarsi per un istante, in un’atmosfera solenne sospesa nella storia.",
+      "headline": "La storia si tinge di oro",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261209_TempleApollo\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/36.763991,31.386588/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=36.763991,31.386588;S9;Tempio di Apollo, Side, Antalya, Turchia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "9 dicembre 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Tempio+di+Apollo+Antalya&form=BGABWCTA7&filters=HpDate:\"20261208_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Cerca nel Web per altre informazioni su questa immagine"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Tempio+di+Apollo+Antalya&form=BGABWCTA11&filters=HpDate:\"20261208_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Cerca nel Web per altre informazioni su questa immagine"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261208",
       "fullstartdate": "20261208",
       "enddate": "20261209",
