@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261210",
+      "fullstartdate": "20261210",
+      "enddate": "20261211",
+      "urlbase": "https://www.bing.com/th?id=OHR.CheshireDeer_ES-ES4653536997_UHD.jpg",
+      "copyrighttext": "© Ben Hall/Nature Picture Library",
+      "copyrightlink": "https://www.bing.com/search?q=gamos+en+la+naturaleza&form=BGALM&filters=HpDate:\"20261209_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Gamo al amanecer, Cheshire, Inglaterra",
+      "description": "Entre los bosques del noroeste de Inglaterra, un gamo aparece en la imagen de hoy con el aliento visible mientras la luz dorada del sol se cuela entre los árboles y convierte su paseo matutino en una escena encantadora. Los gamos se reconocen fácilmente por su porte elegante y sus características astas, que en los machos adultos crecen hasta adoptar una forma ancha y aplanada. El color de su pelaje puede variar, desde el familiar castaño moteado hasta tonos mucho más oscuros o casi blancos. Vistos desde hace siglos recorriendo libremente bosques y campos, los gamos son una imagen habitual en los bosques, pastizales y parques británicos.",
+      "headline": "El aliento de lo salvaje",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261210_CheshireDeer\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/53.238113,-2.534574/10?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=53.238113,-2.534574;S9;Cheshire, Inglaterra&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "10 de dic de 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=gamos+en+la+naturaleza&form=BGABWCTA7&filters=HpDate:\"20261209_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Buscar en la web para obtener más información sobre esta imagen"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=gamos+en+la+naturaleza&form=BGABWCTA11&filters=HpDate:\"20261209_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Buscar en la web para obtener más información sobre esta imagen"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261209",
       "fullstartdate": "20261209",
       "enddate": "20261210",

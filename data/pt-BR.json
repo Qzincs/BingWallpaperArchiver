@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261210",
+      "fullstartdate": "20261210",
+      "enddate": "20261211",
+      "urlbase": "https://www.bing.com/th?id=OHR.CheshireDeer_PT-BR7829555728_UHD.jpg",
+      "copyrighttext": "© Ben Hall/Nature Picture Library",
+      "copyrightlink": "https://www.bing.com/search?q=O+Gamo&form=BGALM&filters=HpDate:\"20261210_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Gamo ao amanhecer, Cheshire, Inglaterra",
+      "description": "Entre as matas do noroeste da Inglaterra, um gamo surge na imagem de hoje, com a respiração visível enquanto a luz dourada do sol se filtra por entre as árvores, transformando seu passeio matinal em uma cena encantadora. Os gamos são facilmente reconhecidos pelo porte elegante e pelas galhadas características, que, nos machos adultos, assumem uma forma larga e achatada. Sua pelagem pode variar de cor, desde o conhecido tom castanho com manchas claras até tonalidades muito mais escuras ou quase brancas. Há séculos circulando livremente por florestas e áreas rurais, os gamos são uma presença comum em matas, campos e parques britânicos.",
+      "headline": "A natureza deu bom dia",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261210_CheshireDeer\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/53.238113,-2.534574/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=53.238113,-2.534574;S9;Cheshire, Inglaterra&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "10 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=O+Gamo&form=BGABWCTA7&filters=HpDate:\"20261210_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=O+Gamo&form=BGABWCTA11&filters=HpDate:\"20261210_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261209",
       "fullstartdate": "20261209",
       "enddate": "20261210",

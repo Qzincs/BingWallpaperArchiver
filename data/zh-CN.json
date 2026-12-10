@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261210",
+      "fullstartdate": "20261210",
+      "enddate": "20261211",
+      "urlbase": "http://ts2.tc.mm.bing.net/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg",
+      "copyrighttext": "© Ben Hall/Nature Picture Library",
+      "copyrightlink": "https://www.bing.com/search?q=%e9%bb%87%e9%b9%bf&form=BGALM&filters=HpDate:\"20261209_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "黎明时分的黇鹿，柴郡，英格兰",
+      "description": "在英格兰西北部的树林间，今天图片中的一只黇鹿缓缓现身。金色阳光穿过树木，映出它呼出的白气，让清晨的漫步化作迷人的景象。黇鹿身形优雅，鹿角独具特色，很容易辨认；成年雄鹿的鹿角会长得宽大而扁平。它们的毛色各异，既有常见的带斑点栗色，也有深色甚至近乎白色。几个世纪以来，黇鹿一直在林野间自由活动，在英国的林地、草原和公园中都很常见。",
+      "headline": "荒野的呼吸",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261210_CheshireDeer\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 12月 10",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e9%bb%87%e9%b9%bf&form=BGABWCTA7&filters=HpDate:\"20261209_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "搜索 Web 以了解有关此图片的详细信息",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e9%bb%87%e9%b9%bf&form=BGABWCTA11&filters=HpDate:\"20261209_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "搜索 Web 以了解有关此图片的详细信息"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261209",
       "fullstartdate": "20261209",
       "enddate": "20261210",

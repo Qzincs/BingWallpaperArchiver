@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261210",
+      "fullstartdate": "20261210",
+      "enddate": "20261211",
+      "urlbase": "https://www.bing.com/th?id=OHR.CheshireDeer_JA-JP8082534450_UHD.jpg",
+      "copyrighttext": "© Ben Hall/Nature Picture Library",
+      "copyrightlink": "https://www.bing.com/search?q=%e3%83%80%e3%83%9e%e3%82%b8%e3%82%ab&form=BGALM&filters=HpDate:\"20261209_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "夜明けのダマジカ、チェシャー州、イングランド",
+      "description": "イングランド北西部の森では、朝日を浴びながら歩くダマジカが姿を現します。冷たい朝の空気の中、白い息がふわりと浮かび上がり、幻想的な景色をつくり出しています。ダマジカは、オスの角が手のひらのように平たく広がるのが特徴です。毛の色もさまざまで、白い斑点のある茶色から、黒に近い色や白っぽいものまで見られます。イギリスの森や草原、公園などで長く親しまれてきたシカです。",
+      "headline": "森に漂う白い息",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261210_CheshireDeer\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/53.238113,-2.534574/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=53.238113,-2.534574;S9;チェシャー州、イングランド&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 年 12月 月 10 日",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e3%83%80%e3%83%9e%e3%82%b8%e3%82%ab&form=BGABWCTA7&filters=HpDate:\"20261209_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "この画像について詳しく知るには、Web を検索してください"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e3%83%80%e3%83%9e%e3%82%b8%e3%82%ab&form=BGABWCTA11&filters=HpDate:\"20261209_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "この画像について詳しく知るには、Web を検索してください"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261209",
       "fullstartdate": "20261209",
       "enddate": "20261210",

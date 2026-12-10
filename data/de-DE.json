@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261210",
+      "fullstartdate": "20261210",
+      "enddate": "20261211",
+      "urlbase": "https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_UHD.jpg",
+      "copyrighttext": "© Ben Hall/Nature Picture Library",
+      "copyrightlink": "https://www.bing.com/search?q=Damhirsch&form=BGALM&filters=HpDate:\"20261209_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Damhirsch im Morgengrauen, Cheshire, England",
+      "description": "Versteckt in den Wäldern im Nordwesten Englands taucht auf dem heutigen Bild ein Damhirsch auf; sein Atem ist sichtbar, während goldenes Sonnenlicht zwischen den Bäumen hindurchströmt und seinen morgendlichen Spaziergang in eine märchenhafte Szene verwandelt. Damhirsche sind leicht an ihrem anmutigen Körperbau und ihrem charakteristischen Geweih zu erkennen, das bei ausgewachsenen Männchen eine breite und abgeflachte Form annimmt. Die Farbe ihres Fellkleids kann variieren, vom bekannten fleckigen Kastanienbraun bis hin zu deutlich dunkleren oder fast weißen Farbtönen. Seit Jahrhunderten streifen Damhirsche frei durch die Landschaft und sind ein vertrauter Anblick in britischen Wäldern, Wiesen und Parks.",
+      "headline": "Ein Hauch von Wildnis",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261210_CheshireDeer\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/53.238113,-2.534574/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=53.238113,-2.534574;S9;Cheshire, England&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "10. Dez.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Damhirsch&form=BGABWCTA7&filters=HpDate:\"20261209_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Damhirsch&form=BGABWCTA11&filters=HpDate:\"20261209_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261209",
       "fullstartdate": "20261209",
       "enddate": "20261210",
