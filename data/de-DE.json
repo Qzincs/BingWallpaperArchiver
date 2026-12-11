@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261211",
+      "fullstartdate": "20261211",
+      "enddate": "20261212",
+      "urlbase": "https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_UHD.jpg",
+      "copyrighttext": "© Anand Purohit/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Internationaler+Tag+der+Berge&form=BGALM&filters=HpDate:\"20261210_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Panoramablick auf die Gipfel des Himalaya von Chopta, Uttarakhand, Indien",
+      "description": "Willkommen im Himalaya, Heimat der höchsten Gipfel der Welt und von mehr als 50 Millionen Menschen. Die Bergkette erstreckt sich über eine Länge von rund 2.400 Kilometern durch fünf Länder und reicht vom tropischen Klima der Ausläufer bis hin zu den unwirtlichen, vereisten Gipfeln des Everest und des K2. Dieses eindrucksvolle Gebirge ist zudem die Quelle großer Flüsse und Tausender Gletscher. Doch durch den Klimawandel schmelzen diese Gletscher und die Gletscherseen werden zunehmend instabil, was neue Gefahren für die Bewohner der Region mit sich bringt.",
+      "headline": "Giganten der Natur",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261211_ChoptaTrek\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/30.489223,79.205186/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=30.489223,79.205186;S9;Chopta, Uttarakhand&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "11. Dez.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Internationaler+Tag+der+Berge&form=BGABWCTA7&filters=HpDate:\"20261210_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Internationaler+Tag+der+Berge&form=BGABWCTA11&filters=HpDate:\"20261210_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261210",
       "fullstartdate": "20261210",
       "enddate": "20261211",

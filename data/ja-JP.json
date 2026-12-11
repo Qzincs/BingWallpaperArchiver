@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261211",
+      "fullstartdate": "20261211",
+      "enddate": "20261212",
+      "urlbase": "https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_UHD.jpg",
+      "copyrighttext": "© anand purohit/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=%e5%9b%bd%e9%9a%9b%e5%b1%b1%e5%b2%b3%e3%83%87%e3%83%bc&form=BGALM&filters=HpDate:\"20261210_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "チョプタから望むヒマラヤの峰々のパノラマ、ウッタラーカンド州、インド",
+      "description": "世界屈指の高峰がそびえるヒマラヤ山脈へようこそ。5カ国にまたがり、約2,400kmにわたって連なるこの山脈には、5,000万人以上の人々が暮らしています。ふもとには熱帯のような気候が広がる一方、エベレストなどの山頂は雪と氷に覆われています。多くの大河の水源にもなっていますが、気候変動によって氷河の融解が進み、山あいの暮らしにも影響が出ています。12月11日の「国際山岳デー」は、そんな山々の魅力と課題に目を向ける日です。写真は、インド北部ウッタラーカンド州のチョプタから望む、夕日に照らされたガルワール・ヒマラヤの峰々です。",
+      "headline": "大自然の巨人たち",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261211_ChoptaTrek\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/30.489223,79.205186/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=30.489223,79.205186;S9;チョプタ、ウッタラーカンド州&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 年 12月 月 11 日",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e5%9b%bd%e9%9a%9b%e5%b1%b1%e5%b2%b3%e3%83%87%e3%83%bc&form=BGABWCTA7&filters=HpDate:\"20261210_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "この画像について詳しく知るには、Web を検索してください"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e5%9b%bd%e9%9a%9b%e5%b1%b1%e5%b2%b3%e3%83%87%e3%83%bc&form=BGABWCTA11&filters=HpDate:\"20261210_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "この画像について詳しく知るには、Web を検索してください"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261210",
       "fullstartdate": "20261210",
       "enddate": "20261211",

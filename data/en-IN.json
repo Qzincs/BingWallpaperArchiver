@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261211",
+      "fullstartdate": "20261211",
+      "enddate": "20261212",
+      "urlbase": "https://www.bing.com/th?id=OHR.ChoptaTrek_EN-IN9978785543_UHD.jpg",
+      "copyrighttext": "© anand purohit/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=international+mountain+day&form=BGALM&filters=HpDate:\"20261210_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand",
+      "description": "Welcome to the Himalayas, home to some of the world's highest peaks, and more than 50 million people. Stretching roughly 2,400 km across five countries, temperatures range from tropical climates in their foothills to the hostile frozen peaks of Everest and K2. This spectacular range is also the source of major rivers and thousands of glaciers. But with climate change, the glaciers are melting and glacial lakes are growing more unstable, bringing new dangers to mountain communities.",
+      "headline": "Celebrating nature's giants",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261211_ChoptaTrek\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/30.489223,79.205186/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-IN&od=2&shading=flat&pp=30.489223,79.205186;S9;Chopta, Uttarakhand&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 11, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=international+mountain+day&form=BGABWCTA7&filters=HpDate:\"20261210_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=international+mountain+day&form=BGABWCTA11&filters=HpDate:\"20261210_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261210",
       "fullstartdate": "20261210",
       "enddate": "20261211",

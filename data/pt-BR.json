@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261211",
+      "fullstartdate": "20261211",
+      "enddate": "20261212",
+      "urlbase": "https://www.bing.com/th?id=OHR.ChoptaTrek_PT-BR5670615488_UHD.jpg",
+      "copyrighttext": "© anand purohit/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Dia+Internacional+das+Montanhas&form=BGALM&filters=HpDate:\"20261211_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Vista panorâmica dos picos do Himalaia a partir de Chopta, Uttarakhand, Índia",
+      "description": "Bem-vindo ao Himalaia, lar de alguns dos picos mais altos do mundo e de mais de 50 milhões de pessoas. Estendendo-se por cerca de 2.400 quilômetros ao longo de cinco países, a cordilheira apresenta desde climas tropicais em suas encostas mais baixas até os picos gelados e inóspitos do Everest e do K2. Essa impressionante cadeia de montanhas também dá origem a grandes rios e abriga milhares de geleiras. Mas, com as mudanças climáticas, essas geleiras estão derretendo e os lagos glaciais estão se tornando mais instáveis, trazendo novos perigos para as comunidades que vivem nas montanhas.",
+      "headline": "A natureza pensa grande",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261211_ChoptaTrek\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/30.489223,79.205186/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=30.489223,79.205186;S9;Chopta, Uttarakhand&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "11 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Dia+Internacional+das+Montanhas&form=BGABWCTA7&filters=HpDate:\"20261211_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Dia+Internacional+das+Montanhas&form=BGABWCTA11&filters=HpDate:\"20261211_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261210",
       "fullstartdate": "20261210",
       "enddate": "20261211",

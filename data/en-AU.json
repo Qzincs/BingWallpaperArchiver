@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261211",
+      "fullstartdate": "20261211",
+      "enddate": "20261212",
+      "urlbase": "https://www.bing.com/th?id=OHR.ChoptaTrek_ROW6665613614_UHD.jpg",
+      "copyrighttext": "© anand purohit/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Garhwal+Himalayas&form=BGALM&filters=HpDate:\"20261211_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India",
+      "description": "Welcome to the Himalayas, home to some of the world's highest peaks and more than 50 million people. Stretching roughly 2,400 kilometres across five countries, the climates range from tropical climates in their foothills to the hostile frozen peaks of Everest and K2. Meltwater from the range's glaciers and snow feeds major rivers, including the Indus, Ganges and Brahmaputra, though rising temperatures are melting many of these glaciers, contributing to increasingly unpredictable weather and flooding. Today's image shows the sun's last light catching the peaks of the Garhwal Himalayas, seen from Chopta, in the northern Indian state of Uttarakhand.",
+      "headline": "Info",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261211_ChoptaTrek\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 11, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Garhwal+Himalayas&form=BGABWCTA7&filters=HpDate:\"20261211_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Garhwal+Himalayas&form=BGABWCTA11&filters=HpDate:\"20261211_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261210",
       "fullstartdate": "20261210",
       "enddate": "20261211",
