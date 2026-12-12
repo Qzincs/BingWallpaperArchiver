@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261212",
+      "fullstartdate": "20261212",
+      "enddate": "20261213",
+      "urlbase": "http://ts1.tc.mm.bing.net/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg",
+      "copyrighttext": "© egiadone/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=%e4%b8%80%e5%93%81%e7%ba%a2%e6%a4%8d%e6%a0%aa&form=BGALM&filters=HpDate:\"20261211_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "一品红植株",
+      "description": "乍看之下，我们仿佛正凝视着一朵硕大红花的花心，但这株喜气洋洋的盆栽植物并非看上去那样。一品红的红色“花瓣”其实是一种特殊的叶片，叫作苞片，它们环绕着中央细小的花朵。",
+      "headline": "礼赞节日宠儿",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261212_PoinsettiaSparkle\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 12月 12",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e4%b8%80%e5%93%81%e7%ba%a2%e6%a4%8d%e6%a0%aa&form=BGABWCTA7&filters=HpDate:\"20261211_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "搜索 Web 以了解有关此图片的详细信息",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e4%b8%80%e5%93%81%e7%ba%a2%e6%a4%8d%e6%a0%aa&form=BGABWCTA11&filters=HpDate:\"20261211_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "搜索 Web 以了解有关此图片的详细信息"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261211",
       "fullstartdate": "20261211",
       "enddate": "20261212",

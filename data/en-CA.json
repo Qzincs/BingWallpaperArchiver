@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261212",
+      "fullstartdate": "20261212",
+      "enddate": "20261213",
+      "urlbase": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-CA3231349347_UHD.jpg",
+      "copyrighttext": "© egiadone/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Poinsettia&form=BGALM&filters=HpDate:\"20261212_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Poinsettia plant",
+      "description": "What looks like a giant red flower is one of the season’s most recognizable plants. The poinsettia’s vibrant red “petals” are modified leaves called bracts, which surround the plant’s small yellow flowers at the centre. Native to Mexico and Central America, the poinsettia was introduced to North America in the 19th century and has since become a holiday favourite. Known in Mexico as flor de Nochebuena (Christmas Eve flower), it naturally blooms during the winter months, its festive red and green colours making it a familiar sight in homes, offices and holiday displays across Canada.",
+      "headline": "Hailing a holiday favourite",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261212_PoinsettiaSparkle\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 12, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Poinsettia&form=BGABWCTA7&filters=HpDate:\"20261212_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Poinsettia&form=BGABWCTA11&filters=HpDate:\"20261212_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261211",
       "fullstartdate": "20261211",
       "enddate": "20261212",

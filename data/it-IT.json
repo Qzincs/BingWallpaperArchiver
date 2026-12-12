@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261212",
+      "fullstartdate": "20261212",
+      "enddate": "20261213",
+      "urlbase": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_UHD.jpg",
+      "copyrighttext": "© egiadone/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Giornata+della+Stella+di+Natale&form=BGALM&filters=HpDate:\"20261211_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Stella di Natale",
+      "description": "Nell’immagine di oggi, ad una prima occhiata, sembra di vedere una pianta dai petali rossi. Eppure, la Stella di Natale nasconde una sorpresa speciale: i petali sono in realtà brattee, particolari foglie colorate che circondano tanti minuscoli fiori al centro della pianta. Originaria del Messico e dell’America Centrale, la Stella di Natale è chiamata in loco \"Flor de Nochebuena\", ovvero fiore della Vigilia. Con i suoi colori rosso e verde, che esplodono vivaci durante la stagione invernale, la Stella di Natale è diventata nel tempo, in tante parti del mondo, un simbolo tradizionale delle festività natalizie.",
+      "headline": "La regina delle feste",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261212_PoinsettiaSparkle\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "12 dicembre 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Giornata+della+Stella+di+Natale&form=BGABWCTA7&filters=HpDate:\"20261211_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Cerca nel Web per altre informazioni su questa immagine"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Giornata+della+Stella+di+Natale&form=BGABWCTA11&filters=HpDate:\"20261211_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Cerca nel Web per altre informazioni su questa immagine"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261211",
       "fullstartdate": "20261211",
       "enddate": "20261212",
