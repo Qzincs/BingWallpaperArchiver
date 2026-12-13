@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261213",
+      "fullstartdate": "20261213",
+      "enddate": "20261214",
+      "urlbase": "https://www.bing.com/th?id=OHR.FourGait_PT-BR7127236673_UHD.jpg",
+      "copyrighttext": "© Jude Limage/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Cavalos+islandeses&form=BGALM&filters=HpDate:\"20261213_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Cavalos islandeses ao pôr do sol",
+      "description": "Com a chegada do inverno, estes cavalos islandeses enfrentam o frio com naturalidade. Sua pelagem espessa e o corpo compacto os ajudaram, ao longo dos séculos, a resistir aos ventos fortes e às tempestades de neve de sua terra natal. Graças à sua passada firme e segura, conseguem atravessar terrenos difíceis, desde rios glaciais até campos de lava e vales das terras altas da Islândia, transportando cavaleiros pelo caminho. Considerados uma das raças de cavalos mais puras do mundo, permanecem isolados de outras raças há mais de mil anos.",
+      "headline": "Baixinhos, mas valentes",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261213_FourGait\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "13 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Cavalos+islandeses&form=BGABWCTA7&filters=HpDate:\"20261213_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Cavalos+islandeses&form=BGABWCTA11&filters=HpDate:\"20261213_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261212",
       "fullstartdate": "20261212",
       "enddate": "20261213",

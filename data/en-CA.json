@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261213",
+      "fullstartdate": "20261213",
+      "enddate": "20261214",
+      "urlbase": "https://www.bing.com/th?id=OHR.FourGait_EN-CA3451376310_UHD.jpg",
+      "copyrighttext": "© Jude Limage/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Icelandic+horses&form=BGALM&filters=HpDate:\"20261213_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Icelandic horses at sunset",
+      "description": "With their thick winter coats and sturdy build, Icelandic horses are perfectly adapted to life in one of the world's harshest climates. For more than a thousand years, they have weathered Iceland's fierce winds, snowstorms and rugged landscapes, earning a reputation for resilience and sure-footedness. Descended from horses brought by Viking settlers, the breed has remained remarkably pure thanks to strict breeding protections that prevent exported horses from ever returning to Iceland. Friendly, intelligent and versatile, Icelandic horses are now found around the world, from northern regions such as Greenland and Alaska to far warmer destinations, where they continue to win admirers with their distinctive gait and gentle temperament.",
+      "headline": "Small but sturdy",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261213_FourGait\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 13, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Icelandic+horses&form=BGABWCTA7&filters=HpDate:\"20261213_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Icelandic+horses&form=BGABWCTA11&filters=HpDate:\"20261213_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261212",
       "fullstartdate": "20261212",
       "enddate": "20261213",

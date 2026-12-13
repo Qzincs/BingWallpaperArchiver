@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261213",
+      "fullstartdate": "20261213",
+      "enddate": "20261214",
+      "urlbase": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg",
+      "copyrighttext": "© Jude Limage/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=cheval+islandais&form=BGALM&filters=HpDate:\"20261212_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Chevaux islandais au coucher de soleil",
+      "description": "Ces chevaux islandais affrontent le froid avec aisance. Leur pelage épais et leur constitution robuste leur permettent de résister aux vents violents et aux tempêtes de neige de l’Islande. Grâce à leur pied sûr, ils se frayent un chemin sur des terrains difficiles pour transporter leurs cavaliers à travers les champs de lave et les vallées des hautes terres islandaises.",
+      "headline": "Petit mais robuste",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261213_FourGait\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "13 déc. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=cheval+islandais&form=BGABWCTA7&filters=HpDate:\"20261212_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Rechercher sur le web pour en savoir plus sur cette image"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=cheval+islandais&form=BGABWCTA11&filters=HpDate:\"20261212_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Rechercher sur le web pour en savoir plus sur cette image"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261212",
       "fullstartdate": "20261212",
       "enddate": "20261213",
