@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261214",
+      "fullstartdate": "20261214",
+      "enddate": "20261215",
+      "urlbase": "https://www.bing.com/th?id=OHR.CarduelisFlammea_IT-IT1306677020_UHD.jpg",
+      "copyrighttext": "© Marie Read/Minden Pictures",
+      "copyrightlink": "https://www.bing.com/search?q=uccello+organetto+comune&form=BGALM&filters=HpDate:\"20261213_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Organetto posato su un ontano durante una tempesta di neve, New York, USA",
+      "description": "Un simpatico organetto si posa su un ramo di ontano, colorando di rosso il paesaggio invernale. Quando il cibo scarseggia, grandi stormi di questi piccoli uccelli migrano dall'Artico verso il Canada e le regioni settentrionali degli Stati Uniti, a caccia di semi di betulla, salice e conifere. Grazie al folto piumaggio, sono in grado di resistere a temperature estreme. Questa straordinaria capacità di sopravvivenza li rende un simbolo della resilienza della natura anche nei mesi più rigidi dell'anno.",
+      "headline": "Un istante da birdwatching",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261214_CarduelisFlammea\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "14 dicembre 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=uccello+organetto+comune&form=BGABWCTA7&filters=HpDate:\"20261213_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Cerca nel Web per altre informazioni su questa immagine"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=uccello+organetto+comune&form=BGABWCTA11&filters=HpDate:\"20261213_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Cerca nel Web per altre informazioni su questa immagine"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261213",
       "fullstartdate": "20261213",
       "enddate": "20261214",

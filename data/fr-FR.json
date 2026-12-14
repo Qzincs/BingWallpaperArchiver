@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261214",
+      "fullstartdate": "20261214",
+      "enddate": "20261215",
+      "urlbase": "https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_UHD.jpg",
+      "copyrighttext": "© Marie Read/Minden Pictures",
+      "copyrightlink": "https://www.bing.com/search?q=sizerin+flamm%c3%a9&form=BGALM&filters=HpDate:\"20261213_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Sizerin flammé lors d’une tempête de neige à New York, États-Unis",
+      "description": "Égayant ce paysage hivernal, un sizerin flammé se pose sur une tige d’aulne en quête de nourriture. Ces petits oiseaux arrivent en grand nombre au Canada et dans le nord des États-Unis, lorsque les ressources alimentaires se font rares plus au nord.",
+      "headline": "Avis aux ornithologues !",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261214_CarduelisFlammea\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "14 déc. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=sizerin+flamm%c3%a9&form=BGABWCTA7&filters=HpDate:\"20261213_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Rechercher sur le web pour en savoir plus sur cette image"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=sizerin+flamm%c3%a9&form=BGABWCTA11&filters=HpDate:\"20261213_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Rechercher sur le web pour en savoir plus sur cette image"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261213",
       "fullstartdate": "20261213",
       "enddate": "20261214",

@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261214",
+      "fullstartdate": "20261214",
+      "enddate": "20261215",
+      "urlbase": "https://www.bing.com/th?id=OHR.CarduelisFlammea_PT-BR1970292711_UHD.jpg",
+      "copyrighttext": "© Marie Read/Minden Pictures",
+      "copyrightlink": "https://www.bing.com/search?q=pintarroxo-de-queixo-preto&form=BGALM&filters=HpDate:\"20261214_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Um pintarroxo-de-queixo-preto pousado em um amieiro durante uma tempestade de neve em Nova York, EUA",
+      "description": "Dando um toque de cor a esta paisagem de inverno, um pintarroxo-de-queixo-preto pousa no galho de um amieiro em busca de alimento. Pequeno e resistente, esse tentilhão vive em regiões frias do Hemisfério Norte e passa boa parte do inverno procurando sementes de árvores como bétulas e amieiros. Em alguns anos, quando o alimento se torna mais escasso nas áreas mais ao norte, grandes bandos podem se deslocar para regiões mais ao sul em busca de novas fontes de comida. Apesar do tamanho, essa ave está muito bem adaptada ao frio.",
+      "headline": "Atenção, fãs de passarinhos!",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261214_CarduelisFlammea\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "14 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=pintarroxo-de-queixo-preto&form=BGABWCTA7&filters=HpDate:\"20261214_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=pintarroxo-de-queixo-preto&form=BGABWCTA11&filters=HpDate:\"20261214_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261213",
       "fullstartdate": "20261213",
       "enddate": "20261214",

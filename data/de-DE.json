@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261214",
+      "fullstartdate": "20261214",
+      "enddate": "20261215",
+      "urlbase": "https://www.bing.com/th?id=OHR.CarduelisFlammea_DE-DE7388054400_UHD.jpg",
+      "copyrighttext": "© Marie Read/Minden Pictures",
+      "copyrightlink": "https://www.bing.com/search?q=Birkenzeisig&form=BGALM&filters=HpDate:\"20261213_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Ein Birkenzeisig auf einem Erlenzweig während eines Schneesturms in New York, USA",
+      "description": "In diesem winterlichen Bild lässt sich ein Birkenzeisig auf der Suche nach einem Happen auf einem Erlenzweig nieder. In Europa kommt der Birkenzeisig vor allem in Island, Skandinavien, Irland und Schottland vor. In den Wintermonaten zieht der Fink aus dem Norden nach Mittel- und Osteuropa. Wie sein Name erahnen lässt, fühlt er sich in Birkenwäldern am wohlsten, aber auch  Lärchen-, Erlen- und Nadelwälder sowie Parks und Gärten besucht er gerne.",
+      "headline": "Gefiederter Besuch",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261214_CarduelisFlammea\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "14. Dez.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Birkenzeisig&form=BGABWCTA7&filters=HpDate:\"20261213_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Birkenzeisig&form=BGABWCTA11&filters=HpDate:\"20261213_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261213",
       "fullstartdate": "20261213",
       "enddate": "20261214",

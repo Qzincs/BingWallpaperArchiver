@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261214",
+      "fullstartdate": "20261214",
+      "enddate": "20261215",
+      "urlbase": "https://www.bing.com/th?id=OHR.CarduelisFlammea_ROW5778148476_UHD.jpg",
+      "copyrighttext": "© Marie Read/Minden Pictures",
+      "copyrightlink": "https://www.bing.com/search?q=redpoll&form=BGALM&filters=HpDate:\"20261214_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Common redpoll perched in alder during a snowstorm in New York, USA",
+      "description": "Brightening this snowy scene, a common redpoll settles on an alder stem in search of a snack. These small winter finches arrive in large flocks across Canada and the northern US in some years, when food is scarce further north.",
+      "headline": "Info",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261214_CarduelisFlammea\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 14, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=redpoll&form=BGABWCTA7&filters=HpDate:\"20261214_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=redpoll&form=BGABWCTA11&filters=HpDate:\"20261214_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261213",
       "fullstartdate": "20261213",
       "enddate": "20261214",

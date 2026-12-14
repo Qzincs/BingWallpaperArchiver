@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261214",
+      "fullstartdate": "20261214",
+      "enddate": "20261215",
+      "urlbase": "http://ts4.tc.mm.bing.net/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg",
+      "copyrighttext": "© Marie Read/Minden Pictures",
+      "copyrightlink": "https://www.bing.com/search?q=%e6%9c%b1%e9%a1%b6%e9%9b%80&form=BGALM&filters=HpDate:\"20261213_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国",
+      "description": "一只白腰朱顶雀落在桤木枝上寻找食物，为这幅冬日景象增添了一抹亮色。在北方食物匮乏的某些年份，这些体型小巧的冬季雀鸟会大群飞抵加拿大各地和美国北部。人们有时能在自家后院的喂鸟器旁看到它们；它们也是眼光敏锐的观鸟爱好者在今天开始的奥杜邦圣诞节鸟类统计中追踪的数百种鸟类之一。这项活动汇集了数千名志愿者，他们在12月14日至1月5日之间，选定所在地区指定的一天，记录自己看到或听到的每一种鸟。从美洲隼到斑尾鵟，数百种鸟类都会被纳入统计，帮助人们追踪鸟类种群数量和迁徙模式。",
+      "headline": "观鸟爱好者，集合！",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261214_CarduelisFlammea\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 12月 14",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e6%9c%b1%e9%a1%b6%e9%9b%80&form=BGABWCTA7&filters=HpDate:\"20261213_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "搜索 Web 以了解有关此图片的详细信息",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e6%9c%b1%e9%a1%b6%e9%9b%80&form=BGABWCTA11&filters=HpDate:\"20261213_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "搜索 Web 以了解有关此图片的详细信息"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261213",
       "fullstartdate": "20261213",
       "enddate": "20261214",
