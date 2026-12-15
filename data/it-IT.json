@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261215",
+      "fullstartdate": "20261215",
+      "enddate": "20261216",
+      "urlbase": "https://www.bing.com/th?id=OHR.BlackForest_IT-IT2541860578_UHD.jpg",
+      "copyrighttext": "© Arnulf Hettrich/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Mercatino+di+Natale+nella+Gola+di+Ravenna&form=BGALM&filters=HpDate:\"20261214_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Mercatino di Natale nella Gola di Ravenna, Foresta Nera, Germania",
+      "description": "A differenza dei classici mercatini nelle piazze cittadine, quello immortalato nell’immagine si adagia tra le boscose colline della Gola di Ravenna, nel Baden-Württemberg, in Germania. Riparato sotto le arcate di un imponente viadotto nel cuore della Foresta Nera, ospita bancarelle con giocattoli in legno, orologi a cucù e prodotti dell'artigianato locale. I più golosi possono farsi guidare dai profumi delle specialità regionali e gustare vin brulé, cioccolata calda o sidro di mele. Al calar della sera, le arcate del ponte si illuminano a festa, mentre il fischio dei treni di passaggio echeggia suggestivamente nella gola.",
+      "headline": "La Foresta Nera cambia colore",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261215_BlackForest\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/47.917423,8.074422/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=47.917423,8.074422;S9;Viadotto di Ravenna, Baden-Württemberg, Germania&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "15 dicembre 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Mercatino+di+Natale+nella+Gola+di+Ravenna&form=BGABWCTA7&filters=HpDate:\"20261214_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Cerca nel Web per altre informazioni su questa immagine"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Mercatino+di+Natale+nella+Gola+di+Ravenna&form=BGABWCTA11&filters=HpDate:\"20261214_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Cerca nel Web per altre informazioni su questa immagine"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261214",
       "fullstartdate": "20261214",
       "enddate": "20261215",

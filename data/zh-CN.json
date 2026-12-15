@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261215",
+      "fullstartdate": "20261215",
+      "enddate": "20261216",
+      "urlbase": "http://ts4.tc.mm.bing.net/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg",
+      "copyrighttext": "© Arnulf Hettrich/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=%e6%8b%89%e8%8a%ac%e7%ba%b3%e5%b3%a1%e8%b0%b7%e5%9c%a3%e8%af%9e%e9%9b%86%e5%b8%82&form=BGALM&filters=HpDate:\"20261214_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "圣诞集市，拉芬纳峡谷，黑森林，德国",
+      "description": "其他圣诞集市多设在商店和教堂环绕的城镇广场，而今天图片中的集市则坐落在德国西南部巴登-符腾堡州拉芬纳峡谷陡峭而林木葱郁的山坡间。这个小集市依偎在黑森林腹地一座高耸的铁路高架桥拱券下，商贩在此售卖木制玩具、布谷鸟钟和其他当地手工艺品。美食爱好者可以循着香气来到摆满黑森林特色美食的摊位，品尝暖心美食，再喝上一杯热红酒、热巧克力或苹果酒。夜幕降临后，拉芬纳桥的拱券亮起不同颜色的灯光，为这片节日景象增添光彩；火车尚未隆隆驶过头顶，汽笛声便已沿峡谷回荡，宣告它的到来。",
+      "headline": "黑森林中的璀璨灯火",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261215_BlackForest\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 12月 15",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e6%8b%89%e8%8a%ac%e7%ba%b3%e5%b3%a1%e8%b0%b7%e5%9c%a3%e8%af%9e%e9%9b%86%e5%b8%82&form=BGABWCTA7&filters=HpDate:\"20261214_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "搜索 Web 以了解有关此图片的详细信息",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e6%8b%89%e8%8a%ac%e7%ba%b3%e5%b3%a1%e8%b0%b7%e5%9c%a3%e8%af%9e%e9%9b%86%e5%b8%82&form=BGABWCTA11&filters=HpDate:\"20261214_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "搜索 Web 以了解有关此图片的详细信息"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261214",
       "fullstartdate": "20261214",
       "enddate": "20261215",

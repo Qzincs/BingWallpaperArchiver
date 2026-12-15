@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261215",
+      "fullstartdate": "20261215",
+      "enddate": "20261216",
+      "urlbase": "https://www.bing.com/th?id=OHR.BlackForest_ES-ES8216739910_UHD.jpg",
+      "copyrighttext": "© Arnulf Hettrich/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=mercadillo+navide%c3%b1o+desfiladero+de+Ravenna&form=BGALM&filters=HpDate:\"20261214_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Mercadillo navideño en el desfiladero de Ravenna, Selva Negra, Alemania",
+      "description": "Mientras que otros mercadillos navideños prefieren plazas flanqueadas por tiendas e iglesias, el de la imagen de hoy se asienta en las empinadas colinas boscosas del desfiladero de Ravenna, en Baden-Wurtemberg, al suroeste de Alemania. Cobijado bajo los arcos de un imponente viaducto en pleno corazón de la Selva Negra, este pequeño mercadillo reúne a comerciantes que venden juguetes de madera, relojes de cuco y otras artesanías locales. Los amantes de la buena mesa pueden dejarse guiar por el olfato hasta puestos repletos de delicias de la Selva Negra con las que reconfortar el espíritu, acompañadas de vino caliente, chocolate caliente o sidra. Para enmarcar esta escena festiva, los arcos del puente de Ravenna se iluminan de distintos colores al caer la noche, mientras los silbidos de los trenes resuenan por el desfiladero y anuncian su llegada antes de pasar con estruendo por encima.",
+      "headline": "Resplandor en la Selva Negra",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261215_BlackForest\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/47.917423,8.074422/10?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=47.917423,8.074422;S9;Puente de Ravenna, Baden-Württemberg, Alemania&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "15 de dic de 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=mercadillo+navide%c3%b1o+desfiladero+de+Ravenna&form=BGABWCTA7&filters=HpDate:\"20261214_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Buscar en la web para obtener más información sobre esta imagen"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=mercadillo+navide%c3%b1o+desfiladero+de+Ravenna&form=BGABWCTA11&filters=HpDate:\"20261214_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Buscar en la web para obtener más información sobre esta imagen"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261214",
       "fullstartdate": "20261214",
       "enddate": "20261215",

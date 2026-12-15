@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261215",
+      "fullstartdate": "20261215",
+      "enddate": "20261216",
+      "urlbase": "https://www.bing.com/th?id=OHR.BigSurWild_ROW7599844202_UHD.jpg",
+      "copyrighttext": "© kanonsky/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Big+Sur+California&form=BGALM&filters=HpDate:\"20261215_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Big Sur, California, USA",
+      "description": "Here between the rugged hillsides and crashing waves of the Big Sur, road trippers can immerse themselves in some of California's most spectacular scenery. There is much for nature lovers to spot along this 145-kilometre stretch of the USA's west coast, where the Santa Lucia Mountains meet the Pacific Ocean. California Highway 1 hugs the cliffs as it carries drivers between the coastal communities of Carmel Highlands and San Simeon, revealing canyons, ancient redwoods, wildflowers, hidden coves and sunset views along the way.",
+      "headline": "Info",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261215_BigSurWild\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 15, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Big+Sur+California&form=BGABWCTA7&filters=HpDate:\"20261215_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Big+Sur+California&form=BGABWCTA11&filters=HpDate:\"20261215_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261214",
       "fullstartdate": "20261214",
       "enddate": "20261215",

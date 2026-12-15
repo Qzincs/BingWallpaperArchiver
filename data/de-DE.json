@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261215",
+      "fullstartdate": "20261215",
+      "enddate": "20261216",
+      "urlbase": "https://www.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_UHD.jpg",
+      "copyrighttext": "© Arnulf Hettrich/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Weihnachtsmarkt+Ravennaschlucht&form=BGALM&filters=HpDate:\"20261214_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Weihnachtsmarkt in der Ravennaschlucht, Schwarzwald, Deutschland",
+      "description": "Während andere Weihnachtsmärkte meist auf Hauptplätzen in Städten oder Dörfern stattfinden, bietet der Markt auf dem heutigen Bild eine einzigartige Kulisse inmitten der steilen, bewaldeten Hänge der Ravennaschlucht in Baden-Württemberg. Unter den hohen Bögen der Viaduktbrücke der Höllentalbahn im Herzen des Schwarzwalds, bieten Händler Holzspielzeug, Kuckucksuhren und traditionelles Kunsthandwerk an. Feinschmecker können Schwarzwälder Köstlichkeiten genießen und mit Glühwein, heißer Schokolade oder Apfelwein abrunden. Zur Untermalung dieser festlichen Szene werden die neun Bögen der Ravennabrücke nach Einbruch der Dunkelheit in verschiedenen Farben beleuchtet und erzeugen eine besondere Weihnachtsstimmung. Wenn dann auch noch Pfiffe eines nahenden Zuges durch die Schlucht hallen, dauert es nicht mehr lange, bis die kleine Höllentalbahn über die 40 Meter hohe Viaduktbrücke rumpelt und das Weihnachtsidyll perfekt macht.",
+      "headline": "Leuchten im Schwarzwald",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261215_BlackForest\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/47.917423,8.074422/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=47.917423,8.074422;S9;Ravennabrücke, Baden-Württemberg&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "15. Dez.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Weihnachtsmarkt+Ravennaschlucht&form=BGABWCTA7&filters=HpDate:\"20261214_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Weihnachtsmarkt+Ravennaschlucht&form=BGABWCTA11&filters=HpDate:\"20261214_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261214",
       "fullstartdate": "20261214",
       "enddate": "20261215",

@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261215",
+      "fullstartdate": "20261215",
+      "enddate": "20261216",
+      "urlbase": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg",
+      "copyrighttext": "© Arnulf Hettrich/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=BGALM&filters=HpDate:\"20261215_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Christmas market in the Ravenna Gorge, Black Forest, Germany",
+      "description": "While other Christmas markets favor town squares lined with shops and churches, the one featured in today's image embraces the steep, wooded hills of the Ravenna Gorge in Baden-Württemberg, southwest Germany. Huddled beneath the arches of a towering viaduct in the heart of the Black Forest, this small market features merchants selling wooden toys, cuckoo clocks, and other local crafts. Foodies can follow their noses to stalls packed with Black Forest delicacies to savor, washed down with mulled wine, hot chocolate, or apple cider. To frame this festive scene, the Ravenna Bridge's arches light up in different colors after dark, while train whistles echo down the gorge, announcing their arrival before they rumble overhead.",
+      "headline": "Aglow in the Black Forest",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261215_BlackForest\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/47.917423,8.074422/7?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-US&od=2&shading=flat&pp=47.917423,8.074422;S9;Ravenna Bridge, Baden-Württemberg, Germany&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 15, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=BGABWCTA7&filters=HpDate:\"20261215_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=BGABWCTA11&filters=HpDate:\"20261215_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261214",
       "fullstartdate": "20261214",
       "enddate": "20261215",

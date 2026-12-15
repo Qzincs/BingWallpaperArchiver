@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261215",
+      "fullstartdate": "20261215",
+      "enddate": "20261216",
+      "urlbase": "https://www.bing.com/th?id=OHR.BlackForest_PT-BR3412846218_UHD.jpg",
+      "copyrighttext": "© Arnulf Hettrich/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Mercado+de+Natal+do+Desfiladeiro+de+Ravenna&form=BGALM&filters=HpDate:\"20261215_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Mercado de Natal no desfiladeiro de Ravenna, Floresta Negra, Alemanha",
+      "description": "Enquanto outros mercados de Natal costumam ocupar praças cercadas por lojas e igrejas, o mercado mostrado na imagem de hoje se espalha pelas encostas íngremes e arborizadas do desfiladeiro de Ravenna, em Baden-Württemberg, no sudoeste da Alemanha. Abrigado sob os arcos de um imponente viaduto, no coração da Floresta Negra, esse pequeno mercado reúne comerciantes que vendem brinquedos de madeira, relógios cuco e outros produtos artesanais da região. Os amantes da gastronomia podem se deixar guiar pelos aromas até as barracas repletas de especialidades da Floresta Negra, perfeitas para aquecer o corpo e o espírito, acompanhadas de vinho quente com especiarias, chocolate quente ou cidra de maçã. Para completar o cenário festivo, os arcos da Ponte de Ravenna se iluminam com diferentes cores ao anoitecer, enquanto os apitos dos trens ecoam pelo desfiladeiro, anunciando sua chegada antes que as composições passem estrondando logo acima.",
+      "headline": "Até a floresta entrou no Natal",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261215_BlackForest\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/47.917423,8.074422/3?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=47.917423,8.074422;S9;Ponte Ravenna, Baden-Württemberg&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "15 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Mercado+de+Natal+do+Desfiladeiro+de+Ravenna&form=BGABWCTA7&filters=HpDate:\"20261215_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Mercado+de+Natal+do+Desfiladeiro+de+Ravenna&form=BGABWCTA11&filters=HpDate:\"20261215_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261214",
       "fullstartdate": "20261214",
       "enddate": "20261215",
