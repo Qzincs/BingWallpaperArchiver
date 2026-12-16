@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261216",
+      "fullstartdate": "20261216",
+      "enddate": "20261217",
+      "urlbase": "http://ts3.tc.mm.bing.net/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg",
+      "copyrighttext": "© 24K-Production/Alamy",
+      "copyrightlink": "https://www.bing.com/search?q=%e6%b3%a2%e5%85%8b%e5%8d%a2%e5%8d%a1&form=BGALM&filters=HpDate:\"20261215_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚",
+      "description": "在阿尔卑斯山脉的东南端，特里格拉夫山海拔高达9396英尺，是斯洛文尼亚的最高峰。在这个将徒步和登山视为自身传统组成部分的国家，登上这座国家象征性的山峰是一项成人礼般的历练。图片中的特里格拉夫山地高耸于波克卢卡广袤的云杉林之上；波克卢卡是一片横跨朱利安阿尔卑斯山脉这一地区的高原。斯洛文尼亚超过一半的国土被森林覆盖。",
+      "headline": "白雪与山辉",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261216_Pokljuka\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 12月 16",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e6%b3%a2%e5%85%8b%e5%8d%a2%e5%8d%a1&form=BGABWCTA7&filters=HpDate:\"20261215_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "搜索 Web 以了解有关此图片的详细信息",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e6%b3%a2%e5%85%8b%e5%8d%a2%e5%8d%a1&form=BGABWCTA11&filters=HpDate:\"20261215_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "搜索 Web 以了解有关此图片的详细信息"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261215",
       "fullstartdate": "20261215",
       "enddate": "20261216",

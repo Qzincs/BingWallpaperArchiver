@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261216",
+      "fullstartdate": "20261216",
+      "enddate": "20261217",
+      "urlbase": "https://www.bing.com/th?id=OHR.Pokljuka_EN-GB4286241229_UHD.jpg",
+      "copyrighttext": "© 24K-Production/Alamy",
+      "copyrightlink": "https://www.bing.com/search?q=Pokljuka&form=BGALM&filters=HpDate:\"20261216_0000\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia",
+      "description": "At the south-east edge of the Alps, Mount Triglav rises to 2,864 metres, making it the highest point in Slovenia. Climbing this national icon is a rite of passage in a country where hiking and mountaineering are considered part of its heritage. Pictured here is the Triglav massif, towering above the sprawling spruce forests of Pokljuka, a high plateau stretching across this section of the Julian Alps. More than half of Slovenia is covered by forest.",
+      "headline": "Snow and alpenglow",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261216_Pokljuka\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/46.361637,14.029953/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-GB&od=2&shading=flat&pp=46.361637,14.029953;S9;Pokljuka, Slovenia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 16, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Pokljuka&form=BGABWCTA7&filters=HpDate:\"20261216_0000\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Pokljuka&form=BGABWCTA11&filters=HpDate:\"20261216_0000\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261215",
       "fullstartdate": "20261215",
       "enddate": "20261216",

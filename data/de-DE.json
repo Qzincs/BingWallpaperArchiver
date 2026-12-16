@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261216",
+      "fullstartdate": "20261216",
+      "enddate": "20261217",
+      "urlbase": "https://www.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_UHD.jpg",
+      "copyrighttext": "© 24K-Production/Alamy",
+      "copyrightlink": "https://www.bing.com/search?q=Pokljuka&form=BGALM&filters=HpDate:\"20261215_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Fichtenwald und Berge bei Sonnenaufgang, Pokljuka, Slowenien",
+      "description": "Im Südosten der Alpen erhebt sich der Triglav auf eine Höhe von 2.863 Meter und ist damit der höchste Punkt Sloweniens. Die Besteigung dieses nationalen Wahrzeichens gilt als Initiationsritus in einem Land, in dem Wandern und Bergsteigen als Teil des kulturellen Erbes angesehen werden. Hier ist das Triglav-Massiv zu sehen, das über den weitläufigen Fichtenwäldern von Pokljuka thront, einer Hochebene, die sich über diesen Abschnitt der Julischen Alpen erstreckt. Mehr als die Hälfte Sloweniens ist von Wald bedeckt.",
+      "headline": "Schnee und Alpenglühen",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261216_Pokljuka\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/46.361637,14.029953/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=46.361637,14.029953;S9;Pokljuka, Slowenien&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "16. Dez.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Pokljuka&form=BGABWCTA7&filters=HpDate:\"20261215_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Pokljuka&form=BGABWCTA11&filters=HpDate:\"20261215_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261215",
       "fullstartdate": "20261215",
       "enddate": "20261216",

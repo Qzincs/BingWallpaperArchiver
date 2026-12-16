@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261216",
+      "fullstartdate": "20261216",
+      "enddate": "20261217",
+      "urlbase": "https://www.bing.com/th?id=OHR.Pokljuka_IT-IT8423751821_UHD.jpg",
+      "copyrighttext": "© 24K-Production/Alamy",
+      "copyrightlink": "https://www.bing.com/search?q=Pokljuka&form=BGALM&filters=HpDate:\"20261215_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Foresta di abeti rossi e montagne all'alba, Pokljuka, Slovenia",
+      "description": "Sullo sfondo, il Monte Tricorno, il più alto della Slovenia, che svetta tra le Alpi Giulie con i suoi 2.864 metri. Scalare questo simbolo nazionale è un autentico rito popolare, in un Paese dove l'escursionismo è parte integrante del patrimonio culturale. Questo massiccio montano domina le vaste foreste di abeti rossi dell’altopiano di Pokljuka, un'area frequentata da fondisti e biatleti come punto di partenza per escursioni d'alta quota. Nell'immagine di oggi, il sole di una fredda mattina d’inverno illumina le cime innevate, avvolgendole nelle calde sfumature rosate dell'alba.",
+      "headline": "I colori caldi della neve",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261216_Pokljuka\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/46.361637,14.029953/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=46.361637,14.029953;S9;Pokljuka, Slovenia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "16 dicembre 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Pokljuka&form=BGABWCTA7&filters=HpDate:\"20261215_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Cerca nel Web per altre informazioni su questa immagine"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Pokljuka&form=BGABWCTA11&filters=HpDate:\"20261215_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Cerca nel Web per altre informazioni su questa immagine"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261215",
       "fullstartdate": "20261215",
       "enddate": "20261216",
