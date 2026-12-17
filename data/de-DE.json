@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261217",
+      "fullstartdate": "20261217",
+      "enddate": "20261218",
+      "urlbase": "https://www.bing.com/th?id=OHR.TadamiLineTrain_DE-DE3355004954_UHD.jpg",
+      "copyrighttext": "© iStock/Getty Images Plus",
+      "copyrightlink": "https://www.bing.com/search?q=Tadami+Bahnlinie+Japan&form=BGALM&filters=HpDate:\"20261216_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Erste Tadami-Brücke, Präfektur Fukushima, Japan",
+      "description": "Willkommen in einer der schneereichsten Regionen Japans, wo dieser kleine Zug Fahrgäste durch 135 Kilometer raue Berglandschaft befördert. Die Tadami-Linie durchquert einige der ländlichsten Gebiete der Präfektur Fukushima, bevor sie in die Nachbarpräfektur Niigata auf der größten Insel des Landes, Honshū, weiterfährt.",
+      "headline": "Eine malerische Strecke",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261217_TadamiLineTrain\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/37.479124,139.672089/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=37.479124,139.672089;S9;Erste Tadami-Brücke, Japan&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "17. Dez.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Tadami+Bahnlinie+Japan&form=BGABWCTA7&filters=HpDate:\"20261216_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Tadami+Bahnlinie+Japan&form=BGABWCTA11&filters=HpDate:\"20261216_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261216",
       "fullstartdate": "20261216",
       "enddate": "20261217",

@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261217",
+      "fullstartdate": "20261217",
+      "enddate": "20261218",
+      "urlbase": "https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-FR8637847420_UHD.jpg",
+      "copyrighttext": "© iStock/Getty Images Plus",
+      "copyrightlink": "https://www.bing.com/search?q=Ligne+Tadami+Japon&form=BGALM&filters=HpDate:\"20261216_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Train de Tadami traversant le pont n˚1, Japon",
+      "description": "La ligne Tadami est une ligne ferroviaire qui traverse les zones rurales de la préfecture de Fukushima, avant d’arriver à Honshu, la plus grande île du Japon. Ce petit train vert transporte ses passagers sur un parcours de 135 kilomètres à travers des paysages montagneux escarpés qui rend le trajet des plus photogénique. La voie ferrée serpente le long de la rivière Tadami, traverse des tunnels et enjambe de nombreux ponts. Le pont n˚1 sur cette photo est le plus prisé des photographes, sa structure en fer se reflétant dans les eaux de la rivière entourée d’une vallée boisée.",
+      "headline": "Emprunter l'itinéraire panoramique",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261217_TadamiLineTrain\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/37.479124,139.672089/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=37.479124,139.672089;S9;Pont sur la rivière Tadami&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "17 déc. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Ligne+Tadami+Japon&form=BGABWCTA7&filters=HpDate:\"20261216_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Rechercher sur le web pour en savoir plus sur cette image"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Ligne+Tadami+Japon&form=BGABWCTA11&filters=HpDate:\"20261216_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Rechercher sur le web pour en savoir plus sur cette image"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261216",
       "fullstartdate": "20261216",
       "enddate": "20261217",
