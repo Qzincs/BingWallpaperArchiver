@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261218",
+      "fullstartdate": "20261218",
+      "enddate": "20261219",
+      "urlbase": "https://www.bing.com/th?id=OHR.PortoVenere_IT-IT5722217521_UHD.jpg",
+      "copyrighttext": "© Sean Pavone/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italia&form=BGALM&filters=HpDate:\"20261217_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Porto Venere, La Spezia, Italia",
+      "description": "Incastonato lungo la costa ligure, il borgo di Porto Venere risplende a festa nell'immagine di oggi. Mentre la Chiesa di San Pietro domina il mare, lo storico Castello Doria veglia sul villaggio, che si specchia luminoso tra le barche. Porto Venere sorge sulla sponda ovest del Golfo dei Poeti, che deve il suo nome ai tanti scrittori del passato ispirati dal suo suggestivo paesaggio. Da secoli, questo borgo marinaro mantiene inalterato il suo carattere mediterraneo, tra bellezze naturali e ricchezza culturale. E quando arriva dicembre, le feste lo illuminano con un tocco di magia.",
+      "headline": "Un mare di luci",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261218_PortoVenere\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/44.051396,9.837082/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=44.051396,9.837082;S9;Porto Venere, La Spezia, Italia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "18 dicembre 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italia&form=BGABWCTA7&filters=HpDate:\"20261217_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Cerca nel Web per altre informazioni su questa immagine"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italia&form=BGABWCTA11&filters=HpDate:\"20261217_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Cerca nel Web per altre informazioni su questa immagine"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261217",
       "fullstartdate": "20261217",
       "enddate": "20261218",

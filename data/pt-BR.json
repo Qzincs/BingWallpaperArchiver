@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261218",
+      "fullstartdate": "20261218",
+      "enddate": "20261219",
+      "urlbase": "https://www.bing.com/th?id=OHR.PortoVenere_PT-BR9003412312_UHD.jpg",
+      "copyrighttext": "© Sean Pavone/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+It%c3%a1lia&form=BGALM&filters=HpDate:\"20261218_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Porto Venere, La Spezia, Itália",
+      "description": "Situada na costa do noroeste da Itália, Porto Venere aparece na imagem de hoje com seus prédios coloridos à beira-mar iluminados por luzes festivas. A Igreja de San Pietro se ergue sobre o Mar da Ligúria, enquanto o histórico Castelo Doria parece vigiar a vila; seu reflexo cintila nas águas do porto entre fileiras de barcos ancorados. Porto Venere fica na extremidade do Golfo dos Poetas, assim chamado em homenagem aos escritores e artistas que, ao longo do tempo, encontraram inspiração nesse trecho pitoresco da costa. Há séculos, a vila litorânea molda grande parte de sua identidade a partir do Mediterrâneo, unindo beleza natural e cultura costeira. Em dezembro, a temporada de festas de fim de ano acrescenta um brilho ainda mais especial à costa.",
+      "headline": "O brilho que inspira",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261218_PortoVenere\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/44.051396,9.837082/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=44.051396,9.837082;S9;Porto Venere, La Spezia, Itália&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "18 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Porto+Venere+La+Spezia+It%c3%a1lia&form=BGABWCTA7&filters=HpDate:\"20261218_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Porto+Venere+La+Spezia+It%c3%a1lia&form=BGABWCTA11&filters=HpDate:\"20261218_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261217",
       "fullstartdate": "20261217",
       "enddate": "20261218",

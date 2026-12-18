@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261218",
+      "fullstartdate": "20261218",
+      "enddate": "20261219",
+      "urlbase": "https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_UHD.jpg",
+      "copyrighttext": "© Sean Pavone/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=%e3%83%9d%e3%83%ab%e3%83%88%e3%83%b4%e3%82%a7%e3%83%bc%e3%83%8d%e3%83%ac+%e3%83%a9%e3%83%bb%e3%82%b9%e3%83%9a%e3%83%84%e3%82%a3%e3%82%a2+%e3%82%a4%e3%82%bf%e3%83%aa%e3%82%a2&form=BGALM&filters=HpDate:\"20261217_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "ポルトヴェーネレ、ラ・スペツィア、イタリア",
+      "description": "イタリア北西部の海岸沿いにあるポルトヴェーネレは、色とりどりの建物が並ぶ港町です。リグリア海を見下ろすサン・ピエトロ教会や、町を見守るようにそびえるドーリア城が印象的です。港には船が並び、建物の明かりが水面に映り込んでいます。この町がある「詩人の湾」は、美しい海岸に心ひかれた詩人や芸術家たちにちなんで名付けられました。地中海とともに歩んできた町は、12月になるとクリスマスの明かりに彩られ、ひときわ華やかな雰囲気に包まれます。",
+      "headline": "詩人を魅了した港町",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261218_PortoVenere\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/44.051396,9.837082/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=44.051396,9.837082;S9;ポルトヴェーネレ、ラ・スペツィア、イタリア&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 年 12月 月 18 日",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e3%83%9d%e3%83%ab%e3%83%88%e3%83%b4%e3%82%a7%e3%83%bc%e3%83%8d%e3%83%ac+%e3%83%a9%e3%83%bb%e3%82%b9%e3%83%9a%e3%83%84%e3%82%a3%e3%82%a2+%e3%82%a4%e3%82%bf%e3%83%aa%e3%82%a2&form=BGABWCTA7&filters=HpDate:\"20261217_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "この画像について詳しく知るには、Web を検索してください"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e3%83%9d%e3%83%ab%e3%83%88%e3%83%b4%e3%82%a7%e3%83%bc%e3%83%8d%e3%83%ac+%e3%83%a9%e3%83%bb%e3%82%b9%e3%83%9a%e3%83%84%e3%82%a3%e3%82%a2+%e3%82%a4%e3%82%bf%e3%83%aa%e3%82%a2&form=BGABWCTA11&filters=HpDate:\"20261217_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "この画像について詳しく知るには、Web を検索してください"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261217",
       "fullstartdate": "20261217",
       "enddate": "20261218",
