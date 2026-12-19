@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261219",
+      "fullstartdate": "20261219",
+      "enddate": "20261220",
+      "urlbase": "https://www.bing.com/th?id=OHR.Ailuropoda_ES-ES8648031847_UHD.jpg",
+      "copyrighttext": "© Juan Carlos Munoz/Minden",
+      "copyrightlink": "https://www.bing.com/search?q=pandas+gigantes&form=BGALM&filters=HpDate:\"20261218_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Dos pandas gigantes trepando a un árbol, Sichuan, China",
+      "description": "Es un paisaje invernal de ensueño para los dos pandas gigantes de la imagen de hoy, cuyo característico pelaje blanco y negro destaca entre los copos de nieve que los rodean. Durante años, el lugar del panda gigante en el árbol genealógico de los osos desconcertó a los científicos. Las similitudes en las marcas faciales, el comportamiento y otros rasgos llevaron en su día a preguntarse si los pandas gigantes estaban más emparentados con los mapaches, pero la investigación genética confirmó que son verdaderos osos, pertenecientes a la familia Ursidae, junto con los osos polares, los osos pardos y los osos negros. A diferencia de algunos de sus primos, los pandas no hibernan y permanecen activos todo el año. Originarios de los bosques de montaña del centro de China, estos emblemáticos osos son además hábiles trepadores y usan sus poderosas extremidades y sus afiladas garras para desplazarse por los árboles.",
+      "headline": "Un invierno en blanco y negro",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261219_Ailuropoda\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/30.625261,102.697029/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=30.625261,102.697029;S9;Sichuan, China&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "19 de dic de 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=pandas+gigantes&form=BGABWCTA7&filters=HpDate:\"20261218_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Buscar en la web para obtener más información sobre esta imagen"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=pandas+gigantes&form=BGABWCTA11&filters=HpDate:\"20261218_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Buscar en la web para obtener más información sobre esta imagen"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261218",
       "fullstartdate": "20261218",
       "enddate": "20261219",

@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261219",
+      "fullstartdate": "20261219",
+      "enddate": "20261220",
+      "urlbase": "https://www.bing.com/th?id=OHR.Ailuropoda_PT-BR9193645394_UHD.jpg",
+      "copyrighttext": "© Juan Carlos Munoz/Minden",
+      "copyrightlink": "https://www.bing.com/search?q=pandas-gigantes&form=BGALM&filters=HpDate:\"20261219_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Dois pandas-gigantes subindo em uma árvore, Sichuan, China",
+      "description": "A imagem de hoje mostra dois pandas-gigantes em um cenário encantado de inverno, com sua característica pelagem preta e branca se destacando entre os flocos de neve que caem ao redor. Durante anos, a posição do panda-gigante na árvore genealógica dos ursos intrigou os cientistas. Semelhanças nas marcas do rosto, no comportamento e em outras características chegaram a levantar dúvidas sobre se os pandas-gigantes seriam mais próximos dos guaxinins. Pesquisas genéticas, porém, confirmaram que eles são verdadeiros ursos e pertencem à família Ursidae, assim como os ursos-polares, ursos-pardos e ursos-negros. Ao contrário de alguns de seus parentes, os pandas não hibernam e permanecem ativos durante todo o ano. Nativos das florestas montanhosas da região central da China, esses ursos emblemáticos também são excelentes escaladores, usando seus membros fortes e garras afiadas para se movimentar entre as árvores.",
+      "headline": "Inverno em modo panda",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261219_Ailuropoda\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/30.625261,102.697029/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=30.625261,102.697029;S9;Sichuan, China&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "19 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=pandas-gigantes&form=BGABWCTA7&filters=HpDate:\"20261219_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=pandas-gigantes&form=BGABWCTA11&filters=HpDate:\"20261219_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261218",
       "fullstartdate": "20261218",
       "enddate": "20261219",

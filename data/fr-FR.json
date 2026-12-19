@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261219",
+      "fullstartdate": "20261219",
+      "enddate": "20261220",
+      "urlbase": "https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_UHD.jpg",
+      "copyrighttext": "© Juan Carlos Munoz/Minden",
+      "copyrightlink": "https://www.bing.com/search?q=panda+g%c3%a9ant&form=BGALM&filters=HpDate:\"20261218_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Deux pandas géants acrobates, Sichuan, Chine",
+      "description": "C'est un véritable paradis pour ces deux pandas géants qui s’accrochent aux branches et virevoltent tels des acrobates de cirque. Originaires des forêts de montagnes du centre de la Chine, ces ours emblématiques du pays sont d’habiles grimpeurs, utilisant leurs pattes puissantes et leurs griffes acérées pour se déplacer dans les arbres. Ils restent agiles malgré leur corpulence, pouvant atteindre 150 kg.",
+      "headline": "Hiver en noir et blanc",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261219_Ailuropoda\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/30.625261,102.697029/3?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=30.625261,102.697029;S9;Sichuan&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "19 déc. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=panda+g%c3%a9ant&form=BGABWCTA7&filters=HpDate:\"20261218_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Rechercher sur le web pour en savoir plus sur cette image"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=panda+g%c3%a9ant&form=BGABWCTA11&filters=HpDate:\"20261218_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Rechercher sur le web pour en savoir plus sur cette image"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261218",
       "fullstartdate": "20261218",
       "enddate": "20261219",

@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261219",
+      "fullstartdate": "20261219",
+      "enddate": "20261220",
+      "urlbase": "https://www.bing.com/th?id=OHR.Ailuropoda_IT-IT2555328599_UHD.jpg",
+      "copyrighttext": "© Juan Carlos Munoz/Minden",
+      "copyrightlink": "https://www.bing.com/search?q=panda+gigante&form=BGALM&filters=HpDate:\"20261218_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Due panda giganti arrampicati su un albero, Sichuan, Cina",
+      "description": "Due simpatici panda giganti risaltano tra i fiocchi di neve con il loro mantello bianco e nero. Per anni, gli scienziati hanno ipotizzato una parentela tra questi animali e i procioni, per alcune somiglianze nell'aspetto e nel comportamento. Le ricerche genetiche hanno poi confermato la loro appartenenza alla famiglia degli ursidi, insieme agli orsi polari, bruni e neri ma, a differenza di queste specie, i panda non vanno mai in letargo, rimanendo attivi tutto l'anno. Originari delle foreste montane della Cina centrale, i panda giganti sono abili arrampicatori, grazie ad arti robusti e artigli particolarmente affilati.",
+      "headline": "Inverno in bianco e nero",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261219_Ailuropoda\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/30.625261,102.697029/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=30.625261,102.697029;S9;Sichuan, Cina&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "19 dicembre 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=panda+gigante&form=BGABWCTA7&filters=HpDate:\"20261218_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Cerca nel Web per altre informazioni su questa immagine"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=panda+gigante&form=BGABWCTA11&filters=HpDate:\"20261218_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Cerca nel Web per altre informazioni su questa immagine"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261218",
       "fullstartdate": "20261218",
       "enddate": "20261219",

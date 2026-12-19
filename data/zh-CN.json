@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261219",
+      "fullstartdate": "20261219",
+      "enddate": "20261220",
+      "urlbase": "http://ts1.tc.mm.bing.net/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg",
+      "copyrighttext": "© Juan Carlos Munoz/Minden",
+      "copyrightlink": "https://www.bing.com/search?q=%e5%a4%a7%e7%86%8a%e7%8c%ab&form=BGALM&filters=HpDate:\"20261218_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "两只正在爬树的大熊猫，四川省，中国",
+      "description": "今天图片中的两只大熊猫置身冬日雪景，四周雪花纷飞，黑白分明的皮毛格外醒目。多年来，大熊猫在熊类演化谱系中的位置一直令科学家困惑。它们的面部斑纹、行为和其他特征与浣熊有相似之处，曾使人们质疑大熊猫是否与浣熊亲缘关系更近；但遗传学研究证实，大熊猫是真正的熊，与北极熊、棕熊和黑熊同属熊科。与某些熊类亲戚不同，大熊猫不冬眠，全年保持活动。这些标志性的熊类原生于中国中部的山地森林，也擅长攀爬，能够凭借强健的四肢和锋利的爪子在树上行动。",
+      "headline": "黑白相映的冬天",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261219_Ailuropoda\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 12月 19",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e5%a4%a7%e7%86%8a%e7%8c%ab&form=BGABWCTA7&filters=HpDate:\"20261218_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "搜索 Web 以了解有关此图片的详细信息",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e5%a4%a7%e7%86%8a%e7%8c%ab&form=BGABWCTA11&filters=HpDate:\"20261218_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "搜索 Web 以了解有关此图片的详细信息"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261218",
       "fullstartdate": "20261218",
       "enddate": "20261219",
