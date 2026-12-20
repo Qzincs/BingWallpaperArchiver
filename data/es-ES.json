@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261220",
+      "fullstartdate": "20261220",
+      "enddate": "20261221",
+      "urlbase": "https://www.bing.com/th?id=OHR.Hamnoy_ES-ES8739364935_UHD.jpg",
+      "copyrighttext": "© Piotr Krzeslak/Shutterstock",
+      "copyrightlink": "https://www.bing.com/search?q=Hamn%c3%b8y+Noruega&form=BGALM&filters=HpDate:\"20261219_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Aurora boreal sobre Hamnøy, en Noruega",
+      "description": "Cintas verdes de luz bailan sobre las islas Lofoten de Noruega e iluminan el pueblo pesquero de Hamnøy, entre cumbres nevadas y oscuras aguas costeras. Las tradicionales cabañas de pescadores, o rorbuer, alegran la orilla en la imagen de hoy y reflejan un modo de vida moldeado durante siglos por la herencia pesquera de la región. Hacia el solsticio de invierno, las islas viven la noche polar, cuando el sol permanece bajo el horizonte durante varias semanas. Aunque la aurora boreal puede aparecer en el cielo nocturno, durante unas horas un suave crepúsculo envuelve también el paisaje en tonos azules, rosas, naranjas y morados. Bajo las empinadas montañas y la colorida aurora, el pueblo pesquero refleja el vínculo duradero entre las comunidades de las islas Lofoten y el mar.",
+      "headline": "Calentando la noche polar",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261220_Hamnoy\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/67.946083,13.132594/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=67.946083,13.132594;S9;Hamnøy, Noruega&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "20 de dic de 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Hamn%c3%b8y+Noruega&form=BGABWCTA7&filters=HpDate:\"20261219_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Buscar en la web para obtener más información sobre esta imagen"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Hamn%c3%b8y+Noruega&form=BGABWCTA11&filters=HpDate:\"20261219_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Buscar en la web para obtener más información sobre esta imagen"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261219",
       "fullstartdate": "20261219",
       "enddate": "20261220",

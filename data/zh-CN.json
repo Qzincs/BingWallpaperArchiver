@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261220",
+      "fullstartdate": "20261220",
+      "enddate": "20261221",
+      "urlbase": "http://ts3.tc.mm.bing.net/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg",
+      "copyrighttext": "© Piotr Krzeslak/Shutterstock",
+      "copyrightlink": "https://www.bing.com/search?q=%e6%8c%aa%e5%a8%81%e5%93%88%e5%a7%86%e8%af%ba%e4%bc%8a&form=BGALM&filters=HpDate:\"20261219_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "哈姆诺伊上空的北极光，挪威",
+      "description": "绿色光带在挪威罗弗敦群岛上空舞动，照亮了白雪覆盖的群峰与深色海水之间的渔村哈姆诺伊（Hamnøy）。在今天的图片中，传统渔民小屋点亮了海岸线，映照出当地数百年来由渔业传统塑造的生活方式。冬至前后，群岛会迎来极夜，太阳连续数周停留在地平线以下。虽然夜空中可能出现北极光，但柔和的暮光也会持续数小时，为大地染上蓝色、粉色、橙色和紫色。在陡峭的山峦与绚丽的极光之下，这座渔村体现了罗弗敦群岛居民与大海之间绵延至今的深厚联系。",
+      "headline": "温暖极夜",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261220_Hamnoy\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 12月 20",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e6%8c%aa%e5%a8%81%e5%93%88%e5%a7%86%e8%af%ba%e4%bc%8a&form=BGABWCTA7&filters=HpDate:\"20261219_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "搜索 Web 以了解有关此图片的详细信息",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e6%8c%aa%e5%a8%81%e5%93%88%e5%a7%86%e8%af%ba%e4%bc%8a&form=BGABWCTA11&filters=HpDate:\"20261219_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "搜索 Web 以了解有关此图片的详细信息"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261219",
       "fullstartdate": "20261219",
       "enddate": "20261220",

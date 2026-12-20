@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261220",
+      "fullstartdate": "20261220",
+      "enddate": "20261221",
+      "urlbase": "https://www.bing.com/th?id=OHR.Hamnoy_PT-BR3310405207_UHD.jpg",
+      "copyrighttext": "© Piotr Krzeslak/Shutterstock",
+      "copyrightlink": "https://www.bing.com/search?q=Hamnoy+Noruega&form=BGALM&filters=HpDate:\"20261220_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Aurora boreal sobre Hamnøy, na Noruega",
+      "description": "Faixas verdes de luz dançam sobre as Ilhas Lofoten, na Noruega, iluminando a vila pesqueira de Hamnøy entre picos cobertos de neve e águas costeiras escuras. Na imagem de hoje, as tradicionais cabanas de pescadores, conhecidas como rorbuer, dão cor à orla e refletem um modo de vida moldado ao longo dos séculos pela tradição pesqueira da região. Por volta do solstício de inverno, as ilhas vivem a noite polar, período em que o sol permanece abaixo do horizonte por várias semanas. Embora a aurora boreal possa surgir no céu noturno, horas de um crepúsculo suave também banham a paisagem em tons de azul, rosa, laranja e roxo. Sob as montanhas íngremes e a aurora colorida, a vila pesqueira revela a ligação duradoura entre as comunidades das Ilhas Lofoten e o mar.",
+      "headline": "O céu esquentou o clima",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261220_Hamnoy\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/67.946083,13.132594/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=67.946083,13.132594;S9;Hamnøy, Noruega&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "20 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Hamnoy+Noruega&form=BGABWCTA7&filters=HpDate:\"20261220_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Hamnoy+Noruega&form=BGABWCTA11&filters=HpDate:\"20261220_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261219",
       "fullstartdate": "20261219",
       "enddate": "20261220",
