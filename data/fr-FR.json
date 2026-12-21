@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261221",
+      "fullstartdate": "20261221",
+      "enddate": "20261222",
+      "urlbase": "https://www.bing.com/th?id=OHR.KunmingSolstice_FR-FR8827147750_UHD.jpg",
+      "copyrighttext": "© bingdian/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=solstice+d%27hiver&form=BGALM&filters=HpDate:\"20261220_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Le pont aux Dix-sept arches, Palais d’été de Beijing, Chine",
+      "description": "Construit en 1750 sous la dynastie Qing, le pont aux Dix-sept arches du Palais d’été de Beijing relie l’île de Nanhu, site touristique très prisé, à la rive est du lac Kunming. Les piliers en marbre blanc répartis le long du pont sont ornés de lions de pierre. Certains semblent monter la garde tandis que d’autres semblent jouer à cache-cache, mais tous ont été érigés comme symboles protecteurs destinés à éloigner les mauvais esprits.",
+      "headline": "Lumière dorée sous les arches",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261221_KunmingSolstice\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/39.990751,116.277727/9?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=39.990751,116.277727;S9;Pont aux Dix-sept arches, Beijing&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "21 déc. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=solstice+d%27hiver&form=BGABWCTA7&filters=HpDate:\"20261220_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Rechercher sur le web pour en savoir plus sur cette image"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=solstice+d%27hiver&form=BGABWCTA11&filters=HpDate:\"20261220_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Rechercher sur le web pour en savoir plus sur cette image"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261220",
       "fullstartdate": "20261220",
       "enddate": "20261221",

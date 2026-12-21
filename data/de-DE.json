@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261221",
+      "fullstartdate": "20261221",
+      "enddate": "20261222",
+      "urlbase": "https://www.bing.com/th?id=OHR.KunmingSolstice_DE-DE8836702387_UHD.jpg",
+      "copyrighttext": "© bingdian/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Wintersonnenwende&form=BGALM&filters=HpDate:\"20261220_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Die Siebzehn-Bogen-Brücke über den Kunming-See im Sommerpalast von Peking, China",
+      "description": "Die 1750 während der Qing-Dynastie erbaute Siebzehn-Bogen-Brücke im Sommerpalast von Peking verbindet die Nanhu-Insel, eine beliebte Touristenattraktion, mit dem Ostufer des Kunming-Sees und verfügt über 17 aus graugrünem Granit gemeißelte Bögen. Hunderte von weißen Marmorpfeilern entlang der 150 Meter langen Brücke sind mit Steinlöwen verziert. Manche sehen aus, als würden sie Wache halten, andere scheinen Verstecken zu spielen – doch alle sollten als Schutzsymbole böse Geister abwehren. Die Brücke ist berühmt für das Winterphänomen „Goldenes Licht durch die Bögen“, das man am besten um die Wintersonnenwende herum beobachten kann. Das Licht der untergehenden Sonne bringt die Brückenbögen zum Leuchten und erzeugt so den besonderen Effekt, der auf dem heutigen Bild zu sehen ist.",
+      "headline": "Goldenes Licht in der längsten Nacht",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261221_KunmingSolstice\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/39.990751,116.277727/3?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=39.990751,116.277727;S9;Siebzehn-Bogen-Brücke, Beijing, China&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "21. Dez.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Wintersonnenwende&form=BGABWCTA7&filters=HpDate:\"20261220_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Wintersonnenwende&form=BGABWCTA11&filters=HpDate:\"20261220_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261220",
       "fullstartdate": "20261220",
       "enddate": "20261221",

@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261221",
+      "fullstartdate": "20261221",
+      "enddate": "20261222",
+      "urlbase": "https://www.bing.com/th?id=OHR.Campeche_PT-BR4864958412_UHD.jpg",
+      "copyrighttext": "© MaRabelo/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=solst%c3%adcio+de+ver%c3%a3o&FORM=BGALM&filters=HpDate:\"20261221_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Florianópolis, Praia do Campeche, Brasil",
+      "description": "O dia 21 de dezembro marca o solstício de verão no Brasil, trazendo o dia mais longo e a noite mais curta do ano. Que lugar melhor para dar as boas-vindas ao verão do que a Praia do Campeche, em Florianópolis? Esta vista aérea revela as águas cristalinas, a areia branca e as dunas que se encontram ao longo da costa da Ilha de Santa Catarina. A ilha, situada na costa atlântica do sul do Brasil, abriga dezenas de belas praias, algumas com águas mais calmas e outras conhecidas pelas ondas fortes e pelas dunas impressionantes.",
+      "headline": "Verão na Praia do Campeche",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261221_Campeche\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/-27.659603,-48.473576/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=-27.659603,-48.473576;S9;Praia do Campeche&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "21 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=solst%c3%adcio+de+ver%c3%a3o&FORM=BGABWCTA7&filters=HpDate:\"20261221_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=solst%c3%adcio+de+ver%c3%a3o&FORM=BGABWCTA11&filters=HpDate:\"20261221_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261220",
       "fullstartdate": "20261220",
       "enddate": "20261221",

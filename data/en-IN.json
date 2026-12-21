@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261221",
+      "fullstartdate": "20261221",
+      "enddate": "20261222",
+      "urlbase": "https://www.bing.com/th?id=OHR.KunmingSolstice_EN-IN3836668185_UHD.jpg",
+      "copyrighttext": "© bingdian/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=winter+solstice&form=BGALM&filters=HpDate:\"20261220_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China",
+      "description": "Built in 1750 during the Qing dynasty, the Seventeen-Arch Bridge in Beijing Summer Palace connects popular tourist site Nanhu Island to the eastern shore of Kunming Lake and features 17 arches carved from grey-green granite. Hundreds of white marble posts across the 150-metre-long bridge are decorated with stone lions. Some appear to be on patrol; others seem to be playing a game of hide-and-seek – but all were built as protective symbols to ward off evil spirits. The bridge is famous for the 'Golden Light Through the Arches' winter sunset phenomenon, visible from November to January, with the peak viewing period around the winter solstice. The setting sun aligns with the bridge, sending golden light through its arches and creating the luminous effect seen in today's image.",
+      "headline": "Golden light on the longest night",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261221_KunmingSolstice\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/39.990751,116.277727/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-IN&od=2&shading=flat&pp=39.990751,116.277727;S9;The Seventeen-Arch Bridge, Beijing, China&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 21, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=winter+solstice&form=BGABWCTA7&filters=HpDate:\"20261220_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=winter+solstice&form=BGABWCTA11&filters=HpDate:\"20261220_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261220",
       "fullstartdate": "20261220",
       "enddate": "20261221",
