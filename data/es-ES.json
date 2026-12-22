@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261222",
+      "fullstartdate": "20261222",
+      "enddate": "20261223",
+      "urlbase": "https://www.bing.com/th?id=OHR.HolidayNeddick_ES-ES8923613307_UHD.jpg",
+      "copyrighttext": "© DenisTangneyJr/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=faro+Nubble+Maine&form=BGALM&filters=HpDate:\"20261221_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Luces navideñas en el faro de Cape Neddick, en York, Maine, EE. UU.",
+      "description": "El faro de Cape Neddick brilla un poco más durante las fiestas en la imagen de hoy, con luces festivas que recorren el faro y la casa del farero sobre la costa nevada de Maine. Más conocido como Nubble Light o el Nubble, el faro —uno de los 65 del estado— se construyó sobre este rocoso «nub» (peñasco) de granito, una isla situada frente a York, y guía a los marineros por la costa desde 1879. Aunque el faro y sus terrenos no están abiertos actualmente al público, el Nubble sigue brillando sobre el Atlántico y, cada temporada navideña, miles de luces centelleantes transforman este querido monumento en una estampa digna de una felicitación navideña.",
+      "headline": "Un toque de magia navideña",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261222_HolidayNeddick\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/43.165217,-70.591122/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=43.165217,-70.591122;S9;Faro Nubble, Cabo Neddick, York, Maine&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "22 de dic de 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=faro+Nubble+Maine&form=BGABWCTA7&filters=HpDate:\"20261221_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Buscar en la web para obtener más información sobre esta imagen"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=faro+Nubble+Maine&form=BGABWCTA11&filters=HpDate:\"20261221_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Buscar en la web para obtener más información sobre esta imagen"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261221",
       "fullstartdate": "20261221",
       "enddate": "20261222",
