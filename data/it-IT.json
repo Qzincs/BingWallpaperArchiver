@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261223",
+      "fullstartdate": "20261223",
+      "enddate": "20261224",
+      "urlbase": "https://www.bing.com/th?id=OHR.EdinburghHoliday_IT-IT4576199087_UHD.jpg",
+      "copyrighttext": "© Chris Mitchell Photography/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=the+dome+edimburgo+a+natale&form=BGALM&filters=HpDate:\"20261222_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Il ristorante The Dome a Edimburgo, Scozia",
+      "description": "Migliaia di luci scintillanti avvolgono le imponenti colonne del The Dome di Edimburgo, trasformando la sua elegante facciata in uno splendente spettacolo natalizio. Questo storico edificio ricorda un antico tempio greco, con balaustre dorate, soffitti ad arco e una maestosa cupola centrale. Un tempo sede di una banca, oggi ospita un rinomato ristorante, celebre per le sue spettacolari decorazioni natalizie, con ghirlande, addobbi e cascate di luci che trasformano il palazzo in uno dei simboli più suggestivi della città durante le feste. Quest'anno, la magia delle sue luminarie proseguirà nella capitale scozzese fino al 10 gennaio.",
+      "headline": "Il Natale è servito",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261223_EdinburghHoliday\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/55.953504,-3.195627/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=55.953504,-3.195627;S9;The Dome, Edimburgo, Scozia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "23 dicembre 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=the+dome+edimburgo+a+natale&form=BGABWCTA7&filters=HpDate:\"20261222_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Cerca nel Web per altre informazioni su questa immagine"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=the+dome+edimburgo+a+natale&form=BGABWCTA11&filters=HpDate:\"20261222_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Cerca nel Web per altre informazioni su questa immagine"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261222",
       "fullstartdate": "20261222",
       "enddate": "20261223",

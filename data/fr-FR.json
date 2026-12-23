@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261223",
+      "fullstartdate": "20261223",
+      "enddate": "20261224",
+      "urlbase": "https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-FR6918707150_UHD.jpg",
+      "copyrighttext": "© Chris Mitchell Photography/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=the+dome+%c3%a9dinbourg+no%c3%abl&form=BGALM&filters=HpDate:\"20261222_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Restaurant The Dome à Édimbourg, Écosse",
+      "description": "Des milliers de lumières s'enroulent en spirale autour des colonnes imposantes du Dome à Édimbourg, transformant sa façade majestueuse en un spectacle féérique pour la fin de l'année. Ancien siège d'une banque, ce monument emblématique de la ville se distingue également par ses balustres dorés, ses plafonds voûtés et son dôme central, dont l'architecture évoque un temple grec classique. Aujourd’hui, ce bâtiment historique abrite « The Dome », un restaurant-bar très prisé, réputé pour ses décorations de fin d’année. Chaque année, des milliers de lumières, de guirlandes et de décorations transforment ce majestueux édifice en l’un des sites festifs les plus emblématiques de la capitale écossaise. Les décorations sont visibles cette saison jusqu’au 10 janvier.",
+      "headline": "Enveloppé de lumières",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261223_EdinburghHoliday\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/55.953504,-3.195627/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=55.953504,-3.195627;S9;The Dome, Édimbourg, Écosse&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "23 déc. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=the+dome+%c3%a9dinbourg+no%c3%abl&form=BGABWCTA7&filters=HpDate:\"20261222_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Rechercher sur le web pour en savoir plus sur cette image"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=the+dome+%c3%a9dinbourg+no%c3%abl&form=BGABWCTA11&filters=HpDate:\"20261222_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Rechercher sur le web pour en savoir plus sur cette image"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261222",
       "fullstartdate": "20261222",
       "enddate": "20261223",

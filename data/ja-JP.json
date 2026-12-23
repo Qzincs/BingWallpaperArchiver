@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261223",
+      "fullstartdate": "20261223",
+      "enddate": "20261224",
+      "urlbase": "https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_UHD.jpg",
+      "copyrighttext": "© Chris Mitchell Photography/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=%e3%82%b6%e3%83%bb%e3%83%89%e3%83%bc%e3%83%a0+%e3%82%a8%e3%83%87%e3%82%a3%e3%83%b3%e3%83%90%e3%83%a9+%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9&form=BGALM&filters=HpDate:\"20261222_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "エディンバラのレストラン「ザ・ドーム」、スコットランド",
+      "description": "スコットランドの首都エディンバラにある「ザ・ドーム」は、クリスマスの華やかなイルミネーションで知られるレストランです。かつて銀行の本部として使われていた建物には、古代ギリシャの神殿を思わせる大きな柱や、壮麗なドーム天井が残っています。毎年クリスマスの季節になると、建物の外壁や柱が無数の光で飾られ、ひときわ目を引く姿を見せます。きらめくライトやガーランドが歴史ある建物を彩り、訪れる人々を楽しませています。",
+      "headline": "光に包まれた歴史的建物",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261223_EdinburghHoliday\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/55.953504,-3.195627/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=55.953504,-3.195627;S9;ザ・ドーム、エディンバラ、スコットランド&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 年 12月 月 23 日",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e3%82%b6%e3%83%bb%e3%83%89%e3%83%bc%e3%83%a0+%e3%82%a8%e3%83%87%e3%82%a3%e3%83%b3%e3%83%90%e3%83%a9+%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9&form=BGABWCTA7&filters=HpDate:\"20261222_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "この画像について詳しく知るには、Web を検索してください"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e3%82%b6%e3%83%bb%e3%83%89%e3%83%bc%e3%83%a0+%e3%82%a8%e3%83%87%e3%82%a3%e3%83%b3%e3%83%90%e3%83%a9+%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9&form=BGABWCTA11&filters=HpDate:\"20261222_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "この画像について詳しく知るには、Web を検索してください"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261222",
       "fullstartdate": "20261222",
       "enddate": "20261223",

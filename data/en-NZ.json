@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261222",
+      "fullstartdate": "20261222",
+      "enddate": "20261223",
+      "urlbase": "https://www.bing.com/th?id=OHR.Campeche_ROW8623254820_UHD.jpg",
+      "copyrighttext": "© MaRabelo/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Campeche+Brazil&form=BGALM&filters=HpDate:\"20261222_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Florianópolis, Campeche Beach, Brazil",
+      "description": "This birds-eye view captures the clear waters, white sand and dunes that come together at Campeche Beach on Santa Catarina Island. The island, off Brazil's southern Atlantic coast, is home to dozens of scenic beaches; some party resorts with calmer waters, others boasting strong surf and dramatic dunes. Campeche Beach attracts surfers and kitesurfers, but it is popular with walkers too, linking up with two neighbouring beaches, allowing lengthy strolls along the island's east coast. It's the perfect refuge for those who want to escape the hustle and bustle of downtown Florianópolis, a short drive away.",
+      "headline": "Info",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261222_Campeche\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 22, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Campeche+Brazil&form=BGABWCTA7&filters=HpDate:\"20261222_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Campeche+Brazil&form=BGABWCTA11&filters=HpDate:\"20261222_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261221",
       "fullstartdate": "20261221",
       "enddate": "20261222",
