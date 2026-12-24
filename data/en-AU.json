@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261223",
+      "fullstartdate": "20261223",
+      "enddate": "20261224",
+      "urlbase": "https://www.bing.com/th?id=OHR.IcelandBraided_ROW8722177099_UHD.jpg",
+      "copyrighttext": "© Guang Cao/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Iceland+braided+river&form=BGALM&filters=HpDate:\"20261223_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Braided glacial rivers flowing in Iceland",
+      "description": "This artistic scene shows one of Iceland's beautiful braided rivers, which are best viewed from above. Glaciers cover about 10% of the island country, and their meltwater feeds river systems, which spread out over its flat plains. As it makes its way to the sea, the water carries a fine rocky sediment, creating the milky blue colour shown in our image. Bits of sediment can get left behind, creating small islands which cause the river to split, creating new patterns. If temperatures drop far enough, they can freeze, locking these intricate patterns into place for the perfect picture.",
+      "headline": "Info",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261223_IcelandBraided\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 23, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Iceland+braided+river&form=BGABWCTA7&filters=HpDate:\"20261223_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Iceland+braided+river&form=BGABWCTA11&filters=HpDate:\"20261223_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261222",
       "fullstartdate": "20261222",
       "enddate": "20261223",

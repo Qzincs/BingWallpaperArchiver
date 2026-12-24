@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261224",
+      "fullstartdate": "20261224",
+      "enddate": "20261225",
+      "urlbase": "https://www.bing.com/th?id=OHR.SantaStockings_PT-BR6414774662_UHD.jpg",
+      "copyrighttext": "© George Pachantouris/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=V%c3%a9spera+de+Natal&form=BGALM&filters=HpDate:\"20261224_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Globos de neve em um mercado de Natal em Salzburgo, Áustria",
+      "description": "Para muitas famílias, a véspera de Natal é marcada por tradições transmitidas de geração em geração: refeições festivas, músicas conhecidas, decorações típicas da época, troca de presentes e momentos em família. Em toda a Europa, os mercados de Natal dão vida a muitas dessas tradições, enchendo praças históricas de luzes, enfeites, doces, presentes artesanais e do clima acolhedor desta época do ano.",
+      "headline": "Magia na véspera de Natal",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261224_SantaStockings\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/47.800499,13.04441/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=47.800499,13.04441;S9;Salzburgo, Áustria&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "24 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=V%c3%a9spera+de+Natal&form=BGABWCTA7&filters=HpDate:\"20261224_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=V%c3%a9spera+de+Natal&form=BGABWCTA11&filters=HpDate:\"20261224_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261223",
       "fullstartdate": "20261223",
       "enddate": "20261224",

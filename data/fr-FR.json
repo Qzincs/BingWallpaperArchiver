@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261224",
+      "fullstartdate": "20261224",
+      "enddate": "20261225",
+      "urlbase": "https://www.bing.com/th?id=OHR.SantaStockings_FR-FR7903278032_UHD.jpg",
+      "copyrighttext": "© George Pachantouris/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=R%c3%a9veillon+de+No%c3%abl&form=BGALM&filters=HpDate:\"20261223_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Boules à neige sur un marché de Noël à Salzbourg, Autriche",
+      "description": "La veillée de Noël est marquée par les traditions : dîner prolongé, musique d’ambiance, films familiers, échange de cadeaux et lecture de contes. Sur les marchés de Noël autrichiens, les stands festifs regorgent de décorations et de friandises, comme cette boule à neige qui contribue à sa façon à préserver la magie de cette période. Cette scène de Noël en miniature représente le Père Noël remplissant des chaussettes de petits cadeaux et de friandises. Une longue nuit l’attend à sillonner les pays pour déposer les cadeaux rêvés. Pensez à déposer quelques biscuits, un verre de lait sans oublier les carottes pour les neuf rennes, ces fidèles compagnons de route.",
+      "headline": "La nuit la plus longue",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261224_SantaStockings\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/47.800499,13.04441/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=47.800499,13.04441;S9;Salzbourg&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "24 déc. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=R%c3%a9veillon+de+No%c3%abl&form=BGABWCTA7&filters=HpDate:\"20261223_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Rechercher sur le web pour en savoir plus sur cette image"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=R%c3%a9veillon+de+No%c3%abl&form=BGABWCTA11&filters=HpDate:\"20261223_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Rechercher sur le web pour en savoir plus sur cette image"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261223",
       "fullstartdate": "20261223",
       "enddate": "20261224",
