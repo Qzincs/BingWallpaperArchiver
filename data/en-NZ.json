@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261224",
+      "fullstartdate": "20261224",
+      "enddate": "20261225",
+      "urlbase": "https://www.bing.com/th?id=OHR.TadamiLineTrain_ROW7513799688_UHD.jpg",
+      "copyrighttext": "© iStock/Getty Images Plus",
+      "copyrightlink": "https://www.bing.com/search?q=Tadami+Line+Japan&form=BGALM&filters=HpDate:\"20261224_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "First Tadami River Bridge, Fukushima Prefecture, Japan",
+      "description": "Welcome to one of Japan's snowiest regions, where this little train carries passengers across 135 kilometres of rugged, mountainous landscapes. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into its neighbour, Niigata, on the country's biggest island, Honshu.",
+      "headline": "Info",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261224_TadamiLineTrain\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 24, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Tadami+Line+Japan&form=BGABWCTA7&filters=HpDate:\"20261224_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Tadami+Line+Japan&form=BGABWCTA11&filters=HpDate:\"20261224_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261223",
       "fullstartdate": "20261223",
       "enddate": "20261224",

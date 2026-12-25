@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261225",
+      "fullstartdate": "20261225",
+      "enddate": "20261226",
+      "urlbase": "https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_UHD.jpg",
+      "copyrighttext": "© Oliver Borchert/Shutterstock",
+      "copyrightlink": "https://www.bing.com/search?q=Weihnachtstag&form=BGALM&filters=HpDate:\"20261224_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Rentiere im Winter, Lappland, Finnland",
+      "description": "Dieses kleine Rentier, das in Finnisch-Lappland aus dem Wald herausschaut, fühlt sich auf eisigem Terrain wie zu Hause. Hier in der Arktis haben sich Rentiere an starken Schneefall, eisige Temperaturen und dunkle Tage gewöhnt. Mit ihren lichtempfindlichen Augen, ihrem dichten Fell und ihren großen, scharfen Hufen, mit denen sie sich durch den Schnee graben und auf dem Eis Halt finden, werden sie seit langem vom indigenen Volk der Samen gehalten und wurden bis zum 17. Jahrhundert vor allem als Last- und Zugtiere für Schlitten genutzt.",
+      "headline": "Frohe Feiertage!",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261225_LittleReindeer\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "25. Dez.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Weihnachtstag&form=BGABWCTA7&filters=HpDate:\"20261224_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Weihnachtstag&form=BGABWCTA11&filters=HpDate:\"20261224_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261224",
       "fullstartdate": "20261224",
       "enddate": "20261225",

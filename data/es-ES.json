@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261225",
+      "fullstartdate": "20261225",
+      "enddate": "20261226",
+      "urlbase": "https://www.bing.com/th?id=OHR.LittleReindeer_ES-ES9349169388_UHD.jpg",
+      "copyrighttext": "© Oliver Borchert/Shutterstock",
+      "copyrightlink": "https://www.bing.com/search?q=Navidad&form=BGALM&filters=HpDate:\"20261224_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Reno en invierno, Laponia, Finlandia",
+      "description": "Este pequeño reno, que asoma entre los bosques de la Laponia finlandesa, avanza con soltura por el terreno helado. Aquí, en el Ártico, los renos —o caribús, como se los conoce en Norteamérica— se han adaptado a la nieve abundante, las temperaturas gélidas y los días oscuros. Con unos ojos sensibilísimos, un pelaje grueso y unas pezuñas grandes y afiladas con las que cavan en la nieve y se agarran al hielo, llevan mucho tiempo siendo pastoreados por el pueblo indígena sami, que los utilizaba para tirar de trineos cargados de personas y mercancías.",
+      "headline": "¡Felices fiestas!",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261225_LittleReindeer\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "25 de dic de 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Navidad&form=BGABWCTA7&filters=HpDate:\"20261224_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Buscar en la web para obtener más información sobre esta imagen"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Navidad&form=BGABWCTA11&filters=HpDate:\"20261224_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Buscar en la web para obtener más información sobre esta imagen"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261224",
       "fullstartdate": "20261224",
       "enddate": "20261225",

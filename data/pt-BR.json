@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261225",
+      "fullstartdate": "20261225",
+      "enddate": "20261226",
+      "urlbase": "https://www.bing.com/th?id=OHR.LittleReindeer_PT-BR4546883431_UHD.jpg",
+      "copyrighttext": "© Oliver Borchert/Shutterstock",
+      "copyrightlink": "https://www.bing.com/search?q=Dia+de+Natal&form=BGALM&filters=HpDate:\"20261225_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Rena no inverno, Lapônia, Finlândia",
+      "description": "Esta pequena rena, espiando entre as árvores na Lapônia finlandesa, parece totalmente à vontade no terreno gelado. Aqui no Ártico, as renas — conhecidas como caribus na América do Norte — se adaptaram à neve intensa, ao frio extremo e aos dias com poucas horas de luz. Com olhos extremamente sensíveis, pelagem espessa e cascos grandes e afiados, que ajudam a cavar a neve e a se firmar no gelo, elas são criadas há muito tempo pelo povo indígena Sámi, que tradicionalmente as utilizava para puxar trenós com pessoas e cargas.",
+      "headline": "Boas festas!",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261225_LittleReindeer\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "25 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Dia+de+Natal&form=BGABWCTA7&filters=HpDate:\"20261225_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Dia+de+Natal&form=BGABWCTA11&filters=HpDate:\"20261225_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261224",
       "fullstartdate": "20261224",
       "enddate": "20261225",

@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261225",
+      "fullstartdate": "20261225",
+      "enddate": "20261226",
+      "urlbase": "https://www.bing.com/th?id=OHR.LittleReindeer_IT-IT1546093310_UHD.jpg",
+      "copyrighttext": "© Oliver Borchert/Shutterstock",
+      "copyrightlink": "https://www.bing.com/search?q=Natale&form=BGALM&filters=HpDate:\"20261224_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Una renna in Lapponia, Finlandia",
+      "description": "Una giovane renna fa capolino tra i boschi della Lapponia finlandese, incurante del rigido clima artico. Grazie ai robusti zoccoli, al folto mantello e alla vista particolarmente acuta, affronta neve e ghiaccio con grande disinvoltura. Da secoli, le renne accompagnano il popolo indigeno dei Sami, che le utilizzano per trainare le slitte. Rese celebri dalla poesia del 1823 di Clement C. Moore, “Una visita di San Nicola”, le renne volanti di Babbo Natale sono diventate nel tempo uno dei simboli più amati della magia delle feste. Buon Natale!",
+      "headline": "Renne di Natale",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261225_LittleReindeer\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "25 dicembre 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Natale&form=BGABWCTA7&filters=HpDate:\"20261224_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Cerca nel Web per altre informazioni su questa immagine"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Natale&form=BGABWCTA11&filters=HpDate:\"20261224_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Cerca nel Web per altre informazioni su questa immagine"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261224",
       "fullstartdate": "20261224",
       "enddate": "20261225",
