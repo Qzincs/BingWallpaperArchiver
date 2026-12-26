@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261226",
+      "fullstartdate": "20261226",
+      "enddate": "20261227",
+      "urlbase": "https://www.bing.com/th?id=OHR.DerbyshireSnow_IT-IT1629478012_UHD.jpg",
+      "copyrighttext": "© Pete Rowbottom/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=boxing+day+tradizioni&form=BGALM&filters=HpDate:\"20261225_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Parco Nazionale del Peak District, Derbyshire, Inghilterra",
+      "description": "Natale è alle spalle: è tempo di rilassarsi e godersi gli avanzi delle feste. Nel Regno Unito e in altri Paesi anglofoni, il 26 dicembre si celebra il “Boxing Day”, una giornata dedicata allo sport, allo shopping e alla famiglia. Il nome deriverebbe dall'antica usanza di donare scatole contenenti regali e cibo ai più bisognosi. E per smaltire gli eccessi natalizi, cosa c'è di meglio di una passeggiata nella natura? Le colline innevate del Parco Nazionale del Peak District, nell'Inghilterra centrale, offrono uno scenario incantevole tra dolci pendii, profonde vallate e insolite formazioni rocciose.",
+      "headline": "Una boccata d'aria fresca",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261226_DerbyshireSnow\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/53.34495,-1.777892/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=53.34495,-1.777892;S9;Peak District, Inghilterra&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "26 dicembre 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=boxing+day+tradizioni&form=BGABWCTA7&filters=HpDate:\"20261225_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Cerca nel Web per altre informazioni su questa immagine"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=boxing+day+tradizioni&form=BGABWCTA11&filters=HpDate:\"20261225_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Cerca nel Web per altre informazioni su questa immagine"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261225",
       "fullstartdate": "20261225",
       "enddate": "20261226",

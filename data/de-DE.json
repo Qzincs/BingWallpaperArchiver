@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261226",
+      "fullstartdate": "20261226",
+      "enddate": "20261227",
+      "urlbase": "https://www.bing.com/th?id=OHR.DerbyshireSnow_DE-DE0035073771_UHD.jpg",
+      "copyrighttext": "© Pete Rowbottom/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Zweiter+Weihnachtsfeiertag&form=BGALM&filters=HpDate:\"20261225_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Peak-District-Nationalpark, Derbyshire, England",
+      "description": "Und tief durchatmen. Der erste Weihnachtsfeiertag ist vorbei, und es ist Wochenende – Zeit, sich zu entspannen, neue Kraft zu tanken und die Reste des Festessens zu genießen. Wer nach dem vielen Essen Bewegung braucht, macht einen Winterspaziergang, geht Schlittschuhlaufen oder holt bei Schnee den Schlitten aus dem Keller. Andere fahren zum Skifahren in die Berge oder machen es sich nach einer Schneeballschlacht mit einer Tasse Glühwein oder heißer Schokolade gemütlich.",
+      "headline": "Frische Winterluft",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261226_DerbyshireSnow\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/53.34495,-1.777892/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=53.34495,-1.777892;S9;Peak District, England&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "26. Dez.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Zweiter+Weihnachtsfeiertag&form=BGABWCTA7&filters=HpDate:\"20261225_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Zweiter+Weihnachtsfeiertag&form=BGABWCTA11&filters=HpDate:\"20261225_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261225",
       "fullstartdate": "20261225",
       "enddate": "20261226",

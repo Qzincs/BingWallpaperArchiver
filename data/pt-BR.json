@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261226",
+      "fullstartdate": "20261226",
+      "enddate": "20261227",
+      "urlbase": "https://www.bing.com/th?id=OHR.DerbyshireSnow_PT-BR9872156755_UHD.jpg",
+      "copyrighttext": "© Pete Rowbottom/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Parque+Nacional+Peak+District+Inglaterra&form=BGALM&filters=HpDate:\"20261226_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Parque Nacional Peak District, Derbyshire, Inglaterra",
+      "description": "E respire. O Natal acabou, o fim de semana chegou e é hora de relaxar, recuperar as energias e aproveitar as sobras da ceia. Depois da agitação das festas, uma caminhada ao ar livre pode ser uma ótima maneira de desacelerar e aproveitar um pouco de tranquilidade. Se o clima permitir, um passeio pelo campo também ajuda a entrar nesse ritmo. As colinas do Peak District, vistas cobertas de neve na imagem de hoje, são um destino muito procurado na Inglaterra. Com cerca de 1.440 quilômetros quadrados no coração do país, esse parque nacional reúne colinas ondulantes, vales profundos e formações rochosas incomuns. Se você for passear por lá, não se esqueça de se agasalhar bem.",
+      "headline": "Um sopro de ar fresco",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261226_DerbyshireSnow\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/53.34495,-1.777892/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=53.34495,-1.777892;S9;Peak District, Inglaterra&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "26 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Parque+Nacional+Peak+District+Inglaterra&form=BGABWCTA7&filters=HpDate:\"20261226_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Parque+Nacional+Peak+District+Inglaterra&form=BGABWCTA11&filters=HpDate:\"20261226_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261225",
       "fullstartdate": "20261225",
       "enddate": "20261226",

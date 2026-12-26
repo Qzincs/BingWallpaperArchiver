@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261225",
+      "fullstartdate": "20261225",
+      "enddate": "20261226",
+      "urlbase": "https://www.bing.com/th?id=OHR.LittleReindeer_ROW4983732946_UHD.jpg",
+      "copyrighttext": "© Oliver Borchert/Shutterstock",
+      "copyrightlink": "https://www.bing.com/search?q=Reindeer&form=BGALM&filters=HpDate:\"20261225_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Reindeer in winter, Lapland, Finland",
+      "description": "This little reindeer, peeking out from the woods in Finnish Lapland, takes icy terrain in its stride. Here in the Arctic, reindeer have adapted to heavy snow, freezing temperatures and dark days. With ultra-sensitive eyes, thick fur and large, sharp hooves to dig snow and grip the ice, they have long been herded by the indigenous Sámi people, who used them to pull sleighs carrying people and cargo.",
+      "headline": "Info",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261225_LittleReindeer\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 25, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Reindeer&form=BGABWCTA7&filters=HpDate:\"20261225_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Reindeer&form=BGABWCTA11&filters=HpDate:\"20261225_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261224",
       "fullstartdate": "20261224",
       "enddate": "20261225",

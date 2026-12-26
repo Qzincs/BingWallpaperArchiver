@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261226",
+      "fullstartdate": "20261226",
+      "enddate": "20261227",
+      "urlbase": "https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-CA1014288439_UHD.jpg",
+      "copyrighttext": "© Pete Rowbottom/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Boxing+Day&form=BGALM&filters=HpDate:\"20261226_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Peak District National Park, Derbyshire, England",
+      "description": "Christmas Day is over and the weekend is here, making it the perfect time to relax, recharge and enjoy some leftovers. In Canada, the UK and several other countries, December 26 is Boxing Day, a time for shopping, sports and family gatherings. One popular theory suggests the name comes from a tradition of wealthy people giving boxed gifts to servants and those in need. If the weather cooperates, a winter walk can be a great way to work off holiday indulgences. Pictured here, the snow-covered hills of England’s Peak District National Park offer scenic views of rolling hills, steep valleys and distinctive rock formations. If you’re heading outdoors, remember to dress warmly.",
+      "headline": "A breath of fresh air",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261226_DerbyshireSnow\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/53.34495,-1.777892/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-CA&od=2&shading=flat&pp=53.34495,-1.777892;S9;Peak District, England&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 26, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Boxing+Day&form=BGABWCTA7&filters=HpDate:\"20261226_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Boxing+Day&form=BGABWCTA11&filters=HpDate:\"20261226_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261225",
       "fullstartdate": "20261225",
       "enddate": "20261226",
