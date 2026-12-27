@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261227",
+      "fullstartdate": "20261227",
+      "enddate": "20261228",
+      "urlbase": "https://www.bing.com/th?id=OHR.GreenlandAurora_ES-ES9559442015_UHD.jpg",
+      "copyrighttext": "© nevereverro/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Ilulissat&form=BGALM&filters=HpDate:\"20261226_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Aurora boreal sobre Ilulissat, Groenlandia",
+      "description": "Esta escena ártica capta la noche en Ilulissat, en la costa occidental de Groenlandia. Esta pequeña ciudad alberga a unas 5000 personas y a casi tantos perros de trineo. Aunque todo parezca tranquilo, Ilulissat tiene un asiento de primera fila ante uno de los paisajes más dinámicos y espectaculares del mundo.",
+      "headline": "Donde nacen los icebergs",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261227_GreenlandAurora\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/69.21646,-51.11103/12?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=69.21646,-51.11103;S9;Ilulissat, Groenlandia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "27 de dic de 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Ilulissat&form=BGABWCTA7&filters=HpDate:\"20261226_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Buscar en la web para obtener más información sobre esta imagen"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Ilulissat&form=BGABWCTA11&filters=HpDate:\"20261226_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Buscar en la web para obtener más información sobre esta imagen"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261226",
       "fullstartdate": "20261226",
       "enddate": "20261227",

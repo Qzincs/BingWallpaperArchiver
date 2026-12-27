@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261227",
+      "fullstartdate": "20261227",
+      "enddate": "20261228",
+      "urlbase": "https://www.bing.com/th?id=OHR.GreenlandAurora_PT-BR0357343382_UHD.jpg",
+      "copyrighttext": "© nevereverro/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Ilulissat+na+Groenl%c3%a2ndia+&form=BGALM&filters=HpDate:\"20261227_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Aurora boreal sobre Ilulissat, Groenlândia",
+      "description": "Esta paisagem do Ártico mostra a noite em Ilulissat, na costa oeste da Groenlândia. A pequena cidade abriga cerca de 5 mil habitantes e quase o mesmo número de cães de trenó. Embora tudo pareça tranquilo, Ilulissat ocupa um lugar privilegiado diante de uma das paisagens mais dinâmicas e impressionantes do mundo. A cidade fica às margens do Fiorde de Gelo de Ilulissat, um enorme rio de gelo por onde gigantescos icebergs flutuam em direção ao mar depois de se desprenderem de uma das geleiras mais ativas do mundo.  Alguns são tão grandes que ficam presos no fiorde durante anos, erguendo-se imponentes acima dos barcos que passam ou virando de forma dramática — um espetáculo natural impressionante de observar de perto. Tudo isso acontece às portas desta pequena cidade, que parece adormecer sob a aurora boreal.",
+      "headline": "Onde nascem os icebergs",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261227_GreenlandAurora\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/69.21646,-51.11103/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=69.21646,-51.11103;S9;Ilulissat, Groenlândia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "27 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Ilulissat+na+Groenl%c3%a2ndia+&form=BGABWCTA7&filters=HpDate:\"20261227_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Ilulissat+na+Groenl%c3%a2ndia+&form=BGABWCTA11&filters=HpDate:\"20261227_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261226",
       "fullstartdate": "20261226",
       "enddate": "20261227",

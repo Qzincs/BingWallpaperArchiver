@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261226",
+      "fullstartdate": "20261226",
+      "enddate": "20261227",
+      "urlbase": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ROW5087879315_UHD.jpg",
+      "copyrighttext": "© Pete Rowbottom/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Peak+District+National+Park&form=BGALM&filters=HpDate:\"20261226_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Peak District National Park, Derbyshire, England",
+      "description": "If the weather allows, a countryside stroll is a good way to walk off any year-end excesses, and the hills of the Peak District, shown covered in snow in today's image, are a popular destination. Covering 1,437 square kilometres in the heart of England, this national park encompasses rolling hills, steep valleys, and unusual rock formations. Its many walking trails offer the perfect chance to stretch your legs, soak up the scenery and enjoy some fresh air.",
+      "headline": "Info",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261226_DerbyshireSnow\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 26, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Peak+District+National+Park&form=BGABWCTA7&filters=HpDate:\"20261226_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Peak+District+National+Park&form=BGABWCTA11&filters=HpDate:\"20261226_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261225",
       "fullstartdate": "20261225",
       "enddate": "20261226",
