@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261228",
+      "fullstartdate": "20261228",
+      "enddate": "20261229",
+      "urlbase": "http://ts2.tc.mm.bing.net/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg",
+      "copyrighttext": "© ImagesofIndia/Shutterstock",
+      "copyrightlink": "https://www.bing.com/search?q=%e4%b8%ad%e5%a4%ae%e9%82%a6%e7%93%9c%e5%bb%96%e5%b0%94%e5%a0%a1&form=BGALM&filters=HpDate:\"20261227_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度",
+      "description": "这些雕刻繁复的墙壁和石柱，位于印度中部一座规模宏大的古堡内的萨斯巴胡神庙。这对神庙据信建于11世纪末，虽在后来的战争和入侵中受损，游客至今仍能欣赏它们的艺术之美：砂岩雕成的细致塑像与华丽石柱，都是印度神庙雕刻的佳作。神庙是历史更久的瓜廖尔堡建筑群的一部分。堡垒建在一座平顶砂岩山上，比中央邦的瓜廖尔市高出近330英尺。据推测，早在5世纪，这里就已被用作堡垒；从这个居高临下的位置，人们见证了千余年来各个帝国的兴衰。",
+      "headline": "砂岩上的雕刻",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261228_GwaliorTemple\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 12月 28",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e4%b8%ad%e5%a4%ae%e9%82%a6%e7%93%9c%e5%bb%96%e5%b0%94%e5%a0%a1&form=BGABWCTA7&filters=HpDate:\"20261227_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "搜索 Web 以了解有关此图片的详细信息",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e4%b8%ad%e5%a4%ae%e9%82%a6%e7%93%9c%e5%bb%96%e5%b0%94%e5%a0%a1&form=BGABWCTA11&filters=HpDate:\"20261227_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "搜索 Web 以了解有关此图片的详细信息"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261227",
       "fullstartdate": "20261227",
       "enddate": "20261228",

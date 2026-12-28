@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261228",
+      "fullstartdate": "20261228",
+      "enddate": "20261229",
+      "urlbase": "https://www.bing.com/th?id=OHR.GwaliorTemple_DE-DE9630445365_UHD.jpg",
+      "copyrighttext": "© ImagesofIndia/Shutterstock",
+      "copyrightlink": "https://www.bing.com/search?q=Gwalior+Fort%2c+Madhya+Pradesh&form=BGALM&filters=HpDate:\"20261227_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Sas-Bahu-Tempel, Festung von Gwalior, Madhya Pradesh, Indien",
+      "description": "Diese kunstvoll geschnitzten Wände und Säulen befinden sich in den beiden Sas-Bahu-Tempeln, die Teil einer alten, weitläufigen Festung in Zentralindien sind. Sie stammen vermutlich aus dem späten 11. Jahrhundert und wurden im Laufe der Zeit durch Kriege und Eroberungen beschädigt, sind aber für Besucher nach wie vor zu bewundern: filigrane Skulpturen und reich verzierte, aus Sandstein gehauene Säulen, die als herausragende Beispiele der indischen Tempelbildhauerei gelten. Sie sind Teil des älteren Gwalior-Festungskomplexes, der auf einem 100 Meter hohen Tafelberg über der Stadt Gwalior im Bundesstaat Madhya Pradesh errichtet wurde. Dieser Ort diente vermutlich bereits im 5. Jahrhundert als Festung und hat seit über 1.000 Jahren den Aufstieg und Fall zahlreicher Imperien überdauert.",
+      "headline": "In Sandstein geschnitzt",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261228_GwaliorTemple\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/26.232143,78.169252/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=26.232143,78.169252;S9;Gwalior Festung, Madhya Pradesh&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "28. Dez.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Gwalior+Fort%2c+Madhya+Pradesh&form=BGABWCTA7&filters=HpDate:\"20261227_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Gwalior+Fort%2c+Madhya+Pradesh&form=BGABWCTA11&filters=HpDate:\"20261227_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261227",
       "fullstartdate": "20261227",
       "enddate": "20261228",

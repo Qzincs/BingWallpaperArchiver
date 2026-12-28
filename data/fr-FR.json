@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261228",
+      "fullstartdate": "20261228",
+      "enddate": "20261229",
+      "urlbase": "https://www.bing.com/th?id=OHR.GwaliorTemple_FR-FR1004458056_UHD.jpg",
+      "copyrighttext": "© ImagesofIndia/Shutterstock",
+      "copyrightlink": "https://www.bing.com/search?q=Fort+de+Gwalior%2c+Madhya+Pradesh&form=BGALM&filters=HpDate:\"20261227_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Temple de Sas Bahu, fort de Gwalior, Madhya Pradesh, Inde",
+      "description": "Ces piliers finement sculptés se trouvent dans les temples jumeaux de Sas Bahu, situés dans une ancienne forteresse de l’État du Madhya Pradesh, au centre de l’Inde. Datant vraisemblablement de la fin du XIe siècle, ils ont été endommagés au cours des guerres et des invasions, mais les visiteurs apprécient toujours leur beauté : des sculptures complexes et richement décorées, taillées dans le grès.",
+      "headline": "Sculpté dans le grès",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261228_GwaliorTemple\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/26.232143,78.169252/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=26.232143,78.169252;S9;Fort de Gwalior, Madhya Pradesh&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "28 déc. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Fort+de+Gwalior%2c+Madhya+Pradesh&form=BGABWCTA7&filters=HpDate:\"20261227_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Rechercher sur le web pour en savoir plus sur cette image"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Fort+de+Gwalior%2c+Madhya+Pradesh&form=BGABWCTA11&filters=HpDate:\"20261227_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Rechercher sur le web pour en savoir plus sur cette image"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261227",
       "fullstartdate": "20261227",
       "enddate": "20261228",
