@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261229",
+      "fullstartdate": "20261229",
+      "enddate": "20261230",
+      "urlbase": "https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_UHD.jpg",
+      "copyrighttext": "© Maciej Rutkowski/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=les+Chocolate+Hills+Philippines&form=BGALM&filters=HpDate:\"20261228_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Chocolate Hills de Bohol, Philippines",
+      "description": "Les Chocolate Hills comptent parmi les merveilles naturelles les plus saisissantes des Philippines. Ces centaines de collines coniques atteignent parfois 120 mètres de haut et s’étendent à perte de vue sur l’île de Bohol. L’herbe qui les recouvre prend une teinte brun cacao pendant la saison sèche, ce qui donne leur nom. Elle redevient verte à la saison des pluies.",
+      "headline": "Un nom savoureux",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261229_BoholHills\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/9.861155,124.135165/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=9.861155,124.135165;S9;Chocolate Hills, Bohol&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "29 déc. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=les+Chocolate+Hills+Philippines&form=BGABWCTA7&filters=HpDate:\"20261228_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Rechercher sur le web pour en savoir plus sur cette image"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=les+Chocolate+Hills+Philippines&form=BGABWCTA11&filters=HpDate:\"20261228_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Rechercher sur le web pour en savoir plus sur cette image"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261228",
       "fullstartdate": "20261228",
       "enddate": "20261229",

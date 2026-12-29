@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261229",
+      "fullstartdate": "20261229",
+      "enddate": "20261230",
+      "urlbase": "https://www.bing.com/th?id=OHR.BoholHills_PT-BR4784058325_UHD.jpg",
+      "copyrighttext": "© Maciej Rutkowski/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Colinas+de+Chocolate+em+Bohol+Filipinas&form=BGALM&filters=HpDate:\"20261229_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Colinas de Chocolate em Bohol, Filipinas",
+      "description": "Espalhadas pela paisagem exuberante da ilha de Bohol, as Chocolate Hills (Colinas de Chocolate) estão entre as maravilhas naturais mais impressionantes das Filipinas. São centenas de colinas cônicas, de formato curiosamente uniforme, algumas com até 120 metros de altura, que se estendem até onde a vista alcança. Durante a estação seca, a grama que cobre as colinas ganha um tom marrom semelhante ao do cacau — daí o nome — e volta a ficar verde com o retorno das chuvas. Acredita-se que movimentos tectônicos tenham elevado do fundo do mar o calcário de antigos recifes de coral e que, ao longo de milhões de anos, a chuva e a erosão tenham moldado essas elevações, que lembram montes de terra feitos por toupeiras. Mas talvez você prefira a explicação do folclore local: as colinas seriam restos de enormes pedras arremessadas por gigantes durante uma batalha ou as lágrimas de um gigante que teve o coração partido.",
+      "headline": "Um pouco das Colinas de Chocolate",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261229_BoholHills\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/9.861155,124.135165/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=9.861155,124.135165;S9;Colinas de Chocolate, Bohol&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "29 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Colinas+de+Chocolate+em+Bohol+Filipinas&form=BGABWCTA7&filters=HpDate:\"20261229_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Colinas+de+Chocolate+em+Bohol+Filipinas&form=BGABWCTA11&filters=HpDate:\"20261229_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261228",
       "fullstartdate": "20261228",
       "enddate": "20261229",

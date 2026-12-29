@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261229",
+      "fullstartdate": "20261229",
+      "enddate": "20261230",
+      "urlbase": "https://www.bing.com/th?id=OHR.BoholHills_ES-ES1439708923_UHD.jpg",
+      "copyrighttext": "© Maciej Rutkowski/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Colinas+de+Chocolate%2c+Bohol%2c+Filipinas&form=BGALM&filters=HpDate:\"20261228_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Colinas de Chocolate en Bohol, Filipinas",
+      "description": "Repartidas por este exuberante terreno de la isla de Bohol, las Colinas de Chocolate figuran entre las maravillas naturales más llamativas de Filipinas. Hay cientos de estas colinas cónicas de forma extrañamente uniforme, algunas de hasta 119 m de altura, que se extienden hasta donde alcanza la vista. La hierba que las cubre adopta un color marrón cacao durante la estación seca, de ahí su nombre, pero vuelve a ser verde cuando regresa la lluvia.",
+      "headline": "Un bocado de las Colinas de Chocolate",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261229_BoholHills\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/9.861155,124.135165/8?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=9.861155,124.135165;S9;Colinas de Chocolate, Bohol&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "29 de dic de 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Colinas+de+Chocolate%2c+Bohol%2c+Filipinas&form=BGABWCTA7&filters=HpDate:\"20261228_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Buscar en la web para obtener más información sobre esta imagen"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Colinas+de+Chocolate%2c+Bohol%2c+Filipinas&form=BGABWCTA11&filters=HpDate:\"20261228_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Buscar en la web para obtener más información sobre esta imagen"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261228",
       "fullstartdate": "20261228",
       "enddate": "20261229",

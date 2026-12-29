@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261229",
+      "fullstartdate": "20261229",
+      "enddate": "20261230",
+      "urlbase": "https://www.bing.com/th?id=OHR.BoholHills_IT-IT3768711478_UHD.jpg",
+      "copyrighttext": "© Maciej Rutkowski/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Colline+di+Cioccolato%2c+Bohol%2c+Filippine&form=BGALM&filters=HpDate:\"20261228_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Colline di Cioccolato, isola di Bohol, Filippine",
+      "description": "Le Colline di Cioccolato si estendono a perdita d'occhio sull'isola di Bohol, nelle Filippine, creando uno straordinario scenario naturale. Queste singolari alture dalla forma conica, alte fino a 120 metri, si tingono di color cacao (da qui il loro nome) durante la stagione secca, per poi tornare verdi con l’arrivo delle piogge. Si sarebbero formate milioni di anni fa, quando movimenti tettonici sollevarono antichi depositi calcarei di origine corallina, successivamente modellati dall'erosione. Secondo alcune leggende locali, le colline sarebbero nate da massi scagliati durante una battaglia tra giganti oppure dalle lacrime pietrificate di un gigante dal cuore spezzato.",
+      "headline": "Colline tutte da gustare",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261229_BoholHills\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/9.861155,124.135165/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=9.861155,124.135165;S9;Colline di Cioccolato, Bohol&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "29 dicembre 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Colline+di+Cioccolato%2c+Bohol%2c+Filippine&form=BGABWCTA7&filters=HpDate:\"20261228_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Cerca nel Web per altre informazioni su questa immagine"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Cerca nel Web per altre informazioni su questa immagine",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Colline+di+Cioccolato%2c+Bohol%2c+Filippine&form=BGABWCTA11&filters=HpDate:\"20261228_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Cerca nel Web per altre informazioni su questa immagine"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261228",
       "fullstartdate": "20261228",
       "enddate": "20261229",
