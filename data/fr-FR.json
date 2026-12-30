@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261230",
+      "fullstartdate": "20261230",
+      "enddate": "20261231",
+      "urlbase": "https://www.bing.com/th?id=OHR.CastleCalascio_FR-FR2052296980_UHD.jpg",
+      "copyrighttext": "© Robert Harding/Adobe Stock",
+      "copyrightlink": "https://www.bing.com/search?q=Ch%c3%a2teau+de+Rocca+Calascio%2c+Abruzzes&form=BGALM&filters=HpDate:\"20261229_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Rocca Calascio, les Abruzzes, Italie",
+      "description": "Le crépuscule tombe sur les Apennins et sur ce hameau médiéval blotti au pied de la forteresse de Rocca Calascio, qui s’élève à 1 460 mètres d’altitude dans la province de L'Aquila. Le village a été durement touché par un tremblement de terre dévastateur en 1703 et est aujourd'hui en grande partie abandonné. Mais les randonneurs et les touristes continuent de se rendre à Rocca Calascio.",
+      "headline": "Château dans les airs",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261230_CastleCalascio\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "30 déc. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Ch%c3%a2teau+de+Rocca+Calascio%2c+Abruzzes&form=BGABWCTA7&filters=HpDate:\"20261229_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Rechercher sur le web pour en savoir plus sur cette image"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Ch%c3%a2teau+de+Rocca+Calascio%2c+Abruzzes&form=BGABWCTA11&filters=HpDate:\"20261229_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Rechercher sur le web pour en savoir plus sur cette image"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261229",
       "fullstartdate": "20261229",
       "enddate": "20261230",

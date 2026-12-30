@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261230",
+      "fullstartdate": "20261230",
+      "enddate": "20261231",
+      "urlbase": "https://www.bing.com/th?id=OHR.CastleCalascio_DE-DE8947920083_UHD.jpg",
+      "copyrighttext": "© Robert Harding/Adobe Stock",
+      "copyrightlink": "https://www.bing.com/search?q=Burgruine+Rocca+Calascio%2c+L%27Aquila%2c+Abruzzen&form=BGALM&filters=HpDate:\"20261229_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Burg Rocca Calascio, Abruzzen, Italien",
+      "description": "Wenn die Dämmerung über den Apenninen hereinbricht, liegt ein mittelalterliches Dörfchen im Schatten einer der höchstgelegenen Burganlagen Italiens. Sowohl die Festung Rocca Calascio als auch das Dorf wurden im Jahr 1703 von einem verheerenden Erdbeben stark beschädigt und sind heute fast vollständig verlassen. Trotzdem – oder vielleicht genau deshalb – ist die auf rund 1.500 Metern gelegene Burg in der Provinz L’Aquila ein beliebtes Ausflugsziel bei Wanderern und Touristen.",
+      "headline": "Eine Festung im Himmel",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261230_CastleCalascio\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "30. Dez.. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Burgruine+Rocca+Calascio%2c+L%27Aquila%2c+Abruzzen&form=BGABWCTA7&filters=HpDate:\"20261229_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Burgruine+Rocca+Calascio%2c+L%27Aquila%2c+Abruzzen&form=BGABWCTA11&filters=HpDate:\"20261229_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261229",
       "fullstartdate": "20261229",
       "enddate": "20261230",

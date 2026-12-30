@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261230",
+      "fullstartdate": "20261230",
+      "enddate": "20261231",
+      "urlbase": "https://www.bing.com/th?id=OHR.CastleCalascio_ES-ES2597929089_UHD.jpg",
+      "copyrighttext": "© Robert Harding/Adobe Stock",
+      "copyrightlink": "https://www.bing.com/search?q=Castillo+de+Rocca+Calascio%2c+L%27Aquila%2c+Abruzos&form=BGALM&filters=HpDate:\"20261229_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Castillo de Rocca Calascio, Abruzos, Italia",
+      "description": "Al caer el crepúsculo sobre los Apeninos, una aldea medieval se acurruca bajo una de las fortalezas más elevadas de Italia. Tanto la fortaleza de Rocca Calascio como la aldea quedaron muy dañadas por un devastador terremoto en 1703 y hoy están en su mayor parte abandonadas. Aun así, senderistas y turistas siguen haciendo el camino hasta Rocca Calascio, que se alza a unos 1460 m sobre el nivel del mar, en la provincia de L'Aquila.",
+      "headline": "Una fortaleza en el cielo",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261230_CastleCalascio\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "30 de dic de 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Castillo+de+Rocca+Calascio%2c+L%27Aquila%2c+Abruzos&form=BGABWCTA7&filters=HpDate:\"20261229_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Buscar en la web para obtener más información sobre esta imagen"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Castillo+de+Rocca+Calascio%2c+L%27Aquila%2c+Abruzos&form=BGABWCTA11&filters=HpDate:\"20261229_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Buscar en la web para obtener más información sobre esta imagen"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261229",
       "fullstartdate": "20261229",
       "enddate": "20261230",

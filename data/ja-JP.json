@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261230",
+      "fullstartdate": "20261230",
+      "enddate": "20261231",
+      "urlbase": "https://www.bing.com/th?id=OHR.CastleCalascio_JA-JP4189662700_UHD.jpg",
+      "copyrighttext": "© Robert Harding/Adobe Stock",
+      "copyrightlink": "https://www.bing.com/search?q=%e3%83%ad%e3%83%83%e3%82%ab%e3%83%bb%e3%82%ab%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%a7%e5%9f%8e+%e3%83%a9%e3%82%af%e3%82%a4%e3%83%a9+%e3%82%a2%e3%83%96%e3%83%ab%e3%83%83%e3%83%84%e3%82%a9%e5%b7%9e&form=BGALM&filters=HpDate:\"20261229_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "ロッカ・カラーショ城、アブルッツォ州、イタリア",
+      "description": "イタリアのアペニン山脈にあるロッカ・カラーショ城は、標高約1,460mにそびえる、国内でも特に高い場所にある城塞のひとつです。西暦1000年ごろに見張り塔として建てられ、その後、周囲に集落が広がるにつれて強化されました。かつては山の牧草地と平野を行き来する羊飼いたちの道を守っていたと考えられています。しかし、1703年の大地震で城塞と村は大きな被害を受け、住民たちは山の下へ移り住みました。現在も多くの建物が廃墟として残っていますが、一部は補強され、訪れる人々に中世の面影を伝えています。",
+      "headline": "天空にそびえる城塞",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261230_CastleCalascio\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 年 12月 月 30 日",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e3%83%ad%e3%83%83%e3%82%ab%e3%83%bb%e3%82%ab%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%a7%e5%9f%8e+%e3%83%a9%e3%82%af%e3%82%a4%e3%83%a9+%e3%82%a2%e3%83%96%e3%83%ab%e3%83%83%e3%83%84%e3%82%a9%e5%b7%9e&form=BGABWCTA7&filters=HpDate:\"20261229_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "この画像について詳しく知るには、Web を検索してください"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e3%83%ad%e3%83%83%e3%82%ab%e3%83%bb%e3%82%ab%e3%83%a9%e3%83%bc%e3%82%b7%e3%83%a7%e5%9f%8e+%e3%83%a9%e3%82%af%e3%82%a4%e3%83%a9+%e3%82%a2%e3%83%96%e3%83%ab%e3%83%83%e3%83%84%e3%82%a9%e5%b7%9e&form=BGABWCTA11&filters=HpDate:\"20261229_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "この画像について詳しく知るには、Web を検索してください"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261229",
       "fullstartdate": "20261229",
       "enddate": "20261230",

@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261230",
+      "fullstartdate": "20261230",
+      "enddate": "20261231",
+      "urlbase": "http://ts3.tc.mm.bing.net/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg",
+      "copyrighttext": "© Robert Harding/Adobe Stock",
+      "copyrightlink": "https://www.bing.com/search?q=%e6%84%8f%e5%a4%a7%e5%88%a9%e9%98%bf%e5%b8%83%e9%b2%81%e4%bd%90%e5%a4%a7%e5%8c%ba&form=BGALM&filters=HpDate:\"20261229_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "卡拉肖堡，阿布鲁佐大区，意大利",
+      "description": "暮色降临亚平宁山脉，一座中世纪小村依偎在意大利海拔最高的堡垒之一脚下。1703年，一场破坏性极强的地震重创了卡拉肖堡和卡拉肖古村，如今两处大多已废弃。不过，徒步者和游客仍会跋涉前来探访这处位于拉奎拉省、海拔约4790英尺的古迹。堡垒最初可能是公元1000年前后建起的一座瞭望塔。此后几个世纪，随着周边聚落发展，塔楼逐步加固为堡垒。不过，既然没有入侵者需要抵御，堡垒更可能是用来守护牧羊人驱赶羊群往返高山牧场与平原的路线。地震后，村民搬到了山坡更低处，留下逐渐坍塌的中世纪建筑。堡垒和部分建筑已得到一定程度的加固，其余虽已残破，却仍显庄重。",
+      "headline": "云端堡垒",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261230_CastleCalascio\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2026 12月 30",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e6%84%8f%e5%a4%a7%e5%88%a9%e9%98%bf%e5%b8%83%e9%b2%81%e4%bd%90%e5%a4%a7%e5%8c%ba&form=BGABWCTA7&filters=HpDate:\"20261229_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "搜索 Web 以了解有关此图片的详细信息",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e6%84%8f%e5%a4%a7%e5%88%a9%e9%98%bf%e5%b8%83%e9%b2%81%e4%bd%90%e5%a4%a7%e5%8c%ba&form=BGABWCTA11&filters=HpDate:\"20261229_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "搜索 Web 以了解有关此图片的详细信息"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261229",
       "fullstartdate": "20261229",
       "enddate": "20261230",
