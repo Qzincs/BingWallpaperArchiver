@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261231",
+      "fullstartdate": "20261231",
+      "enddate": "20270101",
+      "urlbase": "https://www.bing.com/th?id=OHR.LondonNYE_FR-FR8145249590_UHD.jpg",
+      "copyrighttext": "© oversnap/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=R%c3%a9veillon+Saint-Sylvestre&form=BGALM&filters=HpDate:\"20261230_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Big Ben le soir du réveillon, Londres, Angleterre",
+      "description": "À minuit, alors que l'année touche à sa fin, les carillons de Big Ben constituent un élément incontournable des célébrations londoniennes, marquant le début d'un immense feu d'artifice qui illumine la ville. La célèbre tour de l'horloge située près du Parlement et du palais de Westminster, sonne depuis 1863, mais ses carillons du réveillon du Nouvel An sont diffusés à plus grande échelle depuis 1923.",
+      "headline": "Au revoir 2026, bon réveillon !",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261231_LondonNYE\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "31 déc. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=R%c3%a9veillon+Saint-Sylvestre&form=BGABWCTA7&filters=HpDate:\"20261230_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Rechercher sur le web pour en savoir plus sur cette image"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=R%c3%a9veillon+Saint-Sylvestre&form=BGABWCTA11&filters=HpDate:\"20261230_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Rechercher sur le web pour en savoir plus sur cette image"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261230",
       "fullstartdate": "20261230",
       "enddate": "20261231",

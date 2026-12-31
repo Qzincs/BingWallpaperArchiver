@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261231",
+      "fullstartdate": "20261231",
+      "enddate": "20270101",
+      "urlbase": "https://www.bing.com/th?id=OHR.LondonNYE_PT-BR2636715556_UHD.jpg",
+      "copyrighttext": "© oversnap/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=V%c3%a9spera+de+ano-novo&form=BGALM&filters=HpDate:\"20261231_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Big Ben à meia-noite na véspera de Ano-Novo, Londres, Inglaterra",
+      "description": "Quando chega a meia-noite e o ano termina, as badaladas do Big Ben se tornam uma das marcas mais emblemáticas das comemorações de Londres, dando início a um grande show de fogos de artifício que ilumina o horizonte da cidade. A famosa torre do relógio, próxima ao Parlamento britânico, marca as horas para os londrinos desde 1863, mas suas badaladas na véspera de Ano-Novo passaram a ser transmitidas para um público mais amplo a partir de 1923, convidando o resto do mundo a participar da contagem regressiva enquanto o ponteiro dos minutos se aproxima da meia-noite.",
+      "headline": "Tchau, 2026!",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261231_LondonNYE\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "31 dez. 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=V%c3%a9spera+de+ano-novo&form=BGABWCTA7&filters=HpDate:\"20261231_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=V%c3%a9spera+de+ano-novo&form=BGABWCTA11&filters=HpDate:\"20261231_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261230",
       "fullstartdate": "20261230",
       "enddate": "20261231",

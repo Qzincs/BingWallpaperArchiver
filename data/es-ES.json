@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261231",
+      "fullstartdate": "20261231",
+      "enddate": "20270101",
+      "urlbase": "https://www.bing.com/th?id=OHR.LondonNYE_ES-ES6909295031_UHD.jpg",
+      "copyrighttext": "© oversnap/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Nochevieja&form=BGALM&filters=HpDate:\"20261230_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "El \"Big Ben\" a medianoche en Nochevieja, Londres, Inglaterra",
+      "description": "Cuando suena la medianoche y termina el año, las campanadas del Big Ben son una parte emblemática de las celebraciones de Londres y dan paso a un enorme espectáculo de fuegos artificiales que ilumina el horizonte de la ciudad. La célebre torre del reloj, junto a las Casas del Parlamento, marca las horas para los londinenses desde 1863, pero sus campanadas de Nochevieja se retransmiten ampliamente desde 1923, e invitan al resto del mundo a unirse a la cuenta atrás mientras el minutero se acerca a las 12.",
+      "headline": "¡Adiós, 2026!",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261231_LondonNYE\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "31 de dic de 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Nochevieja&form=BGABWCTA7&filters=HpDate:\"20261230_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Buscar en la web para obtener más información sobre esta imagen"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Nochevieja&form=BGABWCTA11&filters=HpDate:\"20261230_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Buscar en la web para obtener más información sobre esta imagen"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261230",
       "fullstartdate": "20261230",
       "enddate": "20261231",
