@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20261231",
+      "fullstartdate": "20261231",
+      "enddate": "20270101",
+      "urlbase": "https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg",
+      "copyrighttext": "© oversnap/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=New+Year%27s+Eve&form=BGALM&filters=HpDate:\"20261231_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Big Ben at midnight on New Year's Eve, London, England",
+      "description": "As midnight strikes and the year ends, the chimes of Big Ben form an iconic part of London's celebrations, launching a huge firework display that lights up the city's skyline. The famous clock tower near the Houses of Parliament has sounded out the hour for Londoners since 1863, but its New Year's Eve chimes have been broadcast more widely since 1923, inviting the rest of the world to join the countdown as the minute hand ticks toward 12 o'clock. Whether you're bidding the old year farewell with fireworks, a rendition of Auld Lang Syne, watching the Times Square Ball Drop, or joining countless other New Year traditions worldwide, we wish you a great one. See you next year!",
+      "headline": "Goodbye 2026!",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261231_LondonNYE\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Dec 31, 2026",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=New+Year%27s+Eve&form=BGABWCTA7&filters=HpDate:\"20261231_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=New+Year%27s+Eve&form=BGABWCTA11&filters=HpDate:\"20261231_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261230",
       "fullstartdate": "20261230",
       "enddate": "20261231",

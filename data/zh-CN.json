@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20270101",
+      "fullstartdate": "20270101",
+      "enddate": "20270102",
+      "urlbase": "http://ts3.tc.mm.bing.net/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg",
+      "copyrighttext": "© Photoservice/Getty Images Plus",
+      "copyrightlink": "https://www.bing.com/search?q=%e5%85%83%e6%97%a6&form=BGALM&filters=HpDate:\"20261231_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚",
+      "description": "狮子也许是热带草原上的霸主，但连这些大猫也需要时间休息、恢复体力。虽然狮子大部分时间都待在地面上，塞伦盖蒂国家公园的狮子却也很会爬树。无论是为了躲避叮咬的昆虫、占据高处观察猎物，还是像今天图片中的狮群一样，把吼声换成鼾声，在塞伦盖蒂各处的树梢上都常能看到狮子。有游客曾看到多达12只狮子在同一棵金合欢类树上休息。要是你的元旦也过得这般悠闲，这群狮子可就和你想到一块儿去了。有时，新一年的最好开场，就是放慢脚步，舒服地歇一歇，为新年里不知会遇到的种种冒险养足精神。",
+      "headline": "新年小憩",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20270101_TreeLions\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2027 1月 1",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e5%85%83%e6%97%a6&form=BGABWCTA7&filters=HpDate:\"20261231_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "搜索 Web 以了解有关此图片的详细信息",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e5%85%83%e6%97%a6&form=BGABWCTA11&filters=HpDate:\"20261231_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "搜索 Web 以了解有关此图片的详细信息"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261231",
       "fullstartdate": "20261231",
       "enddate": "20270101",

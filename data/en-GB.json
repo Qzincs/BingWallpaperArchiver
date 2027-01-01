@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20270101",
+      "fullstartdate": "20270101",
+      "enddate": "20270102",
+      "urlbase": "https://www.bing.com/th?id=OHR.TreeLions_EN-GB1743366444_UHD.jpg",
+      "copyrighttext": "© Photoservice/Getty Images Plus",
+      "copyrightlink": "https://www.bing.com/search?q=New+Year%27s+Day&form=BGALM&filters=HpDate:\"20270101_0000\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Lions resting in a tree, Serengeti National Park, Tanzania",
+      "description": "Lions may rule the savannah, but even these big cats need some time to rest and recharge. Although most of their time is spent on the ground, lions in Serengeti National Park are also capable climbers. Whether they're seeking refuge from biting insects, finding a vantage point from which to watch their prey, or trading their roars for snores like the pride in today's image, lions are often seen in treetops across the Serengeti. Visitors have spotted up to 12 lions resting together in a single acacia tree. If your New Year's Day looks similarly laid-back, consider yourself in good company. Sometimes the best way to start afresh is to slow down, get comfortable and recharge for whatever adventures the new year brings.",
+      "headline": "New Year naps",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20270101_TreeLions\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/-2.451978,34.769197/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-GB&od=2&shading=flat&pp=-2.451978,34.769197;S9;Serengeti National Park, Tanzania&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Jan 1, 2027",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=New+Year%27s+Day&form=BGABWCTA7&filters=HpDate:\"20270101_0000\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=New+Year%27s+Day&form=BGABWCTA11&filters=HpDate:\"20270101_0000\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261231",
       "fullstartdate": "20261231",
       "enddate": "20270101",

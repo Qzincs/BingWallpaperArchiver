@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20270101",
+      "fullstartdate": "20270101",
+      "enddate": "20270102",
+      "urlbase": "https://www.bing.com/th?id=OHR.TreeLions_PT-BR5229932422_UHD.jpg",
+      "copyrighttext": "© Photoservice/Getty Images Plus",
+      "copyrightlink": "https://www.bing.com/search?q=Dia+de+Ano-Novo&form=BGALM&filters=HpDate:\"20270101_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Leões descansando em uma árvore, Parque Nacional do Serengeti, Tanzânia",
+      "description": "Os leões podem reinar na savana, mas até esses grandes felinos precisam de um tempo para descansar e recarregar as energias. Embora passem a maior parte do tempo no chão, os leões do Parque Nacional do Serengeti também são bons escaladores. Seja para escapar de insetos que picam, encontrar um ponto privilegiado para observar as presas ou trocar os rugidos pelos roncos, como o grupo de leões da imagem de hoje, é comum ver leões descansando nas copas das árvores por todo o Serengeti. Turistas já avistaram até 12 leões descansando juntos em uma única acácia. Se o seu dia de Ano-Novo estiver igualmente tranquilo, saiba que você está em boa companhia. Às vezes, a melhor maneira de começar de novo é desacelerar, ficar confortável e recarregar as energias para as aventuras que o novo ano trouxer.",
+      "headline": "Sestas de Ano Novo",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20270101_TreeLions\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/-2.451978,34.769197/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=-2.451978,34.769197;S9;Parque Serengeti, Tanzânia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "1 jan. 2027",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Dia+de+Ano-Novo&form=BGABWCTA7&filters=HpDate:\"20270101_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Pesquise na Web para saber mais sobre esta imagem",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Dia+de+Ano-Novo&form=BGABWCTA11&filters=HpDate:\"20270101_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Pesquise na Web para saber mais sobre esta imagem"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261231",
       "fullstartdate": "20261231",
       "enddate": "20270101",

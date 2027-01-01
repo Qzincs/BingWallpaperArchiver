@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20270101",
+      "fullstartdate": "20270101",
+      "enddate": "20270102",
+      "urlbase": "https://www.bing.com/th?id=OHR.TreeLions_FR-FR1396262380_UHD.jpg",
+      "copyrighttext": "© Photoservice/Getty Images Plus",
+      "copyrightlink": "https://www.bing.com/search?q=Jour+de+l%27an&form=BGALM&filters=HpDate:\"20261231_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Lions au repos, parc national de Serengeti, Tanzanie",
+      "description": "Les lions règnent peut-être sur la savane, mais même ces grands félins ont besoin de temps pour se reposer et reprendre des forces. Bien qu’ils passent la majeure partie de leur temps au sol, les lions du parc national du Serengeti sont également d’excellents grimpeurs. Que ce soit pour échapper aux insectes ou pour s’assurer un point d’observation privilégié afin de guetter leurs proies, les lions aiment se retrouver à la cime des arbres.",
+      "headline": "Sieste bien méritée",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20270101_TreeLions\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/-2.451978,34.769197/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=-2.451978,34.769197;S9;Parc national du Serengeti&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "1 janv. 2027",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Jour+de+l%27an&form=BGABWCTA7&filters=HpDate:\"20261231_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Rechercher sur le web pour en savoir plus sur cette image"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Rechercher sur le web pour en savoir plus sur cette image",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Jour+de+l%27an&form=BGABWCTA11&filters=HpDate:\"20261231_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Rechercher sur le web pour en savoir plus sur cette image"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20261231",
       "fullstartdate": "20261231",
       "enddate": "20270101",
