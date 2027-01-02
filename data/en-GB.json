@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20270102",
+      "fullstartdate": "20270102",
+      "enddate": "20270103",
+      "urlbase": "https://www.bing.com/th?id=OHR.BlancMassif_EN-GB4682231817_UHD.jpg",
+      "copyrighttext": "© Roberto Moiola/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=mont+blanc+massif+france&form=BGALM&filters=HpDate:\"20270102_0000\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France",
+      "description": "A natural mirror, the waters of Lacs des Chéserys reflect the jagged peaks of the Mont Blanc massif above Chamonix, France. Part of the Alps, the massif stretches across the borders of France, Italy and Switzerland and takes its name from Mont Blanc, the massif's highest peak at approximately 4,807 metres. Cable cars and walking trails offer visitors different ways to take in the beauty of the landscape, including high-altitude views from the Chéserys lakes. On a clear, calm day, the waters turn the mountain skyline into a glistening reflection, as seen in today's image.",
+      "headline": "Stand tall and reflect",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20270102_BlancMassif\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/45.833611,6.865/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-GB&od=2&shading=flat&pp=45.833611,6.865;S9;Mont Blanc massif, France&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "Jan 2, 2027",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Search the web to learn more about this picture",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=mont+blanc+massif+france&form=BGABWCTA7&filters=HpDate:\"20270102_0000\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Search the web to learn more about this picture"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Search the web to learn more about this picture",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=mont+blanc+massif+france&form=BGABWCTA11&filters=HpDate:\"20270102_0000\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Search the web to learn more about this picture"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20270101",
       "fullstartdate": "20270101",
       "enddate": "20270102",

@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20270102",
+      "fullstartdate": "20270102",
+      "enddate": "20270103",
+      "urlbase": "https://www.bing.com/th?id=OHR.BlancMassif_JA-JP4980002255_UHD.jpg",
+      "copyrighttext": "© Roberto Moiola/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=%e3%83%a2%e3%83%b3%e3%83%96%e3%83%a9%e3%83%b3%e5%b1%b1%e7%be%a4+%e3%83%95%e3%83%a9%e3%83%b3%e3%82%b9&form=BGALM&filters=HpDate:\"20270101_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "シェズリー湖に映るモンブラン山群、シャモニー、オート・サヴォワ県、フランス",
+      "description": "フランスのシャモニーにあるシェズリー湖では、モンブラン山群の険しい峰々が鏡のような湖面に映り込んでいます。アルプス山脈の一部であるこの山群は、フランス、イタリア、スイスの3か国にまたがり、その名は標高約4,800mの最高峰モンブランに由来しています。ロープウェイやハイキングコースを利用すれば、シェズリー湖周辺の高台からの眺めをはじめ、さまざまな角度から雄大な山々の景色を楽しめます。晴れて風の穏やかな日には、写真のように、山並みが澄んだ湖面に美しく映し出されます。",
+      "headline": "湖面に映るアルプスの峰々",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20270102_BlancMassif\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/45.833611,6.865/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=45.833611,6.865;S9;モンブラン山群、フランス&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2027 年 1月 月 2 日",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=%e3%83%a2%e3%83%b3%e3%83%96%e3%83%a9%e3%83%b3%e5%b1%b1%e7%be%a4+%e3%83%95%e3%83%a9%e3%83%b3%e3%82%b9&form=BGABWCTA7&filters=HpDate:\"20270101_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "この画像について詳しく知るには、Web を検索してください"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "この画像について詳しく知るには、Web を検索してください",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=%e3%83%a2%e3%83%b3%e3%83%96%e3%83%a9%e3%83%b3%e5%b1%b1%e7%be%a4+%e3%83%95%e3%83%a9%e3%83%b3%e3%82%b9&form=BGABWCTA11&filters=HpDate:\"20270101_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "この画像について詳しく知るには、Web を検索してください"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20270101",
       "fullstartdate": "20270101",
       "enddate": "20270102",

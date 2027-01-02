@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20270102",
+      "fullstartdate": "20270102",
+      "enddate": "20270103",
+      "urlbase": "https://www.bing.com/th?id=OHR.BlancMassif_ES-ES7252101799_UHD.jpg",
+      "copyrighttext": "© Roberto Moiola/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=macizo+del+Mont+Blanc+Francia&form=BGALM&filters=HpDate:\"20270101_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "El Mont Blanc reflejado en los Lacs des Chéserys, Chamonix, Alta Saboya, Francia",
+      "description": "Como un espejo natural, las aguas de los Lacs des Chéserys reflejan los picos dentados del macizo del Mont Blanc, sobre Chamonix, en Francia. Parte de los Alpes, el macizo se extiende por las fronteras de Francia, Italia y Suiza y toma su nombre del Mont Blanc, la cima más alta de la cordillera, con unos 4807 m. Los teleféricos y los senderos ofrecen a los visitantes distintas formas de disfrutar de la belleza del paisaje, incluidas las vistas de gran altitud desde los lagos Chéserys. Los días despejados y sin viento, las aguas convierten la silueta de las montañas en un reflejo resplandeciente, como se ve en la imagen de hoy.",
+      "headline": "Erguirse y reflexionar",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20270102_BlancMassif\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/45.833611,6.865/9?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=45.833611,6.865;S9;Macizo del Mont Blanc, Francia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2 de ene de 2027",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=macizo+del+Mont+Blanc+Francia&form=BGABWCTA7&filters=HpDate:\"20270101_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Buscar en la web para obtener más información sobre esta imagen"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Buscar en la web para obtener más información sobre esta imagen",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=macizo+del+Mont+Blanc+Francia&form=BGABWCTA11&filters=HpDate:\"20270101_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Buscar en la web para obtener más información sobre esta imagen"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20270101",
       "fullstartdate": "20270101",
       "enddate": "20270102",

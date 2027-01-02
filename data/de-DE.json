@@ -1,6 +1,84 @@
 {
   "images": [
     {
+      "startdate": "20270102",
+      "fullstartdate": "20270102",
+      "enddate": "20270103",
+      "urlbase": "https://www.bing.com/th?id=OHR.BlancMassif_DE-DE3857599008_UHD.jpg",
+      "copyrighttext": "© Roberto Moiola/Getty Images",
+      "copyrightlink": "https://www.bing.com/search?q=Mont-Blanc-Gruppe%2c+Frankreich&form=BGALM&filters=HpDate:\"20270101_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+      "title": "Die Mont-Blanc-Gruppe spiegelt sich in den Lacs des Cheserys, Chamonix, Haute-Savoie, Frankreich",
+      "description": "Wie ein natürlicher Spiegel reflektieren die Chéserys-Seen die schroffen Berggipfel der Mont-Blanc-Gruppe oberhalb von Chamonix in Frankreich. Der Mont Blanc ist mit rund 4.805 Metern der höchsten Gipfel der Alpen und gibt der Bergkette, die sich über Frankreich, Italien und der Schweiz erstreckt, ihren Namen. Seilbahnen und Wanderwege bieten Besuchern verschiedene Möglichkeiten die Schönheit der Hochalpen zu erkunden, wie zum Beispiel die Aussicht von den hochgelegenen Chéserys-Seen. An sonnigen und windstillen Tagen spiegeln sich die Gipfel in den klaren Bergseen wider, wie auf dem heutigen Bild.",
+      "headline": "Glasklares Panorama",
+      "quiz": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20270102_BlancMassif\"&FORM=BGAQ",
+      "mapLink": {
+        "Url": "https://platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/45.833611,6.865/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=45.833611,6.865;S9;Mont-Blanc-Gruppe, Frankreich&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+        "Link": ""
+      },
+      "quizId": null,
+      "fullDateString": "2. Jan.. 2027",
+      "theme": [
+        "bing"
+      ],
+      "travelUrl": "https://www.bing.com/travel?&form=BGATL",
+      "visualSearchUrl": "",
+      "sourceType": "BingImageOfTheDay",
+      "showVisualSearch": false,
+      "CTAData": null,
+      "detectedRegion": "us",
+      "enableBingImageCreator": false,
+      "topRightCTAData": {
+        "FullDateString": "",
+        "SearchQueries": [],
+        "TooltipText": "",
+        "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+        "OverrideMarket": "",
+        "SearchUrls": [
+          "https://www.bing.com/search?q=Mont-Blanc-Gruppe%2c+Frankreich&form=BGABWCTA7&filters=HpDate:\"20270101_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+        ],
+        "CTAType": 5,
+        "CTALocation": 0,
+        "FormCode": "",
+        "BrowserName": 0,
+        "DefaultsSet": 0,
+        "ButtonTextList": [
+          "Im Web suchen, um mehr über dieses Bild zu erfahren"
+        ]
+      },
+      "imageHotspots": [
+        {
+          "boundingBox": {
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "Label": "",
+            "ContourList": [],
+            "Contours": []
+          },
+          "ctaData": {
+            "FullDateString": "",
+            "SearchQueries": [],
+            "TooltipText": "",
+            "ButtonText": "Im Web suchen, um mehr über dieses Bild zu erfahren",
+            "OverrideMarket": "",
+            "SearchUrls": [
+              "https://www.bing.com/search?q=Mont-Blanc-Gruppe%2c+Frankreich&form=BGABWCTA11&filters=HpDate:\"20270101_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\""
+            ],
+            "CTAType": 5,
+            "CTALocation": 2,
+            "FormCode": "",
+            "BrowserName": 0,
+            "DefaultsSet": 0,
+            "ButtonTextList": [
+              "Im Web suchen, um mehr über dieses Bild zu erfahren"
+            ]
+          }
+        }
+      ],
+      "AnimatedWP": null
+    },
+    {
       "startdate": "20270101",
       "fullstartdate": "20270101",
       "enddate": "20270102",
